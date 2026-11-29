@@ -8,13 +8,22 @@ name: Daily refresh
 # Yahoo time to publish the final daily bar. Second slot 02:30 UTC
 # Tue-Sat (10:30 Beijing) is a backup: it re-scans after both sources
 # have settled, so a dropped or Yahoo-lagged first run is corrected the
-# same morning. A Muse-side watchdog at 11:00 Beijing is the final backstop.
+# same morning. Third slot 10:00 UTC Mon-Fri (18:00 Beijing) is the
+# same-day A-share evening refresh: A-shares closed at 15:00 Beijing,
+# so the fresh danger list is reviewable in the evening instead of
+# only the next morning. At that hour the US session has not closed,
+# so the US side re-publishes the previous US session (already live);
+# the gate and the is_new_danger rule treat same-date republication
+# as no change. The morning slots stay: US closes land overnight
+# Beijing time, so only a morning run can pick up the US close.
+# A Muse-side watchdog at 11:00 Beijing is the final backstop.
 # The validation gate must pass before anything is published: on failure
 # the workflow fails, nothing is committed, and the old snapshot stays live.
 on:
   schedule:
     - cron: "17 22 * * 0-4"
     - cron: "30 2 * * 1-5"
+    - cron: "0 10 * * 1-5"
   workflow_dispatch:
 
 permissions:
