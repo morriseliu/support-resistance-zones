@@ -8,6 +8,7 @@ let DATA = { A: [], US: [] };
 let MANIFEST = null;
 let curMarket = "A";
 let curDanger = "support";
+let curSupKind = "all";
 let curView = "danger";
 let selected = null;
 let lastRowKey = null;
@@ -84,6 +85,16 @@ function allZones(r) {
   return (r.supports || []).concat(r.resistances || [], r.flipped_supports || [], r.flipped_resistances || []);
 }
 
+// 支撑危险区分两类（2026-11-30 用户要求）：完好支撑 = 危险区里没有翻转区；
+// 翻转支撑 = 危险区里含有翻转区（同时有完好区的也归在翻转支撑里）。两类互不重叠，
+// 只数相加等于支撑危险区总数。完好区按新规则计：跌破区下沿的完好区不算。
+function hasFlippedSupport(r) {
+  return (r.flipped_supports || []).some((z) => z.distance <= 0.03);
+}
+function hasCountableSupport(r) {
+  return (r.supports || []).some((z) => z.distance <= 0.03 && !(z.dir === "S" && z.position === "crossed_below"));
+}
+
 function renderTable() {
   const q = ($("search").value || "").trim().toLowerCase();
   const f = $("zoneFilter").value;
@@ -121,10 +132,23 @@ function renderDanger() {
   const nr = all.filter((r) => r.in_resistance_danger).length;
   const nns = all.filter((r) => r.in_support_danger && r.is_new_danger).length;
   const nnr = all.filter((r) => r.in_resistance_danger && r.is_new_danger).length;
-  $("dangerSummary").innerHTML = "当前" + (curMarket === "A" ? "A 股" : "美股") + "：支撑危险区 <b>" + ns + "</b> 只（新增 <b>" + nns + "</b> 只） · 压力危险区 <b>" + nr + "</b> 只（新增 <b>" + nnr + "</b> 只）";
+  const nFlip = all.filter((r) => r.in_support_danger && hasFlippedSupport(r)).length;
+  const nIntact = ns - nFlip;
+  $("dangerSummary").innerHTML = "当前" + (curMarket === "A" ? "A 股" : "美股") + "：支撑危险区 <b>" + ns + "</b> 只（新增 <b>" + nns + "</b> 只，其中完好支撑 <b>" + nIntact + "</b> 只 · 翻转支撑 <b>" + nFlip + "</b> 只） · 压力危险区 <b>" + nr + "</b> 只（新增 <b>" + nnr + "</b> 只）";
+  // 分类子选项只在支撑危险区视图下显示；压力视图下隐藏。
+  $("supKindTabs").style.display = curDanger === "support" ? "flex" : "none";
+  document.querySelectorAll("#supKindTabs button").forEach((b) => {
+    const k = b.getAttribute("data-kind");
+    b.textContent = k === "all" ? "全部（" + ns + "）" : k === "intact" ? "完好支撑（" + nIntact + "）" : "翻转支撑（" + nFlip + "）";
+    b.classList.toggle("on", k === curSupKind);
+  });
   const key = curDanger === "support" ? "in_support_danger" : "in_resistance_danger";
   // 只显示当前市场，不混两个市场。
   let rows = DATA[curMarket].filter((r) => r[key]);
+  if (curDanger === "support") {
+    if (curSupKind === "intact") rows = rows.filter((r) => !hasFlippedSupport(r));
+    if (curSupKind === "flipped") rows = rows.filter((r) => hasFlippedSupport(r));
+  }
   rows.sort((a, b) => {
     const da = curDanger === "support" ? a.nearest_support_distance : a.nearest_resistance_distance;
     const db = curDanger === "support" ? b.nearest_support_distance : b.nearest_resistance_distance;
@@ -324,6 +348,11 @@ document.querySelectorAll("#dangerTabs button").forEach((b) => {
   b.addEventListener("click", () => {
     document.querySelectorAll("#dangerTabs button").forEach((x) => x.classList.remove("on"));
     b.classList.add("on"); curDanger = b.getAttribute("data-danger"); renderDanger();
+  });
+});
+document.querySelectorAll("#supKindTabs button").forEach((b) => {
+  b.addEventListener("click", () => {
+    curSupKind = b.getAttribute("data-kind"); renderDanger();
   });
 });
 $("search").addEventListener("input", renderTable);
