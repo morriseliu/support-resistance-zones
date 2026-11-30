@@ -144,6 +144,7 @@ def main():
         "a_success": am.get("success"),
         "us_success_rate": val.get("success_rate_us"),
         "a_success_rate": val.get("success_rate_a"),
+        "hold_validation_version": am.get("hold_validation_version"),
         "validation": {
             "status": val["status"],
             "checked_at": val["checked_at"],

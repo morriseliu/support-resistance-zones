@@ -34,6 +34,8 @@ function zoneText(z) {
   const dates = z.touches.map((t) => t.date).join(" / ");
   let s = z.lo.toFixed(2) + " – " + z.hi.toFixed(2) + " · " + z.n_touches + " 次 · " + dates;
   if (z.flipped) s += '<span class="tag flip">翻转</span>';
+  if (z.flipped && z.hold_status === "invalid") s += '<span class="tag">未托住</span>';
+  if (z.flipped && z.hold_status === "unverifiable") s += '<span class="tag">未验证</span>';
   if (z.crossed_edge) s += '<span class="tag">已穿区沿</span>';
   if (z.weekly_same_price) s += '<span class="tag wk">日周同价</span>';
   return '<div class="zone">' + s + "</div>";
@@ -88,8 +90,9 @@ function allZones(r) {
 // 支撑危险区分两类（2026-11-30 用户要求）：完好支撑 = 危险区里没有翻转区；
 // 翻转支撑 = 危险区里含有翻转区（同时有完好区的也归在翻转支撑里）。两类互不重叠，
 // 只数相加等于支撑危险区总数。完好区按新规则计：跌破区下沿的完好区不算。
+// 翻转区按托住验证规则计（2026-11-30 用户采纳）：未托住/未验证的翻转区不算。
 function hasFlippedSupport(r) {
-  return (r.flipped_supports || []).some((z) => z.distance <= 0.03);
+  return (r.flipped_supports || []).some((z) => z.distance <= 0.03 && z.hold_status !== "invalid" && z.hold_status !== "unverifiable");
 }
 function hasCountableSupport(r) {
   return (r.supports || []).some((z) => z.distance <= 0.03 && !(z.dir === "S" && z.position === "crossed_below"));
@@ -205,8 +208,15 @@ function drawChart(canvas, kl, rec) {
     else band(z, "#6b7280", "rgba(107,114,128,0.08)", true,
       "支撑 " + z.lo.toFixed(2) + "–" + z.hi.toFixed(2) + " · " + z.n_touches + "次");
   });
-  flipSup.forEach((z) => band(z, "#d97706", "rgba(217,119,6,0.10)", false,
-    "翻转支撑 " + z.lo.toFixed(2) + "–" + z.hi.toFixed(2) + " · " + z.n_touches + "次"));
+  flipSup.forEach((z) => {
+    if (z.hold_status === "invalid" || z.hold_status === "unverifiable") {
+      band(z, "#6b7280", "rgba(107,114,128,0.08)", true,
+        "翻转区（未托住） " + z.lo.toFixed(2) + "–" + z.hi.toFixed(2) + " · " + z.n_touches + "次");
+    } else {
+      band(z, "#d97706", "rgba(217,119,6,0.10)", false,
+        "翻转支撑 " + z.lo.toFixed(2) + "–" + z.hi.toFixed(2) + " · " + z.n_touches + "次");
+    }
+  });
   resList.forEach((z) => band(z, "#d97706", "rgba(217,119,6,0.12)", false,
     (z.flipped ? "翻转压力 " : "压力 ") + z.lo.toFixed(2) + "–" + z.hi.toFixed(2) + " · " + z.n_touches + "次 · " + z.first_touch + "～" + z.last_touch));
   // K 线
