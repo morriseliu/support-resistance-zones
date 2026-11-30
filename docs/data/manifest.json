@@ -1,17 +1,18 @@
 {
-  "snapshot_date_us": "2026-11-27",
-  "snapshot_date_a": "2026-11-30",
-  "generated_at": "2026-11-30T12:12:29.304091Z",
-  "us_universe": 300,
-  "a_universe": 1899,
-  "us_success": 293,
-  "a_success": 1859,
-  "us_success_rate": 0.9767,
-  "a_success_rate": 0.9789,
-  "validation": {
-    "status": "PASS",
-    "checked_at": "2026-11-30T12:12:24.869495Z",
-    "details": "success rates: US 0.977, A 0.979",
-    "failures": []
-  }
+ "snapshot_date_us": "2026-11-27",
+ "snapshot_date_a": "2026-11-30",
+ "generated_at": "2026-11-30T12:31:20.207989Z",
+ "us_universe": 300,
+ "a_universe": 1899,
+ "us_success": 293,
+ "a_success": 1859,
+ "us_success_rate": 0.9767,
+ "a_success_rate": 0.9789,
+ "validation": {
+  "status": "PASS",
+  "checked_at": "2026-11-30T12:12:24.869495Z",
+  "details": "success rates: US 0.977, A 0.979",
+  "failures": []
+ },
+ "rule_change": "2026-11-30: crossed-below intact support zones (position crossed_below) no longer count toward support danger or nearest support distance; see RULE_CHANGE_20261130.md"
 }
