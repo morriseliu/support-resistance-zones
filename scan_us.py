@@ -387,7 +387,13 @@ def process_one(entry, session, period2, kline_dir, kline_cache_dir):
         # Engine close comes from its own last bar; keep the engine value but
         # only if the dates agree (they do: validation passed above).
         pass
-    sup_dists = [z["distance"] for z in supports + flipped_supports]
+    # Rule change 2026-11-30, same predicate as scan_a.build_record (see
+    # RULE_CHANGE_20261130.md): crossed-below intact support zones do not
+    # count toward support danger or the nearest support distance.
+    countable_supports = [z for z in supports
+                          if not (z.get("dir") == "S"
+                                  and z.get("position") == "crossed_below")]
+    sup_dists = [z["distance"] for z in countable_supports + flipped_supports]
     res_dists = [z["distance"] for z in resistances + flipped_resistances]
     nearest_sup = min(sup_dists) if sup_dists else None
     nearest_res = min(res_dists) if res_dists else None
