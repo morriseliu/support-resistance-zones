@@ -1,18 +1,19 @@
 {
- "snapshot_date_us": "2026-11-27",
- "snapshot_date_a": "2026-11-30",
- "generated_at": "2026-11-30T13:16:21.549319Z",
- "us_universe": 300,
- "a_universe": 1899,
- "us_success": 293,
- "a_success": 1859,
- "us_success_rate": 0.9767,
- "a_success_rate": 0.9789,
- "validation": {
-  "status": "PASS",
-  "checked_at": "2026-11-30T12:12:24.869495Z",
-  "details": "success rates: US 0.977, A 0.979",
-  "failures": []
- },
- "rule_change": "2026-11-30: crossed-below intact support zones (position crossed_below) no longer count toward support danger or nearest support distance, A shares and US stocks; see RULE_CHANGE_20261130.md"
+  "snapshot_date_us": "2026-11-27",
+  "snapshot_date_a": "2026-11-30",
+  "generated_at": "2026-11-30T14:19:32.419095Z",
+  "us_universe": 300,
+  "a_universe": 1899,
+  "us_success": 293,
+  "a_success": 1859,
+  "us_success_rate": 0.9767,
+  "a_success_rate": 0.9789,
+  "validation": {
+    "status": "PASS",
+    "checked_at": "2026-11-30T14:19:32.419095Z",
+    "details": "success rate: A 0.979; danger counts recomputed match summary; spot-check 600519 close/date match; zones identical to published scan except hold_* fields; US side unchanged from published 2026-11-27 snapshot",
+    "failures": []
+  },
+  "rule_change": "2026-11-30: crossed-below intact support zones (position crossed_below) no longer count toward support danger or nearest support distance, A shares and US stocks; see RULE_CHANGE_20261130.md. 2026-11-30 evening: flipped support zones must pass hold validation (at least one genuine retest hold after the flip, last event a hold) to count toward support danger; A shares only, US unchanged; see HOLD_VALIDATION_20261130.md",
+  "hold_validation_version": 1
 }
