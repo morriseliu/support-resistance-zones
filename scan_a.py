@@ -380,6 +380,83 @@ def nearest_distance(zones):
 
 
 
+HOLD_VALIDATION_VERSION = 1
+
+
+def validate_flipped_zone(zone, bars, benchmark_date):
+    """Hold-validation state machine for one flipped support zone.
+
+    Port of HOLD_VALIDATION_SPEC_DRAFT.md sec.2 (screen_flipped_hold.py
+    evaluate_zone), adopted by Liu 2026-11-30 ("筛得特别好，同步吧").
+    A flipped zone counts as support only if, after its flip day (first
+    close above hi after last_touch), its LAST event is a genuine hold:
+    low inside [lo, hi] and close back above hi. A close below lo
+    invalidates it until re-validated. A pierce-and-reclaim day
+    (low < lo, close > hi) is counted separately and changes nothing
+    (caliber A4, as screened); the flip day itself is not a hold (A1).
+    Bars: ascending dicts with date/low/close, already truncated to the
+    benchmark date (same bars the scanner analyzed). Returns the
+    hold_* fields attached to the zone record; never raises.
+    """
+    base = {"hold_status": "unverifiable", "hold_n": 0,
+            "hold_first": None, "hold_last": None,
+            "invalid_n": 0, "invalid_first": None, "invalid_last": None,
+            "through_reclaim_n": 0, "flip_day": None}
+    try:
+        lo = float(zone.get("lo"))
+        hi = float(zone.get("hi"))
+        last_touch = str(zone.get("last_touch"))[:10]
+    except (TypeError, ValueError):
+        return base
+    if not last_touch:
+        return base
+    seq = []
+    for b in bars:
+        d = str(b["date"])[:10]
+        if d > benchmark_date:
+            continue
+        try:
+            seq.append((d, float(b["low"]), float(b["close"])))
+        except (TypeError, ValueError, KeyError):
+            continue
+    if not seq:
+        return base
+    flip_idx = None
+    for i, (d, _low, close) in enumerate(seq):
+        if d > last_touch and close > hi:
+            flip_idx = i
+            break
+    if flip_idx is None:
+        return base
+    state = "unproven"
+    holds = 0
+    hold_first = hold_last = None
+    inv = 0
+    inv_first = inv_last = None
+    reclaim = 0
+    for (d, low, close) in seq[flip_idx + 1:]:
+        if lo <= low <= hi and close > hi:
+            holds += 1
+            hold_first = hold_first or d
+            hold_last = d
+            state = "valid"
+        elif close < lo:
+            inv += 1
+            inv_first = inv_first or d
+            inv_last = d
+            state = "invalid"
+        elif low < lo and close > hi:
+            reclaim += 1
+    base.update({
+        "hold_status": "valid" if state == "valid" else "invalid",
+        "hold_n": holds, "hold_first": hold_first, "hold_last": hold_last,
+        "invalid_n": inv, "invalid_first": inv_first,
+        "invalid_last": inv_last, "through_reclaim_n": reclaim,
+        "flip_day": seq[flip_idx][0],
+    })
+    return base
+
+
 def _is_crossed_below_support(z):
     """True for an intact support zone (dir S) whose close sits below its
     lower edge (position crossed_below). Rule change 2026-11-30, user-approved:
@@ -390,11 +467,22 @@ def _is_crossed_below_support(z):
     return z.get("dir") == "S" and z.get("position") == "crossed_below"
 
 
+def _is_uncounted_flipped_support(z):
+    """True for a flipped support zone that failed hold validation
+    (hold_status invalid/unverifiable). Hold-validation rule 2026-11-30,
+    user-adopted: such a zone no longer counts toward support danger or
+    the nearest support distance. Zones without a hold_status (older
+    code paths) still count, preserving backward compatibility."""
+    return z.get("hold_status") in ("invalid", "unverifiable")
+
+
 def countable_support_zones(supports, flip_sup):
     """Support zones that may count toward support danger: all supports and
-    flipped supports except crossed-below intact support zones."""
+    flipped supports except crossed-below intact support zones and
+    flipped supports that failed hold validation."""
     return [z for z in supports + flip_sup
-            if not _is_crossed_below_support(z)]
+            if not _is_crossed_below_support(z)
+            and not _is_uncounted_flipped_support(z)]
 
 
 def build_record(entry, result, benchmark_date):
@@ -496,6 +584,12 @@ def process_one(entry, benchmark_date, kline_dir, cache_dir, datalen, use_cache=
     except Exception as exc:  # noqa: BLE001
         err = "engine analyze failed: %s；close为快照价" % exc
         return build_record(entry, ("fail", err), benchmark_date), last_date
+    # Hold validation (rule 2026-11-30): attach the hold/invalidation
+    # state machine verdict to every flipped support zone, on the same
+    # bars the engine analyzed. build_record's countable filter then
+    # excludes unvalidated flipped zones from danger counting.
+    for z in out.get("flipped_supports") or []:
+        z.update(validate_flipped_zone(z, trunc, benchmark_date))
     return build_record(entry, ("ok", out), benchmark_date), last_date
 
 
@@ -672,6 +766,11 @@ def main(argv=None):
     elapsed = round(time.monotonic() - started, 1)
     failed_symbols = [{"symbol": r["symbol"], "reason": r["error"]}
                       for r in ordered_records if r["error"] is not None]
+    hv_counts = {"valid": 0, "invalid": 0, "unverifiable": 0}
+    for r in ordered_records:
+        for z in r.get("flipped_supports") or []:
+            hv_counts[z.get("hold_status") or "unverifiable"] = \
+                hv_counts.get(z.get("hold_status") or "unverifiable", 0) + 1
     summary = {
         "universe_before": universe_before,
         "filtered_counts": filt_counts,
@@ -684,6 +783,8 @@ def main(argv=None):
         "no_zone_count": sum(1 for r in ordered_records if not r["has_valid_zone"] and r["error"] is None),
         "support_danger_count": sum(1 for r in ordered_records if r["in_support_danger"]),
         "resistance_danger_count": sum(1 for r in ordered_records if r["in_resistance_danger"]),
+        "hold_validation": {"version": HOLD_VALIDATION_VERSION,
+                            "flipped_zones": hv_counts},
         "elapsed_seconds": elapsed,
         "benchmark_date": benchmark_date,
     }
@@ -698,6 +799,7 @@ def main(argv=None):
         "generated_at_utc": utc_now_iso(),
         "market": "A",
         "latest_close_date": latest_close_date,
+        "hold_validation_version": HOLD_VALIDATION_VERSION,
         "universe_count": len(ordered_records),
         "success": success,
         "failed": failed,
