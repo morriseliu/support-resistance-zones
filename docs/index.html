@@ -86,6 +86,12 @@ footer{color:#6b7280;font-size:12px;padding:20px;text-align:center}
 <button data-danger="support" class="on">支撑危险区</button>
 <button data-danger="resistance">压力危险区</button>
 </div>
+<div class="tabs danger" id="supKindTabs" style="display:none">
+<button data-kind="all" class="on">全部</button>
+<button data-kind="intact">完好支撑</button>
+<button data-kind="flipped">翻转支撑</button>
+</div>
+<p class="small">支撑危险区分两类：完好支撑指危险区里没有翻转区；翻转支撑指危险区里含有翻转区（同时有完好区的也归在翻转支撑里）。两类只数相加等于支撑危险区总数。</p>
 <div style="overflow-x:auto">
 <table>
 <thead><tr><th>代码 / 名称</th><th>收盘价</th><th>贴近的区</th><th>距离</th></tr></thead>
@@ -114,6 +120,6 @@ footer{color:#6b7280;font-size:12px;padding:20px;text-align:center}
 </section>
 </main>
 <footer>数据来源：美股 Yahoo 日 K 与 Nasdaq 市值筛选；A 股腾讯快照与新浪日 K。基准日与校验状态见页顶快照信息。规则全文见仓库冻结规格文件。</footer>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
