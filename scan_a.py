@@ -379,6 +379,24 @@ def nearest_distance(zones):
     return min(z["distance"] for z in zones)
 
 
+
+def _is_crossed_below_support(z):
+    """True for an intact support zone (dir S) whose close sits below its
+    lower edge (position crossed_below). Rule change 2026-11-30, user-approved:
+    such a zone no longer counts toward support danger or the nearest support
+    distance, even within the 0.5% crossed-edge tolerance -- the zone was
+    broken and price has only climbed back to its edge. Flipped supports
+    (dir R, position crossed_above) are unaffected."""
+    return z.get("dir") == "S" and z.get("position") == "crossed_below"
+
+
+def countable_support_zones(supports, flip_sup):
+    """Support zones that may count toward support danger: all supports and
+    flipped supports except crossed-below intact support zones."""
+    return [z for z in supports + flip_sup
+            if not _is_crossed_below_support(z)]
+
+
 def build_record(entry, result, benchmark_date):
     """result: (kind, payload) where kind is 'ok' with engine output, or
     'fail' with an error string."""
@@ -416,9 +434,12 @@ def build_record(entry, result, benchmark_date):
         "resistances": resistances,
         "flipped_supports": flip_sup,
         "flipped_resistances": flip_res,
-        "nearest_support_distance": nearest_distance(supports + flip_sup),
+        "nearest_support_distance": nearest_distance(
+            countable_support_zones(supports, flip_sup)),
         "nearest_resistance_distance": nearest_distance(resistances + flip_res),
-        "in_support_danger": any(z["distance"] <= NEAR_PCT for z in supports + flip_sup),
+        "in_support_danger": any(
+            z["distance"] <= NEAR_PCT
+            for z in countable_support_zones(supports, flip_sup)),
         "in_resistance_danger": any(z["distance"] <= NEAR_PCT for z in resistances + flip_res),
         "has_valid_zone": bool(supports or resistances or flip_sup or flip_res),
         "error": None,
