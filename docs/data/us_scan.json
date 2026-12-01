@@ -1272,7 +1272,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "AMZN",
@@ -1510,7 +1510,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "TSM",
@@ -1830,7 +1830,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "SPCX",
@@ -6716,7 +6716,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "PG",
@@ -7881,7 +7881,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "GE",
@@ -8924,7 +8924,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "NVS",
@@ -11187,7 +11187,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "RY",
@@ -12716,7 +12716,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "WFC",
@@ -13694,7 +13694,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "IBM",
@@ -14360,7 +14360,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "ANET",
@@ -14610,7 +14610,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "GILD",
@@ -17188,7 +17188,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "TD",
@@ -17392,7 +17392,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "TTE",
@@ -18983,7 +18983,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "ARM",
@@ -20737,7 +20737,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "DE",
@@ -21609,7 +21609,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "ADI",
@@ -22708,7 +22708,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "ACN",
@@ -24309,7 +24309,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "SMFG",
@@ -27680,7 +27680,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "SPOT",
@@ -28945,7 +28945,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "ETN",
@@ -29061,7 +29061,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "ADP",
@@ -33912,330 +33912,20 @@
     "symbol": "SNDK",
     "name": "Sandisk Corporation Common Stock",
     "market": "US",
-    "close": 89.83000183105469,
+    "close": null,
     "benchmark_date": "2026-11-30",
     "market_cap_usd": 109312491114.0,
     "currency": "USD",
-    "supports": [
-      {
-        "dir": "S",
-        "lo": 64.625,
-        "hi": 69.8228,
-        "width": 5.1978,
-        "atr_max": 7.8035,
-        "touches": [
-          {
-            "date": "2026-02-10",
-            "price": 67.5175
-          },
-          {
-            "date": "2026-03-09",
-            "price": 64.625
-          },
-          {
-            "date": "2026-03-30",
-            "price": 69.8228
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2026-02-10",
-        "last_touch": "2026-03-30",
-        "breaks_between": 0,
-        "worst_between": 65.91625213623047,
-        "breaks_after": 0,
-        "worst_after": 79.4175033569336,
-        "weekly_same_price": true,
-        "distance": 0.286543,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 22.875,
-        "hi": 24.9375,
-        "width": 2.0625,
-        "atr_max": 3.858,
-        "touches": [
-          {
-            "date": "2025-11-21",
-            "price": 22.875
-          },
-          {
-            "date": "2025-12-03",
-            "price": 23.4625
-          },
-          {
-            "date": "2025-12-16",
-            "price": 24.9375
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2025-11-21",
-        "last_touch": "2025-12-16",
-        "breaks_between": 0,
-        "worst_between": 24.297500610351562,
-        "breaks_after": 0,
-        "worst_after": 25.853750228881836,
-        "weekly_same_price": false,
-        "distance": 2.602206,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 5.0125,
-        "hi": 5.0375,
-        "width": 0.025,
-        "atr_max": 0.2509,
-        "touches": [
-          {
-            "date": "2025-07-16",
-            "price": 5.0375
-          },
-          {
-            "date": "2025-08-01",
-            "price": 5.0125
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-07-16",
-        "last_touch": "2025-08-01",
-        "breaks_between": 0,
-        "worst_between": 5.170000076293945,
-        "breaks_after": 0,
-        "worst_after": 5.086249828338623,
-        "weekly_same_price": true,
-        "distance": 16.832258,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "resistances": [
-      {
-        "dir": "R",
-        "lo": 225.9225,
-        "hi": 238.685,
-        "width": 12.7625,
-        "atr_max": 19.6821,
-        "touches": [
-          {
-            "date": "2026-08-17",
-            "price": 228.4987
-          },
-          {
-            "date": "2026-09-08",
-            "price": 225.9225
-          },
-          {
-            "date": "2026-09-22",
-            "price": 238.685
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2026-08-17",
-        "last_touch": "2026-09-22",
-        "breaks_between": 0,
-        "worst_between": 223.9774932861328,
-        "breaks_after": 0,
-        "worst_after": 227.0712432861328,
-        "weekly_same_price": true,
-        "distance": 0.602386,
-        "position": "below",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_supports": [
-      {
-        "dir": "R",
-        "lo": 83.5,
-        "hi": 86.4425,
-        "width": 2.9425,
-        "atr_max": 8.2909,
-        "touches": [
-          {
-            "date": "2026-02-12",
-            "price": 83.5
-          },
-          {
-            "date": "2026-02-23",
-            "price": 86.4425
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-02-12",
-        "last_touch": "2026-02-23",
-        "breaks_between": 0,
-        "worst_between": 81.24624633789062,
-        "breaks_after": 170,
-        "worst_after": 291.875,
-        "weekly_same_price": false,
-        "distance": 0.039188,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 6.8762,
-        "hi": 7.295,
-        "width": 0.4188,
-        "atr_max": null,
-        "touches": [
-          {
-            "date": "2025-02-25",
-            "price": 6.8762
-          },
-          {
-            "date": "2025-03-17",
-            "price": 7.295
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-02-25",
-        "last_touch": "2025-03-17",
-        "breaks_between": 0,
-        "worst_between": 6.852499961853027,
-        "breaks_after": 307,
-        "worst_after": 291.875,
-        "weekly_same_price": true,
-        "distance": 11.313914,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 5.9688,
-        "hi": 6.2275,
-        "width": 0.2587,
-        "atr_max": 0.2938,
-        "touches": [
-          {
-            "date": "2025-06-26",
-            "price": 6.2275
-          },
-          {
-            "date": "2025-07-10",
-            "price": 5.9688
-          },
-          {
-            "date": "2025-08-13",
-            "price": 6.0575
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2025-06-26",
-        "last_touch": "2025-08-13",
-        "breaks_between": 0,
-        "worst_between": 5.893750190734863,
-        "breaks_after": 311,
-        "worst_after": 291.875,
-        "weekly_same_price": true,
-        "distance": 13.424729,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_resistances": [
-      {
-        "dir": "S",
-        "lo": 159.6662,
-        "hi": 165.6288,
-        "width": 5.9625,
-        "atr_max": 27.4467,
-        "touches": [
-          {
-            "date": "2026-05-18",
-            "price": 159.6662
-          },
-          {
-            "date": "2026-07-17",
-            "price": 165.6288
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-05-18",
-        "last_touch": "2026-07-17",
-        "breaks_between": 0,
-        "worst_between": 172.9112548828125,
-        "breaks_after": 26,
-        "worst_after": 89.83000183105469,
-        "weekly_same_price": false,
-        "distance": 0.437389,
-        "position": "crossed_below",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 177.07,
-        "hi": 188.025,
-        "width": 10.955,
-        "atr_max": 16.7973,
-        "touches": [
-          {
-            "date": "2026-08-24",
-            "price": 177.07
-          },
-          {
-            "date": "2026-09-16",
-            "price": 188.025
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-08-24",
-        "last_touch": "2026-09-16",
-        "breaks_between": 0,
-        "worst_between": 185.09625244140625,
-        "breaks_after": 28,
-        "worst_after": 89.83000183105469,
-        "weekly_same_price": false,
-        "distance": 0.492686,
-        "position": "crossed_below",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 185.6275,
-        "hi": 189.295,
-        "width": 3.6675,
-        "atr_max": 29.9763,
-        "touches": [
-          {
-            "date": "2026-06-05",
-            "price": 189.295
-          },
-          {
-            "date": "2026-07-07",
-            "price": 185.6275
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-06-05",
-        "last_touch": "2026-07-07",
-        "breaks_between": 0,
-        "worst_between": 205.25,
-        "breaks_after": 49,
-        "worst_after": 89.83000183105469,
-        "weekly_same_price": false,
-        "distance": 0.516074,
-        "position": "crossed_below",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "nearest_support_distance": 0.039188,
-    "nearest_resistance_distance": 0.437389,
+    "supports": [],
+    "resistances": [],
+    "flipped_supports": [],
+    "flipped_resistances": [],
+    "nearest_support_distance": null,
+    "nearest_resistance_distance": null,
     "in_support_danger": false,
     "in_resistance_danger": false,
-    "has_valid_zone": true,
-    "error": null,
+    "has_valid_zone": false,
+    "error": "最后一条日期为2026-11-19，不是基准日2026-11-30",
     "is_new_danger": false
   },
   {
@@ -37945,7 +37635,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "GD",
@@ -44194,7 +43884,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "SHW",
@@ -44679,7 +44369,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "PWR",
@@ -52394,7 +52084,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "LYG",
@@ -55194,7 +54884,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "BCS",
@@ -56839,7 +56529,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "KMI",
@@ -57683,7 +57373,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "ASX",
@@ -60849,7 +60539,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "TDG",
@@ -62683,7 +62373,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "NU",
@@ -67989,7 +67679,7 @@
     "symbol": "IDXX",
     "name": "IDEXX Laboratories Inc. Common Stock",
     "market": "US",
-    "close": 709.2349853515625,
+    "close": 709.239990234375,
     "benchmark_date": "2026-11-30",
     "market_cap_usd": 56665445376.0,
     "currency": "USD",
@@ -68026,7 +67716,7 @@
         "breaks_after": 0,
         "worst_after": 513.1400146484375,
         "weekly_same_price": true,
-        "distance": 0.399134,
+        "distance": 0.399144,
         "position": "above",
         "flipped": false,
         "crossed_edge": false
@@ -68058,7 +67748,7 @@
         "breaks_after": 81,
         "worst_after": 766.6799926757812,
         "weekly_same_price": false,
-        "distance": 0.07234,
+        "distance": 0.072348,
         "position": "crossed_above",
         "flipped": true,
         "crossed_edge": false
@@ -68091,7 +67781,7 @@
         "breaks_after": 84,
         "worst_after": 766.6799926757812,
         "weekly_same_price": false,
-        "distance": 0.088619,
+        "distance": 0.088626,
         "position": "crossed_above",
         "flipped": true,
         "crossed_edge": false
@@ -68120,14 +67810,14 @@
         "breaks_after": 20,
         "worst_after": 719.22998046875,
         "weekly_same_price": false,
-        "distance": 0.170702,
+        "distance": 0.170711,
         "position": "crossed_above",
         "flipped": true,
         "crossed_edge": false
       }
     ],
     "flipped_resistances": [],
-    "nearest_support_distance": 0.07234,
+    "nearest_support_distance": 0.072348,
     "nearest_resistance_distance": null,
     "in_support_danger": false,
     "in_resistance_danger": false,
