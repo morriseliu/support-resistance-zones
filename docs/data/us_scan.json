@@ -32709,536 +32709,20 @@
     "symbol": "SNDK",
     "name": "Sandisk Corporation Common Stock",
     "market": "US",
-    "close": 90.06999969482422,
+    "close": null,
     "benchmark_date": "2026-12-02",
     "market_cap_usd": 115344143330.0,
     "currency": "USD",
-    "supports": [
-      {
-        "dir": "S",
-        "lo": 64.625,
-        "hi": 69.8229,
-        "width": 5.1979,
-        "atr_max": 7.8035,
-        "touches": [
-          {
-            "date": "2026-02-10",
-            "price": 67.5175
-          },
-          {
-            "date": "2026-03-09",
-            "price": 64.625
-          },
-          {
-            "date": "2026-03-30",
-            "price": 69.8229
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2026-02-10",
-        "last_touch": "2026-03-30",
-        "breaks_between": 0,
-        "worst_between": 65.91625213623047,
-        "breaks_after": 0,
-        "worst_after": 73.61000061035156,
-        "weekly_same_price": true,
-        "distance": 0.289978,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 22.875,
-        "hi": 24.9375,
-        "width": 2.0625,
-        "atr_max": 3.858,
-        "touches": [
-          {
-            "date": "2025-11-21",
-            "price": 22.875
-          },
-          {
-            "date": "2025-12-03",
-            "price": 23.4625
-          },
-          {
-            "date": "2025-12-16",
-            "price": 24.9375
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2025-11-21",
-        "last_touch": "2025-12-16",
-        "breaks_between": 0,
-        "worst_between": 24.297500610351562,
-        "breaks_after": 0,
-        "worst_after": 25.853750228881836,
-        "weekly_same_price": false,
-        "distance": 2.61183,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 5.0125,
-        "hi": 5.0375,
-        "width": 0.025,
-        "atr_max": 0.2509,
-        "touches": [
-          {
-            "date": "2025-07-16",
-            "price": 5.0375
-          },
-          {
-            "date": "2025-08-01",
-            "price": 5.0125
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-07-16",
-        "last_touch": "2025-08-01",
-        "breaks_between": 0,
-        "worst_between": 5.170000076293945,
-        "breaks_after": 0,
-        "worst_after": 5.086249828338623,
-        "weekly_same_price": true,
-        "distance": 16.879901,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "resistances": [
-      {
-        "dir": "R",
-        "lo": 225.9225,
-        "hi": 238.685,
-        "width": 12.7625,
-        "atr_max": 19.6821,
-        "touches": [
-          {
-            "date": "2026-08-17",
-            "price": 228.4987
-          },
-          {
-            "date": "2026-09-08",
-            "price": 225.9225
-          },
-          {
-            "date": "2026-09-22",
-            "price": 238.685
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2026-08-17",
-        "last_touch": "2026-09-22",
-        "breaks_between": 0,
-        "worst_between": 223.9774932861328,
-        "breaks_after": 0,
-        "worst_after": 227.0712432861328,
-        "weekly_same_price": true,
-        "distance": 0.601323,
-        "position": "below",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_supports": [
-      {
-        "dir": "R",
-        "lo": 83.5,
-        "hi": 86.4425,
-        "width": 2.9425,
-        "atr_max": 8.2909,
-        "touches": [
-          {
-            "date": "2026-02-12",
-            "price": 83.5
-          },
-          {
-            "date": "2026-02-23",
-            "price": 86.4425
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-02-12",
-        "last_touch": "2026-02-23",
-        "breaks_between": 0,
-        "worst_between": 81.24624633789062,
-        "breaks_after": 173,
-        "worst_after": 291.875,
-        "weekly_same_price": false,
-        "distance": 0.041964,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 6.8762,
-        "hi": 7.295,
-        "width": 0.4188,
-        "atr_max": null,
-        "touches": [
-          {
-            "date": "2025-02-25",
-            "price": 6.8762
-          },
-          {
-            "date": "2025-03-17",
-            "price": 7.295
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-02-25",
-        "last_touch": "2025-03-17",
-        "breaks_between": 0,
-        "worst_between": 6.852499961853027,
-        "breaks_after": 314,
-        "worst_after": 291.875,
-        "weekly_same_price": true,
-        "distance": 11.346813,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 5.9688,
-        "hi": 6.2275,
-        "width": 0.2587,
-        "atr_max": 0.2938,
-        "touches": [
-          {
-            "date": "2025-06-26",
-            "price": 6.2275
-          },
-          {
-            "date": "2025-07-10",
-            "price": 5.9688
-          },
-          {
-            "date": "2025-08-13",
-            "price": 6.0575
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2025-06-26",
-        "last_touch": "2025-08-13",
-        "breaks_between": 0,
-        "worst_between": 5.893750190734863,
-        "breaks_after": 318,
-        "worst_after": 291.875,
-        "weekly_same_price": true,
-        "distance": 13.463268,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_resistances": [
-      {
-        "dir": "S",
-        "lo": 159.6662,
-        "hi": 165.6288,
-        "width": 5.9625,
-        "atr_max": 27.4467,
-        "touches": [
-          {
-            "date": "2026-05-18",
-            "price": 159.6662
-          },
-          {
-            "date": "2026-07-17",
-            "price": 165.6288
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-05-18",
-        "last_touch": "2026-07-17",
-        "breaks_between": 0,
-        "worst_between": 172.9112548828125,
-        "breaks_after": 33,
-        "worst_after": 73.61000061035156,
-        "weekly_same_price": false,
-        "distance": 0.435886,
-        "position": "crossed_below",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 177.07,
-        "hi": 188.025,
-        "width": 10.955,
-        "atr_max": 16.7973,
-        "touches": [
-          {
-            "date": "2026-08-24",
-            "price": 177.07
-          },
-          {
-            "date": "2026-09-16",
-            "price": 188.025
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-08-24",
-        "last_touch": "2026-09-16",
-        "breaks_between": 0,
-        "worst_between": 185.09625244140625,
-        "breaks_after": 35,
-        "worst_after": 73.61000061035156,
-        "weekly_same_price": false,
-        "distance": 0.491331,
-        "position": "crossed_below",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 185.6275,
-        "hi": 189.295,
-        "width": 3.6675,
-        "atr_max": 29.9763,
-        "touches": [
-          {
-            "date": "2026-06-05",
-            "price": 189.295
-          },
-          {
-            "date": "2026-07-07",
-            "price": 185.6275
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-06-05",
-        "last_touch": "2026-07-07",
-        "breaks_between": 0,
-        "worst_between": 205.25,
-        "breaks_after": 56,
-        "worst_after": 73.61000061035156,
-        "weekly_same_price": false,
-        "distance": 0.514781,
-        "position": "crossed_below",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "nearest_support_distance": 0.041964,
-    "nearest_resistance_distance": 0.435886,
+    "supports": [],
+    "resistances": [],
+    "flipped_supports": [],
+    "flipped_resistances": [],
+    "nearest_support_distance": null,
+    "nearest_resistance_distance": null,
     "in_support_danger": false,
     "in_resistance_danger": false,
-    "has_valid_zone": true,
-    "error": null,
-    "is_new_danger": false
-  },
-  {
-    "symbol": "BMO",
-    "name": "Bank Of Montreal Common Stock",
-    "market": "US",
-    "close": 162.80999755859375,
-    "benchmark_date": "2026-12-02",
-    "market_cap_usd": 113154065261.0,
-    "currency": "USD",
-    "supports": [
-      {
-        "dir": "S",
-        "lo": 146.35,
-        "hi": 149.07,
-        "width": 2.72,
-        "atr_max": 3.0307,
-        "touches": [
-          {
-            "date": "2026-04-30",
-            "price": 146.35
-          },
-          {
-            "date": "2026-05-13",
-            "price": 149.07
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-04-30",
-        "last_touch": "2026-05-13",
-        "breaks_between": 0,
-        "worst_between": 149.9600067138672,
-        "breaks_after": 0,
-        "worst_after": 152.47999572753906,
-        "weekly_same_price": false,
-        "distance": 0.092171,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "resistances": [
-      {
-        "dir": "R",
-        "lo": 177.13,
-        "hi": 178.91,
-        "width": 1.78,
-        "atr_max": 3.9164,
-        "touches": [
-          {
-            "date": "2026-09-03",
-            "price": 177.13
-          },
-          {
-            "date": "2026-09-22",
-            "price": 177.66
-          },
-          {
-            "date": "2026-11-05",
-            "price": 178.91
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2026-09-03",
-        "last_touch": "2026-11-05",
-        "breaks_between": 0,
-        "worst_between": 177.47000122070312,
-        "breaks_after": 0,
-        "worst_after": 174.0800018310547,
-        "weekly_same_price": false,
-        "distance": 0.080845,
-        "position": "below",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_supports": [
-      {
-        "dir": "R",
-        "lo": 154.48,
-        "hi": 156.0,
-        "width": 1.52,
-        "atr_max": 2.9657,
-        "touches": [
-          {
-            "date": "2026-04-21",
-            "price": 154.48
-          },
-          {
-            "date": "2026-05-07",
-            "price": 156.0
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-04-21",
-        "last_touch": "2026-05-07",
-        "breaks_between": 0,
-        "worst_between": 155.02000427246094,
-        "breaks_after": 136,
-        "worst_after": 185.80999755859375,
-        "weekly_same_price": false,
-        "distance": 0.043654,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 146.35,
-        "hi": 149.01,
-        "width": 2.66,
-        "atr_max": 3.105,
-        "touches": [
-          {
-            "date": "2026-02-11",
-            "price": 146.35
-          },
-          {
-            "date": "2026-02-25",
-            "price": 149.01
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-02-11",
-        "last_touch": "2026-02-25",
-        "breaks_between": 0,
-        "worst_between": 146.0,
-        "breaks_after": 160,
-        "worst_after": 185.80999755859375,
-        "weekly_same_price": true,
-        "distance": 0.092611,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 131.26,
-        "hi": 132.96,
-        "width": 1.7,
-        "atr_max": 2.3871,
-        "touches": [
-          {
-            "date": "2025-09-17",
-            "price": 131.26
-          },
-          {
-            "date": "2025-09-29",
-            "price": 131.36
-          },
-          {
-            "date": "2025-12-12",
-            "price": 132.96
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2025-09-17",
-        "last_touch": "2025-12-12",
-        "breaks_between": 0,
-        "worst_between": 132.08999633789062,
-        "breaks_after": 224,
-        "worst_after": 185.80999755859375,
-        "weekly_same_price": true,
-        "distance": 0.224504,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_resistances": [
-      {
-        "dir": "S",
-        "lo": 172.79,
-        "hi": 175.19,
-        "width": 2.4,
-        "atr_max": 3.3079,
-        "touches": [
-          {
-            "date": "2026-07-02",
-            "price": 172.79
-          },
-          {
-            "date": "2026-07-29",
-            "price": 175.19
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-07-02",
-        "last_touch": "2026-07-29",
-        "breaks_between": 0,
-        "worst_between": 174.50999450683594,
-        "breaks_after": 49,
-        "worst_after": 156.2899932861328,
-        "weekly_same_price": false,
-        "distance": 0.057758,
-        "position": "crossed_below",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "nearest_support_distance": 0.043654,
-    "nearest_resistance_distance": 0.057758,
-    "in_support_danger": false,
-    "in_resistance_danger": false,
-    "has_valid_zone": true,
-    "error": null,
+    "has_valid_zone": false,
+    "error": "最后一条日期为2026-11-19，不是基准日2026-12-02",
     "is_new_danger": false
   },
   {
@@ -33724,6 +33208,212 @@
     ],
     "nearest_support_distance": 0.094309,
     "nearest_resistance_distance": 0.097833,
+    "in_support_danger": false,
+    "in_resistance_danger": false,
+    "has_valid_zone": true,
+    "error": null,
+    "is_new_danger": false
+  },
+  {
+    "symbol": "BMO",
+    "name": "Bank Of Montreal Common Stock",
+    "market": "US",
+    "close": 162.80999755859375,
+    "benchmark_date": "2026-12-02",
+    "market_cap_usd": 112351156005.0,
+    "currency": "USD",
+    "supports": [
+      {
+        "dir": "S",
+        "lo": 146.35,
+        "hi": 149.07,
+        "width": 2.72,
+        "atr_max": 3.0307,
+        "touches": [
+          {
+            "date": "2026-04-30",
+            "price": 146.35
+          },
+          {
+            "date": "2026-05-13",
+            "price": 149.07
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-04-30",
+        "last_touch": "2026-05-13",
+        "breaks_between": 0,
+        "worst_between": 149.9600067138672,
+        "breaks_after": 0,
+        "worst_after": 152.47999572753906,
+        "weekly_same_price": false,
+        "distance": 0.092171,
+        "position": "above",
+        "flipped": false,
+        "crossed_edge": false
+      }
+    ],
+    "resistances": [
+      {
+        "dir": "R",
+        "lo": 177.13,
+        "hi": 178.91,
+        "width": 1.78,
+        "atr_max": 3.9164,
+        "touches": [
+          {
+            "date": "2026-09-03",
+            "price": 177.13
+          },
+          {
+            "date": "2026-09-22",
+            "price": 177.66
+          },
+          {
+            "date": "2026-11-05",
+            "price": 178.91
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2026-09-03",
+        "last_touch": "2026-11-05",
+        "breaks_between": 0,
+        "worst_between": 177.47000122070312,
+        "breaks_after": 0,
+        "worst_after": 174.0800018310547,
+        "weekly_same_price": false,
+        "distance": 0.080845,
+        "position": "below",
+        "flipped": false,
+        "crossed_edge": false
+      }
+    ],
+    "flipped_supports": [
+      {
+        "dir": "R",
+        "lo": 154.48,
+        "hi": 156.0,
+        "width": 1.52,
+        "atr_max": 2.9657,
+        "touches": [
+          {
+            "date": "2026-04-21",
+            "price": 154.48
+          },
+          {
+            "date": "2026-05-07",
+            "price": 156.0
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-04-21",
+        "last_touch": "2026-05-07",
+        "breaks_between": 0,
+        "worst_between": 155.02000427246094,
+        "breaks_after": 136,
+        "worst_after": 185.80999755859375,
+        "weekly_same_price": false,
+        "distance": 0.043654,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
+        "lo": 146.35,
+        "hi": 149.01,
+        "width": 2.66,
+        "atr_max": 3.105,
+        "touches": [
+          {
+            "date": "2026-02-11",
+            "price": 146.35
+          },
+          {
+            "date": "2026-02-25",
+            "price": 149.01
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-02-11",
+        "last_touch": "2026-02-25",
+        "breaks_between": 0,
+        "worst_between": 146.0,
+        "breaks_after": 160,
+        "worst_after": 185.80999755859375,
+        "weekly_same_price": true,
+        "distance": 0.092611,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
+        "lo": 131.26,
+        "hi": 132.96,
+        "width": 1.7,
+        "atr_max": 2.3871,
+        "touches": [
+          {
+            "date": "2025-09-17",
+            "price": 131.26
+          },
+          {
+            "date": "2025-09-29",
+            "price": 131.36
+          },
+          {
+            "date": "2025-12-12",
+            "price": 132.96
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2025-09-17",
+        "last_touch": "2025-12-12",
+        "breaks_between": 0,
+        "worst_between": 132.08999633789062,
+        "breaks_after": 224,
+        "worst_after": 185.80999755859375,
+        "weekly_same_price": true,
+        "distance": 0.224504,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      }
+    ],
+    "flipped_resistances": [
+      {
+        "dir": "S",
+        "lo": 172.79,
+        "hi": 175.19,
+        "width": 2.4,
+        "atr_max": 3.3079,
+        "touches": [
+          {
+            "date": "2026-07-02",
+            "price": 172.79
+          },
+          {
+            "date": "2026-07-29",
+            "price": 175.19
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-07-02",
+        "last_touch": "2026-07-29",
+        "breaks_between": 0,
+        "worst_between": 174.50999450683594,
+        "breaks_after": 49,
+        "worst_after": 156.2899932861328,
+        "weekly_same_price": false,
+        "distance": 0.057758,
+        "position": "crossed_below",
+        "flipped": true,
+        "crossed_edge": false
+      }
+    ],
+    "nearest_support_distance": 0.043654,
+    "nearest_resistance_distance": 0.057758,
     "in_support_danger": false,
     "in_resistance_danger": false,
     "has_valid_zone": true,
@@ -35968,232 +35658,6 @@
     "is_new_danger": false
   },
   {
-    "symbol": "BNS",
-    "name": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
-    "market": "US",
-    "close": 84.16000366210938,
-    "benchmark_date": "2026-12-02",
-    "market_cap_usd": 103234156344.0,
-    "currency": "USD",
-    "supports": [
-      {
-        "dir": "S",
-        "lo": 84.22,
-        "hi": 85.79,
-        "width": 1.57,
-        "atr_max": 1.6179,
-        "touches": [
-          {
-            "date": "2026-07-08",
-            "price": 84.22
-          },
-          {
-            "date": "2026-07-23",
-            "price": 85.79
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-07-08",
-        "last_touch": "2026-07-23",
-        "breaks_between": 0,
-        "worst_between": 86.05999755859375,
-        "breaks_after": 3,
-        "worst_after": 83.62999725341797,
-        "weekly_same_price": false,
-        "distance": 0.000712,
-        "position": "crossed_below",
-        "flipped": false,
-        "crossed_edge": true
-      },
-      {
-        "dir": "S",
-        "lo": 65.99,
-        "hi": 67.05,
-        "width": 1.06,
-        "atr_max": 1.2636,
-        "touches": [
-          {
-            "date": "2025-11-21",
-            "price": 65.99
-          },
-          {
-            "date": "2026-03-30",
-            "price": 67.05
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-11-21",
-        "last_touch": "2026-03-30",
-        "breaks_between": 0,
-        "worst_between": 66.58999633789062,
-        "breaks_after": 0,
-        "worst_after": 69.30999755859375,
-        "weekly_same_price": true,
-        "distance": 0.255183,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 53.74,
-        "hi": 54.32,
-        "width": 0.58,
-        "atr_max": 0.6257,
-        "touches": [
-          {
-            "date": "2025-06-23",
-            "price": 53.74
-          },
-          {
-            "date": "2025-07-14",
-            "price": 54.32
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-06-23",
-        "last_touch": "2025-07-14",
-        "breaks_between": 0,
-        "worst_between": 54.2599983215332,
-        "breaks_after": 0,
-        "worst_after": 54.5,
-        "weekly_same_price": false,
-        "distance": 0.549337,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "resistances": [],
-    "flipped_supports": [
-      {
-        "dir": "R",
-        "lo": 78.28,
-        "hi": 79.0,
-        "width": 0.72,
-        "atr_max": 1.3007,
-        "touches": [
-          {
-            "date": "2026-02-11",
-            "price": 78.28
-          },
-          {
-            "date": "2026-05-07",
-            "price": 79.0
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-02-11",
-        "last_touch": "2026-05-07",
-        "breaks_between": 0,
-        "worst_between": 78.44999694824219,
-        "breaks_after": 134,
-        "worst_after": 96.43000030517578,
-        "weekly_same_price": true,
-        "distance": 0.065317,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 65.52,
-        "hi": 66.1,
-        "width": 0.58,
-        "atr_max": 0.6436,
-        "touches": [
-          {
-            "date": "2025-10-03",
-            "price": 65.52
-          },
-          {
-            "date": "2025-10-28",
-            "price": 66.1
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-10-03",
-        "last_touch": "2025-10-28",
-        "breaks_between": 0,
-        "worst_between": 65.37000274658203,
-        "breaks_after": 268,
-        "worst_after": 96.43000030517578,
-        "weekly_same_price": false,
-        "distance": 0.273222,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 55.24,
-        "hi": 55.82,
-        "width": 0.58,
-        "atr_max": 0.62,
-        "touches": [
-          {
-            "date": "2025-06-16",
-            "price": 55.24
-          },
-          {
-            "date": "2025-07-01",
-            "price": 55.82
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-06-16",
-        "last_touch": "2025-07-01",
-        "breaks_between": 0,
-        "worst_between": 55.27000045776367,
-        "breaks_after": 340,
-        "worst_after": 96.43000030517578,
-        "weekly_same_price": false,
-        "distance": 0.507703,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_resistances": [
-      {
-        "dir": "S",
-        "lo": 85.97,
-        "hi": 86.42,
-        "width": 0.45,
-        "atr_max": 1.5571,
-        "touches": [
-          {
-            "date": "2026-08-24",
-            "price": 85.97
-          },
-          {
-            "date": "2026-10-08",
-            "price": 86.42
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-08-24",
-        "last_touch": "2026-10-08",
-        "breaks_between": 0,
-        "worst_between": 87.2300033569336,
-        "breaks_after": 9,
-        "worst_after": 83.62999725341797,
-        "weekly_same_price": true,
-        "distance": 0.021054,
-        "position": "crossed_below",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "nearest_support_distance": 0.065317,
-    "nearest_resistance_distance": 0.021054,
-    "in_support_danger": false,
-    "in_resistance_danger": true,
-    "has_valid_zone": true,
-    "error": null,
-    "is_new_danger": false
-  },
-  {
     "symbol": "MPC",
     "name": "Marathon Petroleum Corporation Common Stock",
     "market": "US",
@@ -37718,6 +37182,232 @@
     "nearest_resistance_distance": 0.090635,
     "in_support_danger": true,
     "in_resistance_danger": false,
+    "has_valid_zone": true,
+    "error": null,
+    "is_new_danger": false
+  },
+  {
+    "symbol": "BNS",
+    "name": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
+    "market": "US",
+    "close": 84.16000366210938,
+    "benchmark_date": "2026-12-02",
+    "market_cap_usd": 101839339884.0,
+    "currency": "USD",
+    "supports": [
+      {
+        "dir": "S",
+        "lo": 84.22,
+        "hi": 85.79,
+        "width": 1.57,
+        "atr_max": 1.6179,
+        "touches": [
+          {
+            "date": "2026-07-08",
+            "price": 84.22
+          },
+          {
+            "date": "2026-07-23",
+            "price": 85.79
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-07-08",
+        "last_touch": "2026-07-23",
+        "breaks_between": 0,
+        "worst_between": 86.05999755859375,
+        "breaks_after": 3,
+        "worst_after": 83.62999725341797,
+        "weekly_same_price": false,
+        "distance": 0.000712,
+        "position": "crossed_below",
+        "flipped": false,
+        "crossed_edge": true
+      },
+      {
+        "dir": "S",
+        "lo": 65.99,
+        "hi": 67.05,
+        "width": 1.06,
+        "atr_max": 1.2636,
+        "touches": [
+          {
+            "date": "2025-11-21",
+            "price": 65.99
+          },
+          {
+            "date": "2026-03-30",
+            "price": 67.05
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2025-11-21",
+        "last_touch": "2026-03-30",
+        "breaks_between": 0,
+        "worst_between": 66.58999633789062,
+        "breaks_after": 0,
+        "worst_after": 69.30999755859375,
+        "weekly_same_price": true,
+        "distance": 0.255183,
+        "position": "above",
+        "flipped": false,
+        "crossed_edge": false
+      },
+      {
+        "dir": "S",
+        "lo": 53.74,
+        "hi": 54.32,
+        "width": 0.58,
+        "atr_max": 0.6257,
+        "touches": [
+          {
+            "date": "2025-06-23",
+            "price": 53.74
+          },
+          {
+            "date": "2025-07-14",
+            "price": 54.32
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2025-06-23",
+        "last_touch": "2025-07-14",
+        "breaks_between": 0,
+        "worst_between": 54.2599983215332,
+        "breaks_after": 0,
+        "worst_after": 54.5,
+        "weekly_same_price": false,
+        "distance": 0.549337,
+        "position": "above",
+        "flipped": false,
+        "crossed_edge": false
+      }
+    ],
+    "resistances": [],
+    "flipped_supports": [
+      {
+        "dir": "R",
+        "lo": 78.28,
+        "hi": 79.0,
+        "width": 0.72,
+        "atr_max": 1.3007,
+        "touches": [
+          {
+            "date": "2026-02-11",
+            "price": 78.28
+          },
+          {
+            "date": "2026-05-07",
+            "price": 79.0
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-02-11",
+        "last_touch": "2026-05-07",
+        "breaks_between": 0,
+        "worst_between": 78.44999694824219,
+        "breaks_after": 134,
+        "worst_after": 96.43000030517578,
+        "weekly_same_price": true,
+        "distance": 0.065317,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
+        "lo": 65.52,
+        "hi": 66.1,
+        "width": 0.58,
+        "atr_max": 0.6436,
+        "touches": [
+          {
+            "date": "2025-10-03",
+            "price": 65.52
+          },
+          {
+            "date": "2025-10-28",
+            "price": 66.1
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2025-10-03",
+        "last_touch": "2025-10-28",
+        "breaks_between": 0,
+        "worst_between": 65.37000274658203,
+        "breaks_after": 268,
+        "worst_after": 96.43000030517578,
+        "weekly_same_price": false,
+        "distance": 0.273222,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
+        "lo": 55.24,
+        "hi": 55.82,
+        "width": 0.58,
+        "atr_max": 0.62,
+        "touches": [
+          {
+            "date": "2025-06-16",
+            "price": 55.24
+          },
+          {
+            "date": "2025-07-01",
+            "price": 55.82
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2025-06-16",
+        "last_touch": "2025-07-01",
+        "breaks_between": 0,
+        "worst_between": 55.27000045776367,
+        "breaks_after": 340,
+        "worst_after": 96.43000030517578,
+        "weekly_same_price": false,
+        "distance": 0.507703,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      }
+    ],
+    "flipped_resistances": [
+      {
+        "dir": "S",
+        "lo": 85.97,
+        "hi": 86.42,
+        "width": 0.45,
+        "atr_max": 1.5571,
+        "touches": [
+          {
+            "date": "2026-08-24",
+            "price": 85.97
+          },
+          {
+            "date": "2026-10-08",
+            "price": 86.42
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-08-24",
+        "last_touch": "2026-10-08",
+        "breaks_between": 0,
+        "worst_between": 87.2300033569336,
+        "breaks_after": 9,
+        "worst_after": 83.62999725341797,
+        "weekly_same_price": true,
+        "distance": 0.021054,
+        "position": "crossed_below",
+        "flipped": true,
+        "crossed_edge": false
+      }
+    ],
+    "nearest_support_distance": 0.065317,
+    "nearest_resistance_distance": 0.021054,
+    "in_support_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -40954,7 +40644,7 @@
   },
   {
     "symbol": "BN",
-    "name": "Brookfield Corporation Class A Limited Voting Shares",
+    "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
     "market": "US",
     "close": 43.040000915527344,
     "benchmark_date": "2026-12-02",
@@ -62991,6 +62681,215 @@
     "is_new_danger": false
   },
   {
+    "symbol": "DEO",
+    "name": "Diageo plc Common Stock",
+    "market": "US",
+    "close": 103.5999984741211,
+    "benchmark_date": "2026-12-02",
+    "market_cap_usd": 63005166504.0,
+    "currency": "USD",
+    "supports": [
+      {
+        "dir": "S",
+        "lo": 77.12,
+        "hi": 78.6,
+        "width": 1.48,
+        "atr_max": 1.9457,
+        "touches": [
+          {
+            "date": "2026-04-29",
+            "price": 77.12
+          },
+          {
+            "date": "2026-06-03",
+            "price": 78.6
+          },
+          {
+            "date": "2026-06-17",
+            "price": 78.49
+          },
+          {
+            "date": "2026-07-01",
+            "price": 77.79
+          }
+        ],
+        "n_touches": 4,
+        "first_touch": "2026-04-29",
+        "last_touch": "2026-07-01",
+        "breaks_between": 0,
+        "worst_between": 78.51000213623047,
+        "breaks_after": 0,
+        "worst_after": 80.61000061035156,
+        "weekly_same_price": true,
+        "distance": 0.318066,
+        "position": "above",
+        "flipped": false,
+        "crossed_edge": false
+      },
+      {
+        "dir": "S",
+        "lo": 72.45,
+        "hi": 72.98,
+        "width": 0.53,
+        "atr_max": 1.6486,
+        "touches": [
+          {
+            "date": "2026-03-24",
+            "price": 72.45
+          },
+          {
+            "date": "2026-04-02",
+            "price": 72.98
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-03-24",
+        "last_touch": "2026-04-02",
+        "breaks_between": 0,
+        "worst_between": 73.44999694824219,
+        "breaks_after": 0,
+        "worst_after": 74.12000274658203,
+        "weekly_same_price": true,
+        "distance": 0.419567,
+        "position": "above",
+        "flipped": false,
+        "crossed_edge": false
+      }
+    ],
+    "resistances": [
+      {
+        "dir": "R",
+        "lo": 116.41,
+        "hi": 116.69,
+        "width": 0.28,
+        "atr_max": 2.2571,
+        "touches": [
+          {
+            "date": "2025-05-08",
+            "price": 116.69
+          },
+          {
+            "date": "2025-08-22",
+            "price": 116.41
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2025-05-08",
+        "last_touch": "2025-08-22",
+        "breaks_between": 0,
+        "worst_between": 115.38999938964844,
+        "breaks_after": 0,
+        "worst_after": 113.63999938964844,
+        "weekly_same_price": true,
+        "distance": 0.110042,
+        "position": "below",
+        "flipped": false,
+        "crossed_edge": false
+      }
+    ],
+    "flipped_supports": [
+      {
+        "dir": "R",
+        "lo": 102.72,
+        "hi": 102.74,
+        "width": 0.02,
+        "atr_max": 2.5514,
+        "touches": [
+          {
+            "date": "2026-02-24",
+            "price": 102.74
+          },
+          {
+            "date": "2026-11-16",
+            "price": 102.72
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-02-24",
+        "last_touch": "2026-11-16",
+        "breaks_between": 0,
+        "worst_between": 101.58999633789062,
+        "breaks_after": 1,
+        "worst_after": 103.5999984741211,
+        "weekly_same_price": true,
+        "distance": 0.008371,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
+        "lo": 99.58,
+        "hi": 101.25,
+        "width": 1.67,
+        "atr_max": 2.0779,
+        "touches": [
+          {
+            "date": "2025-10-16",
+            "price": 99.58
+          },
+          {
+            "date": "2026-02-12",
+            "price": 101.25
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2025-10-16",
+        "last_touch": "2026-02-12",
+        "breaks_between": 0,
+        "worst_between": 100.80999755859375,
+        "breaks_after": 8,
+        "worst_after": 103.5999984741211,
+        "weekly_same_price": false,
+        "distance": 0.02321,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
+        "lo": 96.99,
+        "hi": 97.13,
+        "width": 0.14,
+        "atr_max": 2.5764,
+        "touches": [
+          {
+            "date": "2026-08-10",
+            "price": 97.13
+          },
+          {
+            "date": "2026-08-24",
+            "price": 96.99
+          },
+          {
+            "date": "2026-10-23",
+            "price": 96.99
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2026-08-10",
+        "last_touch": "2026-10-23",
+        "breaks_between": 0,
+        "worst_between": 96.69000244140625,
+        "breaks_after": 20,
+        "worst_after": 103.5999984741211,
+        "weekly_same_price": true,
+        "distance": 0.066612,
+        "position": "crossed_above",
+        "flipped": true,
+        "crossed_edge": false
+      }
+    ],
+    "flipped_resistances": [],
+    "nearest_support_distance": 0.008371,
+    "nearest_resistance_distance": 0.110042,
+    "in_support_danger": true,
+    "in_resistance_danger": false,
+    "has_valid_zone": true,
+    "error": null,
+    "is_new_danger": false
+  },
+  {
     "symbol": "NDAQ",
     "name": "Nasdaq Inc. Common Stock",
     "market": "US",
@@ -67273,215 +67172,6 @@
     "is_new_danger": false
   },
   {
-    "symbol": "DEO",
-    "name": "Diageo plc Common Stock",
-    "market": "US",
-    "close": 103.5999984741211,
-    "benchmark_date": "2026-12-02",
-    "market_cap_usd": 57674500905.0,
-    "currency": "USD",
-    "supports": [
-      {
-        "dir": "S",
-        "lo": 77.12,
-        "hi": 78.6,
-        "width": 1.48,
-        "atr_max": 1.9457,
-        "touches": [
-          {
-            "date": "2026-04-29",
-            "price": 77.12
-          },
-          {
-            "date": "2026-06-03",
-            "price": 78.6
-          },
-          {
-            "date": "2026-06-17",
-            "price": 78.49
-          },
-          {
-            "date": "2026-07-01",
-            "price": 77.79
-          }
-        ],
-        "n_touches": 4,
-        "first_touch": "2026-04-29",
-        "last_touch": "2026-07-01",
-        "breaks_between": 0,
-        "worst_between": 78.51000213623047,
-        "breaks_after": 0,
-        "worst_after": 80.61000061035156,
-        "weekly_same_price": true,
-        "distance": 0.318066,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 72.45,
-        "hi": 72.98,
-        "width": 0.53,
-        "atr_max": 1.6486,
-        "touches": [
-          {
-            "date": "2026-03-24",
-            "price": 72.45
-          },
-          {
-            "date": "2026-04-02",
-            "price": 72.98
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-03-24",
-        "last_touch": "2026-04-02",
-        "breaks_between": 0,
-        "worst_between": 73.44999694824219,
-        "breaks_after": 0,
-        "worst_after": 74.12000274658203,
-        "weekly_same_price": true,
-        "distance": 0.419567,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "resistances": [
-      {
-        "dir": "R",
-        "lo": 116.41,
-        "hi": 116.69,
-        "width": 0.28,
-        "atr_max": 2.2571,
-        "touches": [
-          {
-            "date": "2025-05-08",
-            "price": 116.69
-          },
-          {
-            "date": "2025-08-22",
-            "price": 116.41
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-05-08",
-        "last_touch": "2025-08-22",
-        "breaks_between": 0,
-        "worst_between": 115.38999938964844,
-        "breaks_after": 0,
-        "worst_after": 113.63999938964844,
-        "weekly_same_price": true,
-        "distance": 0.110042,
-        "position": "below",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_supports": [
-      {
-        "dir": "R",
-        "lo": 102.72,
-        "hi": 102.74,
-        "width": 0.02,
-        "atr_max": 2.5514,
-        "touches": [
-          {
-            "date": "2026-02-24",
-            "price": 102.74
-          },
-          {
-            "date": "2026-11-16",
-            "price": 102.72
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-02-24",
-        "last_touch": "2026-11-16",
-        "breaks_between": 0,
-        "worst_between": 101.58999633789062,
-        "breaks_after": 1,
-        "worst_after": 103.5999984741211,
-        "weekly_same_price": true,
-        "distance": 0.008371,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 99.58,
-        "hi": 101.25,
-        "width": 1.67,
-        "atr_max": 2.0779,
-        "touches": [
-          {
-            "date": "2025-10-16",
-            "price": 99.58
-          },
-          {
-            "date": "2026-02-12",
-            "price": 101.25
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2025-10-16",
-        "last_touch": "2026-02-12",
-        "breaks_between": 0,
-        "worst_between": 100.80999755859375,
-        "breaks_after": 8,
-        "worst_after": 103.5999984741211,
-        "weekly_same_price": false,
-        "distance": 0.02321,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 96.99,
-        "hi": 97.13,
-        "width": 0.14,
-        "atr_max": 2.5764,
-        "touches": [
-          {
-            "date": "2026-08-10",
-            "price": 97.13
-          },
-          {
-            "date": "2026-08-24",
-            "price": 96.99
-          },
-          {
-            "date": "2026-10-23",
-            "price": 96.99
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2026-08-10",
-        "last_touch": "2026-10-23",
-        "breaks_between": 0,
-        "worst_between": 96.69000244140625,
-        "breaks_after": 20,
-        "worst_after": 103.5999984741211,
-        "weekly_same_price": true,
-        "distance": 0.066612,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_resistances": [],
-    "nearest_support_distance": 0.008371,
-    "nearest_resistance_distance": 0.110042,
-    "in_support_danger": true,
-    "in_resistance_danger": false,
-    "has_valid_zone": true,
-    "error": null,
-    "is_new_danger": false
-  },
-  {
     "symbol": "OKE",
     "name": "ONEOK Inc. Common Stock",
     "market": "US",
@@ -69623,240 +69313,6 @@
     "is_new_danger": false
   },
   {
-    "symbol": "CCEP",
-    "name": "Coca-Cola Europacific Partners plc Ordinary Shares",
-    "market": "US",
-    "close": 118.44999694824219,
-    "benchmark_date": "2026-12-02",
-    "market_cap_usd": 53774219189.0,
-    "currency": "USD",
-    "supports": [
-      {
-        "dir": "S",
-        "lo": 99.0,
-        "hi": 100.06,
-        "width": 1.06,
-        "atr_max": 2.2886,
-        "touches": [
-          {
-            "date": "2026-09-23",
-            "price": 99.0
-          },
-          {
-            "date": "2026-10-05",
-            "price": 100.06
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-09-23",
-        "last_touch": "2026-10-05",
-        "breaks_between": 0,
-        "worst_between": 100.30999755859375,
-        "breaks_after": 0,
-        "worst_after": 100.86000061035156,
-        "weekly_same_price": true,
-        "distance": 0.18379,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 89.24,
-        "hi": 89.72,
-        "width": 0.48,
-        "atr_max": 2.3929,
-        "touches": [
-          {
-            "date": "2026-03-31",
-            "price": 89.72
-          },
-          {
-            "date": "2026-05-15",
-            "price": 89.3
-          },
-          {
-            "date": "2026-06-01",
-            "price": 89.24
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2026-03-31",
-        "last_touch": "2026-06-01",
-        "breaks_between": 0,
-        "worst_between": 89.36000061035156,
-        "breaks_after": 0,
-        "worst_after": 91.0,
-        "weekly_same_price": true,
-        "distance": 0.320218,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "S",
-        "lo": 84.66,
-        "hi": 85.72,
-        "width": 1.06,
-        "atr_max": 1.7486,
-        "touches": [
-          {
-            "date": "2025-05-14",
-            "price": 85.65
-          },
-          {
-            "date": "2025-11-04",
-            "price": 85.72
-          },
-          {
-            "date": "2026-01-07",
-            "price": 84.66
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2025-05-14",
-        "last_touch": "2026-01-07",
-        "breaks_between": 0,
-        "worst_between": 85.70999908447266,
-        "breaks_after": 0,
-        "worst_after": 87.88999938964844,
-        "weekly_same_price": true,
-        "distance": 0.381825,
-        "position": "above",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "resistances": [
-      {
-        "dir": "R",
-        "lo": 119.09,
-        "hi": 120.41,
-        "width": 1.32,
-        "atr_max": 2.9186,
-        "touches": [
-          {
-            "date": "2026-11-05",
-            "price": 119.09
-          },
-          {
-            "date": "2026-11-16",
-            "price": 120.41
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-11-05",
-        "last_touch": "2026-11-16",
-        "breaks_between": 0,
-        "worst_between": 118.56999969482422,
-        "breaks_after": 0,
-        "worst_after": 118.86000061035156,
-        "weekly_same_price": false,
-        "distance": 0.005374,
-        "position": "below",
-        "flipped": false,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_supports": [
-      {
-        "dir": "R",
-        "lo": 113.67,
-        "hi": 114.55,
-        "width": 0.88,
-        "atr_max": 2.5143,
-        "touches": [
-          {
-            "date": "2026-07-28",
-            "price": 113.67
-          },
-          {
-            "date": "2026-10-22",
-            "price": 114.55
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-07-28",
-        "last_touch": "2026-10-22",
-        "breaks_between": 0,
-        "worst_between": 113.41000366210938,
-        "breaks_after": 21,
-        "worst_after": 119.19000244140625,
-        "weekly_same_price": true,
-        "distance": 0.034046,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 109.5,
-        "hi": 110.9,
-        "width": 1.4,
-        "atr_max": 2.4086,
-        "touches": [
-          {
-            "date": "2026-02-27",
-            "price": 110.9
-          },
-          {
-            "date": "2026-07-07",
-            "price": 109.5
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-02-27",
-        "last_touch": "2026-07-07",
-        "breaks_between": 0,
-        "worst_between": 108.12999725341797,
-        "breaks_after": 33,
-        "worst_after": 119.19000244140625,
-        "weekly_same_price": true,
-        "distance": 0.068079,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 109.28,
-        "hi": 110.57,
-        "width": 1.29,
-        "atr_max": 2.025,
-        "touches": [
-          {
-            "date": "2026-08-24",
-            "price": 110.57
-          },
-          {
-            "date": "2026-09-03",
-            "price": 109.28
-          }
-        ],
-        "n_touches": 2,
-        "first_touch": "2026-08-24",
-        "last_touch": "2026-09-03",
-        "breaks_between": 0,
-        "worst_between": 109.8499984741211,
-        "breaks_after": 32,
-        "worst_after": 119.19000244140625,
-        "weekly_same_price": false,
-        "distance": 0.071267,
-        "position": "crossed_above",
-        "flipped": true,
-        "crossed_edge": false
-      }
-    ],
-    "flipped_resistances": [],
-    "nearest_support_distance": 0.034046,
-    "nearest_resistance_distance": 0.005374,
-    "in_support_danger": false,
-    "in_resistance_danger": true,
-    "has_valid_zone": true,
-    "error": null,
-    "is_new_danger": false
-  },
-  {
     "symbol": "LITE",
     "name": "Lumentum Holdings Inc. Common Stock",
     "market": "US",
@@ -70482,6 +69938,248 @@
     "nearest_resistance_distance": 0.014195,
     "in_support_danger": false,
     "in_resistance_danger": true,
+    "has_valid_zone": true,
+    "error": null,
+    "is_new_danger": false
+  },
+  {
+    "symbol": "NKE",
+    "name": "Nike Inc. Common Stock",
+    "market": "US",
+    "close": 35.459999084472656,
+    "benchmark_date": "2026-12-02",
+    "market_cap_usd": 52669051076.0,
+    "currency": "USD",
+    "supports": [
+      {
+        "dir": "S",
+        "lo": 31.97,
+        "hi": 32.89,
+        "width": 0.92,
+        "atr_max": 1.7757,
+        "touches": [
+          {
+            "date": "2026-10-02",
+            "price": 31.97
+          },
+          {
+            "date": "2026-11-20",
+            "price": 32.89
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-10-02",
+        "last_touch": "2026-11-20",
+        "breaks_between": 0,
+        "worst_between": 33.959999084472656,
+        "breaks_after": 0,
+        "worst_after": 33.7599983215332,
+        "weekly_same_price": true,
+        "distance": 0.078139,
+        "position": "above",
+        "flipped": false,
+        "crossed_edge": false
+      }
+    ],
+    "resistances": [
+      {
+        "dir": "R",
+        "lo": 40.68,
+        "hi": 41.34,
+        "width": 0.66,
+        "atr_max": 1.5914,
+        "touches": [
+          {
+            "date": "2026-08-24",
+            "price": 41.34
+          },
+          {
+            "date": "2026-11-04",
+            "price": 41.1
+          },
+          {
+            "date": "2026-11-17",
+            "price": 40.68
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2026-08-24",
+        "last_touch": "2026-11-17",
+        "breaks_between": 0,
+        "worst_between": 40.4900016784668,
+        "breaks_after": 0,
+        "worst_after": 37.31999969482422,
+        "weekly_same_price": false,
+        "distance": 0.128319,
+        "position": "below",
+        "flipped": false,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
+        "lo": 43.69,
+        "hi": 45.04,
+        "width": 1.35,
+        "atr_max": 1.5679,
+        "touches": [
+          {
+            "date": "2026-07-02",
+            "price": 45.04
+          },
+          {
+            "date": "2026-07-17",
+            "price": 44.98
+          },
+          {
+            "date": "2026-07-29",
+            "price": 43.69
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2026-07-02",
+        "last_touch": "2026-07-29",
+        "breaks_between": 0,
+        "worst_between": 44.56999969482422,
+        "breaks_after": 0,
+        "worst_after": 42.63999938964844,
+        "weekly_same_price": false,
+        "distance": 0.188373,
+        "position": "below",
+        "flipped": false,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
+        "lo": 67.13,
+        "hi": 68.49,
+        "width": 1.36,
+        "atr_max": 2.245,
+        "touches": [
+          {
+            "date": "2026-01-14",
+            "price": 67.13
+          },
+          {
+            "date": "2026-02-20",
+            "price": 68.49
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-01-14",
+        "last_touch": "2026-02-20",
+        "breaks_between": 0,
+        "worst_between": 65.61000061035156,
+        "breaks_after": 0,
+        "worst_after": 64.08999633789062,
+        "weekly_same_price": true,
+        "distance": 0.471771,
+        "position": "below",
+        "flipped": false,
+        "crossed_edge": false
+      }
+    ],
+    "flipped_supports": [],
+    "flipped_resistances": [
+      {
+        "dir": "S",
+        "lo": 38.86,
+        "hi": 40.0,
+        "width": 1.14,
+        "atr_max": 1.46,
+        "touches": [
+          {
+            "date": "2026-06-26",
+            "price": 40.0
+          },
+          {
+            "date": "2026-08-17",
+            "price": 38.86
+          }
+        ],
+        "n_touches": 2,
+        "first_touch": "2026-06-26",
+        "last_touch": "2026-08-17",
+        "breaks_between": 0,
+        "worst_between": 40.5099983215332,
+        "breaks_after": 63,
+        "worst_after": 32.91999816894531,
+        "weekly_same_price": true,
+        "distance": 0.087494,
+        "position": "crossed_below",
+        "flipped": true,
+        "crossed_edge": false
+      },
+      {
+        "dir": "S",
+        "lo": 40.69,
+        "hi": 42.09,
+        "width": 1.4,
+        "atr_max": 1.9321,
+        "touches": [
+          {
+            "date": "2026-04-13",
+            "price": 42.09
+          },
+          {
+            "date": "2026-05-18",
+            "price": 41.35
+          },
+          {
+            "date": "2026-07-23",
+            "price": 40.69
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2026-04-13",
+        "last_touch": "2026-07-23",
+        "breaks_between": 0,
+        "worst_between": 40.75,
+        "breaks_after": 74,
+        "worst_after": 32.91999816894531,
+        "weekly_same_price": false,
+        "distance": 0.128533,
+        "position": "crossed_below",
+        "flipped": true,
+        "crossed_edge": false
+      },
+      {
+        "dir": "S",
+        "lo": 59.19,
+        "hi": 60.29,
+        "width": 1.1,
+        "atr_max": 1.7986,
+        "touches": [
+          {
+            "date": "2025-05-23",
+            "price": 59.49
+          },
+          {
+            "date": "2025-06-20",
+            "price": 59.19
+          },
+          {
+            "date": "2025-11-07",
+            "price": 60.29
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2025-05-23",
+        "last_touch": "2025-11-07",
+        "breaks_between": 0,
+        "worst_between": 59.5099983215332,
+        "breaks_after": 193,
+        "worst_after": 32.91999816894531,
+        "weekly_same_price": true,
+        "distance": 0.400912,
+        "position": "crossed_below",
+        "flipped": true,
+        "crossed_edge": false
+      }
+    ],
+    "nearest_support_distance": 0.078139,
+    "nearest_resistance_distance": 0.087494,
+    "in_support_danger": false,
+    "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
