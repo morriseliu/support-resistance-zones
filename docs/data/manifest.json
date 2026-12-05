@@ -1,18 +1,18 @@
 {
-  "snapshot_date_us": "2026-12-03",
+  "snapshot_date_us": "2026-12-04",
   "snapshot_date_a": "2026-12-04",
-  "generated_at": "2026-12-04T11:09:18.785956Z",
+  "generated_at": "2026-12-05T02:52:12.745012Z",
   "us_universe": 300,
   "a_universe": 1890,
-  "us_success": 294,
+  "us_success": 296,
   "a_success": 1851,
-  "us_success_rate": 0.98,
+  "us_success_rate": 0.9867,
   "a_success_rate": 0.9794,
   "hold_validation_version": 1,
   "validation": {
     "status": "PASS",
-    "checked_at": "2026-12-04T11:09:15.757971Z",
-    "details": "success rates: US 0.980, A 0.979",
+    "checked_at": "2026-12-05T02:52:09.327841Z",
+    "details": "success rates: US 0.987, A 0.979",
     "failures": []
   }
 }
