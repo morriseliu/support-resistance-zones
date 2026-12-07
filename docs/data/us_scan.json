@@ -15116,10 +15116,14 @@
       {
         "dir": "R",
         "lo": 66.45,
-        "hi": 66.45,
-        "width": 0.0,
+        "hi": 66.5,
+        "width": 0.05,
         "atr_max": 0.5743,
         "touches": [
+          {
+            "date": "2026-07-13",
+            "price": 66.5
+          },
           {
             "date": "2026-08-19",
             "price": 66.45
@@ -15133,11 +15137,11 @@
             "price": 66.45
           }
         ],
-        "n_touches": 3,
-        "first_touch": "2026-08-19",
+        "n_touches": 4,
+        "first_touch": "2026-07-13",
         "last_touch": "2026-09-02",
         "breaks_between": 0,
-        "worst_between": 66.44999694824219,
+        "worst_between": 66.5,
         "breaks_after": 0,
         "worst_after": 66.44999694824219,
         "weekly_same_price": true,
