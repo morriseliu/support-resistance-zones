@@ -127,6 +127,87 @@ function renderTable() {
 function renderView() {
   $("dangerSection").style.display = curView === "danger" ? "block" : "none";
   $("allSection").style.display = curView === "all" ? "block" : "none";
+  $("historySection").style.display = curView === "history" ? "block" : "none";
+}
+
+/* 历史回顾：每天早上开盘前截取的两臂名单（2026-12-01 起，仅 A 股）。
+   数据文件 data/paper_lists.json 由早晨截取任务汇总生成，点进本视图时才取。*/
+let HISTORY = null;
+const _histNow = new Date();
+let histYear = _histNow.getFullYear(), histMonth = _histNow.getMonth();
+let histDate = null;
+
+function histDateStr(y, m, d) {
+  return y + "-" + String(m + 1).padStart(2, "0") + "-" + String(d).padStart(2, "0");
+}
+
+async function loadHistory() {
+  if (HISTORY) { renderCalendar(); renderHistoryLists(); return; }
+  $("calHint").textContent = "正在加载历史名单……";
+  try {
+    HISTORY = await fetchJSON(bust("data/paper_lists.json"), "历史名单");
+  } catch (e) {
+    $("calHint").textContent = "历史名单取不到：" + e.message + "，请稍后重试。";
+    throw e;
+  }
+  const keys = Object.keys(HISTORY.dates || {}).sort();
+  if (keys.length) {
+    histDate = keys[keys.length - 1];
+    const parts = histDate.split("-").map(Number);
+    histYear = parts[0]; histMonth = parts[1] - 1;
+  }
+  $("calHint").textContent = "";
+  renderCalendar(); renderHistoryLists();
+}
+
+function renderCalendar() {
+  if (!HISTORY) return;
+  const dates = HISTORY.dates || {};
+  $("calMonth").textContent = histYear + "年" + (histMonth + 1) + "月";
+  let html = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"].map((w) => '<div class="wd">' + w + "</div>").join("");
+  const lead = (new Date(histYear, histMonth, 1).getDay() + 6) % 7;
+  for (let i = 0; i < lead; i++) html += '<div class="calDay empty"></div>';
+  const dim = new Date(histYear, histMonth + 1, 0).getDate();
+  for (let d = 1; d <= dim; d++) {
+    const ds = histDateStr(histYear, histMonth, d);
+    const has = !!dates[ds];
+    const cls = "calDay" + (has ? " has" : " dim") + (ds === histDate ? " sel" : "");
+    html += has
+      ? '<button type="button" class="' + cls + '" data-date="' + ds + '">' + d + "</button>"
+      : '<div class="' + cls + '">' + d + "</div>";
+  }
+  $("calGrid").innerHTML = html;
+  $("calGrid").querySelectorAll("button.calDay").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      histDate = btn.getAttribute("data-date");
+      renderCalendar(); renderHistoryLists();
+    });
+  });
+}
+
+function historyRows(items) {
+  return items.map((r) => '<tr><td><b>' + r.symbol + "</b><br>" + (r.name || "") + "</td><td>" + (r.close === null ? "数据未取到" : r.close.toFixed(2) + " 元") + "</td><td>" + fmtPct(r.nearest_support_distance) + "</td></tr>").join("");
+}
+
+function renderHistoryLists() {
+  if (!HISTORY) return;
+  const entry = histDate ? HISTORY.dates[histDate] : null;
+  if (!entry) {
+    $("historyMeta").textContent = "这天没有名单。";
+    $("historyIntactTitle").textContent = "";
+    $("historyFlippedTitle").textContent = "";
+    $("historyIntactRows").innerHTML = "";
+    $("historyFlippedRows").innerHTML = "";
+    $("historyNote").textContent = "";
+    return;
+  }
+  const parts = histDate.split("-").map(Number);
+  $("historyMeta").innerHTML = "<b>" + parts[0] + "年" + parts[1] + "月" + parts[2] + "日</b>名单（快照 " + entry.snapshot_date_a + "，校验 " + (entry.validation_status || "—") + "）· 完好臂 <b>" + entry.intact.length + "</b> 只 · 翻转臂 <b>" + entry.flipped.length + "</b> 只";
+  $("historyIntactTitle").textContent = "完好臂（" + entry.intact.length + " 只）";
+  $("historyFlippedTitle").textContent = "翻转臂（" + entry.flipped.length + " 只）";
+  $("historyIntactRows").innerHTML = historyRows(entry.intact);
+  $("historyFlippedRows").innerHTML = historyRows(entry.flipped);
+  $("historyNote").textContent = HISTORY.excluded_note || "";
 }
 
 function renderDanger() {
@@ -342,7 +423,16 @@ document.querySelectorAll("#viewTabs button").forEach((b) => {
   b.addEventListener("click", () => {
     document.querySelectorAll("#viewTabs button").forEach((x) => x.classList.remove("on"));
     b.classList.add("on"); curView = b.getAttribute("data-view"); renderView();
+    if (curView === "history") loadHistory().catch(() => {});
   });
+});
+$("calPrev").addEventListener("click", () => {
+  histMonth--; if (histMonth < 0) { histMonth = 11; histYear--; }
+  renderCalendar();
+});
+$("calNext").addEventListener("click", () => {
+  histMonth++; if (histMonth > 11) { histMonth = 0; histYear++; }
+  renderCalendar();
 });
 $("closeDetail").addEventListener("click", () => {
   $("detail").style.display = "none"; selected = null;
