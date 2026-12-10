@@ -2601,7 +2601,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600025",
@@ -3410,7 +3410,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600028",
@@ -3810,7 +3810,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600031",
@@ -3982,7 +3982,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600032",
@@ -5162,7 +5162,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600048",
@@ -5589,7 +5589,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600055",
@@ -6548,7 +6548,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600059",
@@ -14767,7 +14767,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600151",
@@ -16022,7 +16022,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600172",
@@ -18078,7 +18078,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600195",
@@ -18203,7 +18203,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600196",
@@ -18948,7 +18948,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600206",
@@ -22232,7 +22232,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600271",
@@ -22588,7 +22588,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600276",
@@ -23563,7 +23563,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600298",
@@ -25424,7 +25424,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600315",
@@ -31162,7 +31162,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600373",
@@ -32454,7 +32454,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600389",
@@ -36016,7 +36016,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600426",
@@ -39282,7 +39282,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600483",
@@ -41663,7 +41663,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600509",
@@ -46231,7 +46231,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600559",
@@ -48833,7 +48833,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600587",
@@ -50968,7 +50968,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600602",
@@ -52323,7 +52323,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600623",
@@ -53218,7 +53218,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600637",
@@ -55192,7 +55192,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600663",
@@ -57168,7 +57168,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600694",
@@ -57662,7 +57662,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600699",
@@ -61029,7 +61029,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600746",
@@ -61760,7 +61760,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600755",
@@ -63635,7 +63635,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600773",
@@ -65014,7 +65014,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600789",
@@ -65665,7 +65665,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600801",
@@ -65931,7 +65931,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600803",
@@ -73669,7 +73669,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600893",
@@ -74675,7 +74675,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600900",
@@ -81273,7 +81273,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600989",
@@ -83528,7 +83528,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601009",
@@ -87560,7 +87560,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601088",
@@ -89035,7 +89035,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601107",
@@ -89264,7 +89264,7 @@
     "market": "A",
     "close": 6.95,
     "benchmark_date": "2026-12-10",
-    "market_cap_yi": 322.74,
+    "market_cap_yi": 322.83,
     "currency": "CNY",
     "supports": [
       {
@@ -100263,7 +100263,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601528",
@@ -105633,7 +105633,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601696",
@@ -108409,7 +108409,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601801",
@@ -112290,7 +112290,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601890",
@@ -113168,7 +113168,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601900",
@@ -117161,7 +117161,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601995",
@@ -125041,7 +125041,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603092",
@@ -126703,7 +126703,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603115",
@@ -128624,7 +128624,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603129",
@@ -129198,7 +129198,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603156",
@@ -130989,7 +130989,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603175",
@@ -131499,7 +131499,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603185",
@@ -137431,7 +137431,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603260",
@@ -138697,7 +138697,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603279",
@@ -143317,7 +143317,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603328",
@@ -145330,7 +145330,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603366",
@@ -145813,7 +145813,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603368",
@@ -150401,7 +150401,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603489",
@@ -153151,7 +153151,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603556",
@@ -154062,7 +154062,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603583",
@@ -154319,7 +154319,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603587",
@@ -158572,7 +158572,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603659",
@@ -159037,7 +159037,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603663",
@@ -161491,7 +161491,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603698",
@@ -162059,7 +162059,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603707",
@@ -165478,7 +165478,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603800",
@@ -169722,7 +169722,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603883",
@@ -170219,7 +170219,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603888",
@@ -170775,7 +170775,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603893",
@@ -171029,7 +171029,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603899",
@@ -171368,7 +171368,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603901",
@@ -171802,7 +171802,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603915",
@@ -174149,7 +174149,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603977",
@@ -179534,7 +179534,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605090",
@@ -184249,7 +184249,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605289",
@@ -187268,7 +187268,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605488",
@@ -190631,7 +190631,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000028",
@@ -192530,7 +192530,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000061",
@@ -193121,7 +193121,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000065",
@@ -193448,7 +193448,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000070",
@@ -196047,7 +196047,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000403",
@@ -198248,7 +198248,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000498",
@@ -198951,7 +198951,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000513",
@@ -199546,7 +199546,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000528",
@@ -202092,7 +202092,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000559",
@@ -202950,7 +202950,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000581",
@@ -207754,7 +207754,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000672",
@@ -211478,7 +211478,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000712",
@@ -214768,7 +214768,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000777",
@@ -215305,7 +215305,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000791",
@@ -216342,7 +216342,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000800",
@@ -221300,7 +221300,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000869",
@@ -226297,7 +226297,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000935",
@@ -226515,7 +226515,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000938",
@@ -228323,7 +228323,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000968",
@@ -229787,7 +229787,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000983",
@@ -230840,7 +230840,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000997",
@@ -235100,7 +235100,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "001289",
@@ -245888,7 +245888,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002046",
@@ -248911,7 +248911,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002073",
@@ -252107,7 +252107,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002104",
@@ -253920,7 +253920,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002128",
@@ -264430,7 +264430,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002230",
@@ -264925,7 +264925,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002236",
@@ -266197,7 +266197,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002244",
@@ -268313,7 +268313,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002262",
@@ -270121,7 +270121,7 @@
     "market": "A",
     "close": 8.77,
     "benchmark_date": "2026-12-10",
-    "market_cap_yi": 88.67,
+    "market_cap_yi": 88.36,
     "currency": "CNY",
     "supports": [
       {
@@ -273002,7 +273002,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002299",
@@ -277446,7 +277446,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002350",
@@ -279864,7 +279864,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002371",
@@ -280172,7 +280172,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002372",
@@ -280419,7 +280419,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002373",
@@ -281464,7 +281464,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002382",
@@ -287491,7 +287491,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002436",
@@ -288793,7 +288793,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002448",
@@ -290815,7 +290815,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002465",
@@ -292180,7 +292180,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002484",
@@ -294263,7 +294263,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002510",
@@ -295988,7 +295988,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002533",
@@ -300624,7 +300624,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002572",
@@ -302975,7 +302975,7 @@
     "market": "A",
     "close": 10.73,
     "benchmark_date": "2026-12-10",
-    "market_cap_yi": 877.27,
+    "market_cap_yi": 877.28,
     "currency": "CNY",
     "supports": [
       {
@@ -305509,7 +305509,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002631",
@@ -309687,7 +309687,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002685",
@@ -310898,7 +310898,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002708",
@@ -313894,7 +313894,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002741",
@@ -315292,7 +315292,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002761",
@@ -321966,7 +321966,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002859",
@@ -324137,7 +324137,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002896",
@@ -326207,7 +326207,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002922",
@@ -327116,7 +327116,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002929",
@@ -333433,7 +333433,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002978",
@@ -334367,7 +334367,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002984",
@@ -335453,7 +335453,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002990",
@@ -336702,7 +336702,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "003013",
@@ -338419,7 +338419,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300001",
@@ -341630,7 +341630,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300024",
@@ -346605,7 +346605,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300100",
@@ -347521,7 +347521,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300115",
@@ -348880,7 +348880,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300127",
@@ -356069,7 +356069,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300209",
@@ -356431,7 +356431,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300222",
@@ -361605,7 +361605,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300307",
@@ -364381,7 +364381,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300342",
@@ -366001,7 +366001,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300358",
@@ -367313,7 +367313,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300377",
@@ -376288,7 +376288,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300469",
@@ -378176,7 +378176,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300483",
@@ -383809,7 +383809,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300573",
@@ -390905,7 +390905,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300674",
@@ -391207,7 +391207,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300677",
@@ -392601,7 +392601,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300687",
@@ -394399,7 +394399,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300709",
@@ -400224,7 +400224,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300769",
@@ -403850,7 +403850,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300814",
@@ -404613,7 +404613,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300821",
@@ -407542,7 +407542,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300855",
@@ -409785,7 +409785,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300896",
@@ -415687,7 +415687,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300999",
@@ -418625,7 +418625,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301050",
@@ -419827,7 +419827,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301080",
@@ -420343,7 +420343,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301087",
@@ -421344,7 +421344,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301095",
@@ -423631,7 +423631,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301153",
@@ -423782,7 +423782,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301155",
@@ -425400,7 +425400,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301179",
@@ -426680,7 +426680,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301200",
@@ -426946,7 +426946,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301205",
@@ -430269,7 +430269,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301251",
@@ -436406,7 +436406,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301323",
@@ -436877,7 +436877,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301328",
@@ -437050,7 +437050,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301338",
@@ -440904,7 +440904,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301382",
@@ -441114,7 +441114,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301389",
@@ -442620,7 +442620,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301486",
@@ -444152,7 +444152,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301510",
@@ -444386,7 +444386,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301511",
@@ -449877,7 +449877,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301626",
