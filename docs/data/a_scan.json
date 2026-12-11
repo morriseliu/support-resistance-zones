@@ -1397,7 +1397,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600015",
@@ -3216,7 +3216,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600028",
@@ -3667,7 +3667,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600030",
@@ -11798,7 +11798,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600113",
@@ -20436,7 +20436,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600236",
@@ -24997,7 +24997,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600309",
@@ -26842,7 +26842,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600330",
@@ -27203,7 +27203,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600331",
@@ -33467,7 +33467,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600392",
@@ -34327,7 +34327,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600398",
@@ -37766,7 +37766,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600452",
@@ -38922,7 +38922,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600475",
@@ -40425,7 +40425,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600489",
@@ -43836,7 +43836,7 @@
     "market": "A",
     "close": 18.06,
     "benchmark_date": "2026-12-11",
-    "market_cap_yi": 119.85,
+    "market_cap_yi": 155.8,
     "currency": "CNY",
     "supports": [
       {
@@ -44888,7 +44888,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600546",
@@ -49678,7 +49678,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600590",
@@ -50588,7 +50588,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600600",
@@ -51283,7 +51283,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600610",
@@ -56044,7 +56044,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600674",
@@ -59031,7 +59031,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600711",
@@ -62311,7 +62311,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600757",
@@ -69431,7 +69431,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600859",
@@ -69942,7 +69942,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600862",
@@ -74580,7 +74580,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600895",
@@ -74892,7 +74892,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600897",
@@ -75654,7 +75654,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600906",
@@ -75850,7 +75850,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600908",
@@ -76759,7 +76759,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600919",
@@ -79285,7 +79285,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600962",
@@ -79605,7 +79605,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600967",
@@ -80790,7 +80790,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "600985",
@@ -83218,7 +83218,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601000",
@@ -84469,7 +84469,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601020",
@@ -86338,7 +86338,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601066",
@@ -93545,7 +93545,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601169",
@@ -94703,7 +94703,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601200",
@@ -96070,7 +96070,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601231",
@@ -97342,7 +97342,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601311",
@@ -97497,7 +97497,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601318",
@@ -101584,7 +101584,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601595",
@@ -102300,7 +102300,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601601",
@@ -104855,7 +104855,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601666",
@@ -115658,7 +115658,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601963",
@@ -116413,7 +116413,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "601969",
@@ -118438,7 +118438,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603005",
@@ -119327,7 +119327,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603014",
@@ -122868,7 +122868,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603061",
@@ -123243,7 +123243,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603067",
@@ -124062,7 +124062,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603078",
@@ -124399,7 +124399,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603082",
@@ -124803,7 +124803,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603087",
@@ -130378,7 +130378,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603166",
@@ -130959,7 +130959,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603171",
@@ -131852,7 +131852,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603186",
@@ -133165,7 +133165,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603198",
@@ -134148,7 +134148,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603218",
@@ -139566,7 +139566,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603286",
@@ -143303,7 +143303,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603319",
@@ -151104,7 +151104,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603501",
@@ -153044,7 +153044,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603533",
@@ -154841,7 +154841,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603588",
@@ -155300,7 +155300,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603596",
@@ -156581,7 +156581,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603609",
@@ -157658,7 +157658,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603626",
@@ -160114,7 +160114,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603678",
@@ -160549,7 +160549,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603685",
@@ -163138,7 +163138,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603712",
@@ -166433,7 +166433,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603809",
@@ -167684,7 +167684,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603855",
@@ -168218,7 +168218,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603859",
@@ -168361,7 +168361,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603861",
@@ -169272,7 +169272,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603876",
@@ -169843,7 +169843,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603881",
@@ -172611,7 +172611,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603920",
@@ -175696,7 +175696,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603986",
@@ -176221,7 +176221,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "603990",
@@ -178640,7 +178640,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605011",
@@ -179756,7 +179756,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605060",
@@ -180912,7 +180912,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605111",
@@ -181120,7 +181120,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605116",
@@ -182187,7 +182187,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605133",
@@ -183150,7 +183150,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605183",
@@ -183762,7 +183762,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605198",
@@ -187276,7 +187276,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605365",
@@ -188267,7 +188267,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605499",
@@ -188853,7 +188853,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "605577",
@@ -190966,7 +190966,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000026",
@@ -191991,7 +191991,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000032",
@@ -192586,7 +192586,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000048",
@@ -193746,7 +193746,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000063",
@@ -194565,7 +194565,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000089",
@@ -196711,7 +196711,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000400",
@@ -199495,7 +199495,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000506",
@@ -201481,7 +201481,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000538",
@@ -202680,7 +202680,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000555",
@@ -203451,7 +203451,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000568",
@@ -207185,7 +207185,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000628",
@@ -211534,7 +211534,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000700",
@@ -213028,7 +213028,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000728",
@@ -213440,7 +213440,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000733",
@@ -215771,7 +215771,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000783",
@@ -219022,7 +219022,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000823",
@@ -221139,7 +221139,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000858",
@@ -221384,7 +221384,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000859",
@@ -222568,7 +222568,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000878",
@@ -223176,7 +223176,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000885",
@@ -224334,7 +224334,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000899",
@@ -225653,7 +225653,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000917",
@@ -225866,7 +225866,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000921",
@@ -228104,7 +228104,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000962",
@@ -230787,7 +230787,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "000988",
@@ -232966,7 +232966,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "001232",
@@ -234410,7 +234410,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "001280",
@@ -235377,7 +235377,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "001288",
@@ -236504,7 +236504,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "001309",
@@ -239198,7 +239198,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "001386",
@@ -239800,7 +239800,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "001393",
@@ -241884,7 +241884,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002003",
@@ -244378,7 +244378,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002023",
@@ -244722,7 +244722,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002027",
@@ -246777,7 +246777,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002048",
@@ -250033,7 +250033,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002078",
@@ -253044,7 +253044,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002115",
@@ -254803,7 +254803,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002129",
@@ -262584,7 +262584,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002203",
@@ -263192,7 +263192,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002212",
@@ -264492,7 +264492,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002223",
@@ -265224,7 +265224,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002233",
@@ -265874,7 +265874,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002240",
@@ -270896,7 +270896,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002281",
@@ -278599,7 +278599,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002352",
@@ -279457,7 +279457,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002361",
@@ -283227,7 +283227,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002399",
@@ -284505,7 +284505,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002410",
@@ -285401,7 +285401,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002415",
@@ -289122,7 +289122,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002446",
@@ -289701,7 +289701,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002452",
@@ -294584,7 +294584,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002508",
@@ -295333,7 +295333,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002517",
@@ -296794,7 +296794,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002534",
@@ -297910,7 +297910,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002544",
@@ -304693,7 +304693,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002608",
@@ -305409,7 +305409,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002617",
@@ -308342,7 +308342,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002651",
@@ -310236,7 +310236,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002683",
@@ -311415,7 +311415,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002706",
@@ -314923,7 +314923,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002745",
@@ -315115,7 +315115,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002746",
@@ -315569,7 +315569,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002755",
@@ -319863,7 +319863,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002827",
@@ -326010,7 +326010,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002911",
@@ -327259,7 +327259,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002925",
@@ -331212,7 +331212,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002957",
@@ -333804,7 +333804,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002975",
@@ -336180,7 +336180,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "002993",
@@ -339307,7 +339307,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300002",
@@ -341927,7 +341927,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300018",
@@ -346766,7 +346766,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300085",
@@ -349225,7 +349225,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300124",
@@ -349632,7 +349632,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300129",
@@ -350563,7 +350563,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300134",
@@ -351799,7 +351799,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300142",
@@ -352344,7 +352344,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300146",
@@ -352669,7 +352669,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300151",
@@ -354353,7 +354353,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300184",
@@ -354813,7 +354813,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300191",
@@ -356506,7 +356506,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300207",
@@ -359246,7 +359246,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300253",
@@ -359632,7 +359632,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300257",
@@ -360263,7 +360263,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300263",
@@ -363819,7 +363819,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300328",
@@ -368293,7 +368293,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300378",
@@ -372855,7 +372855,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300436",
@@ -373985,7 +373985,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300443",
@@ -374603,7 +374603,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300450",
@@ -375106,7 +375106,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300455",
@@ -375426,7 +375426,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300456",
@@ -380338,7 +380338,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300496",
@@ -382489,7 +382489,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300527",
@@ -383167,7 +383167,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300558",
@@ -385141,7 +385141,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300580",
@@ -390634,7 +390634,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300660",
@@ -392428,7 +392428,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300678",
@@ -392645,7 +392645,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300679",
@@ -393976,7 +393976,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300699",
@@ -394543,7 +394543,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300702",
@@ -396658,7 +396658,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300726",
@@ -396898,7 +396898,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300735",
@@ -398193,7 +398193,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300748",
@@ -398542,7 +398542,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300750",
@@ -398681,7 +398681,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300751",
@@ -399200,7 +399200,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300759",
@@ -406304,7 +406304,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300834",
@@ -407333,7 +407333,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300843",
@@ -409834,7 +409834,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300872",
@@ -411129,7 +411129,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300903",
@@ -412886,7 +412886,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300939",
@@ -414306,7 +414306,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300972",
@@ -416054,7 +416054,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "300990",
@@ -416839,7 +416839,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301000",
@@ -417404,7 +417404,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301013",
@@ -418717,7 +418717,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301031",
@@ -419014,7 +419014,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301039",
@@ -420533,7 +420533,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301078",
@@ -425172,7 +425172,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301171",
@@ -426042,7 +426042,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301177",
@@ -430109,7 +430109,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301236",
@@ -434086,7 +434086,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301292",
@@ -434692,7 +434692,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301301",
@@ -435256,7 +435256,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301308",
@@ -436765,7 +436765,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301321",
@@ -439793,7 +439793,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301366",
@@ -441470,7 +441470,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301381",
@@ -442518,7 +442518,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301396",
@@ -444724,7 +444724,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301500",
@@ -448249,7 +448249,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301583",
@@ -449727,7 +449727,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301606",
@@ -452223,7 +452223,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": true
+    "is_new_danger": false
   },
   {
     "symbol": "301665",
