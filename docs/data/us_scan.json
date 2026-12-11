@@ -14682,6 +14682,39 @@
     "resistances": [
       {
         "dir": "R",
+        "lo": 65.99,
+        "hi": 66.45,
+        "width": 0.46,
+        "atr_max": 0.5743,
+        "touches": [
+          {
+            "date": "2026-07-24",
+            "price": 65.99
+          },
+          {
+            "date": "2026-07-31",
+            "price": 65.99
+          },
+          {
+            "date": "2026-08-21",
+            "price": 66.45
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2026-07-24",
+        "last_touch": "2026-08-21",
+        "breaks_between": 0,
+        "worst_between": 66.44999694824219,
+        "breaks_after": 0,
+        "worst_after": 66.44999694824219,
+        "weekly_same_price": true,
+        "distance": 0.030156,
+        "position": "below",
+        "flipped": false,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
         "lo": 66.45,
         "hi": 66.45,
         "width": 0.0,
