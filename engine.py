@@ -27,7 +27,8 @@ import pandas as pd
 
 SWING = 5
 LOOKBACK = 500
-NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): 3% -> 1%; see NEAR_PCT_CHANGE_20261212.md (constant unused by flag logic)
+NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): SUPPORT 3% -> 1%; see NEAR_PCT_CHANGE_20261212.md (constants unused by flag logic)
+NEAR_PCT_RESISTANCE = 0.03  # v1.1 correction 2026-12-12 evening (Liu: support only): resistance stays 3%
 FLIP_PCT = 0.005
 
 
