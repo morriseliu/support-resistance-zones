@@ -146,6 +146,7 @@ def main():
         "a_success_rate": val.get("success_rate_a"),
         "hold_validation_version": am.get("hold_validation_version"),
         "near_pct": am.get("near_pct"),
+    "near_pct_resistance": am.get("near_pct_resistance"),
         "validation": {
             "status": val["status"],
             "checked_at": val["checked_at"],
