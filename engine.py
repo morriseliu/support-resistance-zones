@@ -27,7 +27,7 @@ import pandas as pd
 
 SWING = 5
 LOOKBACK = 500
-NEAR_PCT = 0.03
+NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): 3% -> 1%; see NEAR_PCT_CHANGE_20261212.md (constant unused by flag logic)
 FLIP_PCT = 0.005
 
 
