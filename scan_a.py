@@ -80,7 +80,8 @@ SINA_URL = ("http://money.finance.sina.com.cn/quotes_service/api/json_v2.php/"
 TENCENT_URL = "http://qt.gtimg.cn/q={codes}"
 MIN_BARS = 250
 CHECKPOINT_EVERY = 50
-NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): 3% -> 1%; frozen spec untouched, see NEAR_PCT_CHANGE_20261212.md
+NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): SUPPORT 3% -> 1%; frozen spec untouched, see NEAR_PCT_CHANGE_20261212.md
+NEAR_PCT_RESISTANCE = 0.03  # v1.1 correction 2026-12-12 evening (Liu: support only): resistance stays 3%
 
 
 # ---------------------------------------------------------------- helpers
@@ -528,7 +529,7 @@ def build_record(entry, result, benchmark_date):
         "in_support_danger": any(
             z["distance"] <= NEAR_PCT
             for z in countable_support_zones(supports, flip_sup)),
-        "in_resistance_danger": any(z["distance"] <= NEAR_PCT for z in resistances + flip_res),
+        "in_resistance_danger": any(z["distance"] <= NEAR_PCT_RESISTANCE for z in resistances + flip_res),
         "has_valid_zone": bool(supports or resistances or flip_sup or flip_res),
         "error": None,
     })
@@ -800,7 +801,8 @@ def main(argv=None):
         "market": "A",
         "latest_close_date": latest_close_date,
         "hold_validation_version": HOLD_VALIDATION_VERSION,
-      "near_pct": NEAR_PCT,
+        "near_pct": NEAR_PCT,
+        "near_pct_resistance": NEAR_PCT_RESISTANCE,
       
         "universe_count": len(ordered_records),
         "success": success,
