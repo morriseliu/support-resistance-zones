@@ -557,7 +557,7 @@
     "nearest_support_distance": 0.0,
     "nearest_resistance_distance": 0.01198,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -912,7 +912,7 @@
     "nearest_support_distance": 0.031554,
     "nearest_resistance_distance": 0.024354,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -1355,7 +1355,7 @@
     "nearest_support_distance": 0.341856,
     "nearest_resistance_distance": 0.015288,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -3631,7 +3631,7 @@
     "nearest_support_distance": 0.010005,
     "nearest_resistance_distance": 0.013819,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -4919,7 +4919,7 @@
     "nearest_support_distance": 0.266207,
     "nearest_resistance_distance": 0.017899,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -5337,7 +5337,7 @@
     "nearest_support_distance": 0.098975,
     "nearest_resistance_distance": 0.010444,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -7220,7 +7220,7 @@
     "nearest_support_distance": 0.008214,
     "nearest_resistance_distance": 0.029062,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -7774,7 +7774,7 @@
     "nearest_support_distance": null,
     "nearest_resistance_distance": 0.021298,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -9725,7 +9725,7 @@
     "nearest_support_distance": 0.0,
     "nearest_resistance_distance": 0.018974,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -12378,7 +12378,7 @@
     "nearest_support_distance": 0.042069,
     "nearest_resistance_distance": 0.010179,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -12646,7 +12646,7 @@
     "nearest_support_distance": 0.038788,
     "nearest_resistance_distance": 0.013182,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -13456,7 +13456,7 @@
     "nearest_support_distance": 0.070474,
     "nearest_resistance_distance": 0.021443,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -14759,15 +14759,44 @@
       },
       {
         "dir": "R",
+        "lo": 65.99,
+        "hi": 66.45,
+        "width": 0.46,
+        "atr_max": 0.5743,
+        "touches": [
+          {
+            "date": "2026-07-24",
+            "price": 65.99
+          },
+          {
+            "date": "2026-07-31",
+            "price": 65.99
+          },
+          {
+            "date": "2026-08-21",
+            "price": 66.45
+          }
+        ],
+        "n_touches": 3,
+        "first_touch": "2026-07-24",
+        "last_touch": "2026-08-21",
+        "breaks_between": 0,
+        "worst_between": 66.44999694824219,
+        "breaks_after": 0,
+        "worst_after": 66.44999694824219,
+        "weekly_same_price": true,
+        "distance": 0.075011,
+        "position": "below",
+        "flipped": false,
+        "crossed_edge": false
+      },
+      {
+        "dir": "R",
         "lo": 66.45,
         "hi": 66.5,
         "width": 0.05,
-        "atr_max": 0.9229,
+        "atr_max": 0.5743,
         "touches": [
-          {
-            "date": "2026-07-01",
-            "price": 66.5
-          },
           {
             "date": "2026-07-13",
             "price": 66.5
@@ -14785,8 +14814,8 @@
             "price": 66.45
           }
         ],
-        "n_touches": 5,
-        "first_touch": "2026-07-01",
+        "n_touches": 4,
+        "first_touch": "2026-07-13",
         "last_touch": "2026-09-02",
         "breaks_between": 0,
         "worst_between": 66.5,
@@ -14794,39 +14823,6 @@
         "worst_after": 66.44999694824219,
         "weekly_same_price": true,
         "distance": 0.081415,
-        "position": "below",
-        "flipped": false,
-        "crossed_edge": false
-      },
-      {
-        "dir": "R",
-        "lo": 66.5,
-        "hi": 66.5,
-        "width": 0.0,
-        "atr_max": 0.9229,
-        "touches": [
-          {
-            "date": "2026-06-30",
-            "price": 66.5
-          },
-          {
-            "date": "2026-07-08",
-            "price": 66.5
-          },
-          {
-            "date": "2026-07-15",
-            "price": 66.5
-          }
-        ],
-        "n_touches": 3,
-        "first_touch": "2026-06-30",
-        "last_touch": "2026-07-15",
-        "breaks_between": 0,
-        "worst_between": 66.5,
-        "breaks_after": 0,
-        "worst_after": 66.5,
-        "weekly_same_price": true,
-        "distance": 0.082105,
         "position": "below",
         "flipped": false,
         "crossed_edge": false
@@ -15289,7 +15285,7 @@
     "nearest_support_distance": 0.019839,
     "nearest_resistance_distance": 0.028104,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -16688,7 +16684,7 @@
     "nearest_support_distance": 0.016543,
     "nearest_resistance_distance": 0.01823,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -17475,7 +17471,7 @@
     "nearest_support_distance": 0.222953,
     "nearest_resistance_distance": 0.015755,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -18559,7 +18555,7 @@
     "nearest_support_distance": 0.032625,
     "nearest_resistance_distance": 0.028668,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -19288,7 +19284,7 @@
     "nearest_support_distance": 0.03678,
     "nearest_resistance_distance": 0.025256,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -21135,7 +21131,7 @@
     "nearest_support_distance": 0.070115,
     "nearest_resistance_distance": 0.017811,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -23450,7 +23446,7 @@
     "nearest_support_distance": 0.031154,
     "nearest_resistance_distance": 0.017399,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -24056,7 +24052,7 @@
     "nearest_support_distance": 0.01114,
     "nearest_resistance_distance": 0.021388,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -24554,7 +24550,7 @@
     "nearest_support_distance": 0.097953,
     "nearest_resistance_distance": 0.018301,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -24994,7 +24990,7 @@
     "nearest_support_distance": 0.029246,
     "nearest_resistance_distance": 0.022354,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -25626,7 +25622,7 @@
     "nearest_support_distance": 0.021071,
     "nearest_resistance_distance": 0.010384,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -26347,7 +26343,7 @@
     "nearest_support_distance": 0.020629,
     "nearest_resistance_distance": 0.01179,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -27166,7 +27162,7 @@
     "nearest_support_distance": 0.073812,
     "nearest_resistance_distance": 0.022258,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -28438,7 +28434,7 @@
     "nearest_support_distance": 0.012483,
     "nearest_resistance_distance": 0.015178,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -30941,7 +30937,7 @@
     "nearest_support_distance": null,
     "nearest_resistance_distance": 0.021771,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -32330,7 +32326,7 @@
     "nearest_support_distance": 0.014988,
     "nearest_resistance_distance": 0.015791,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -33462,7 +33458,7 @@
     "nearest_support_distance": 0.00885,
     "nearest_resistance_distance": 0.012987,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -36605,7 +36601,7 @@
     "nearest_support_distance": 0.006172,
     "nearest_resistance_distance": 0.022548,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -37243,7 +37239,7 @@
     "nearest_support_distance": null,
     "nearest_resistance_distance": 0.026228,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -37748,7 +37744,7 @@
     "nearest_support_distance": 0.014278,
     "nearest_resistance_distance": 0.026722,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -38927,7 +38923,7 @@
     "nearest_support_distance": 0.116026,
     "nearest_resistance_distance": 0.019229,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -39370,7 +39366,7 @@
     "nearest_support_distance": 0.150801,
     "nearest_resistance_distance": 0.010885,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -42105,7 +42101,7 @@
     "nearest_support_distance": 0.004281,
     "nearest_resistance_distance": 0.024939,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -42406,7 +42402,7 @@
     "nearest_support_distance": 0.022702,
     "nearest_resistance_distance": 0.026002,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -42656,7 +42652,7 @@
     "nearest_support_distance": 0.007255,
     "nearest_resistance_distance": 0.026568,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -43756,7 +43752,7 @@
     "nearest_support_distance": 0.007079,
     "nearest_resistance_distance": 0.012656,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -44920,7 +44916,7 @@
     "nearest_support_distance": 0.020606,
     "nearest_resistance_distance": 0.023433,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -46839,7 +46835,7 @@
     "nearest_support_distance": 0.023467,
     "nearest_resistance_distance": 0.027089,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -47385,7 +47381,7 @@
     "nearest_support_distance": 0.106127,
     "nearest_resistance_distance": 0.029378,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -48758,7 +48754,7 @@
     "nearest_support_distance": null,
     "nearest_resistance_distance": 0.01181,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -49672,7 +49668,7 @@
     "nearest_support_distance": 0.011769,
     "nearest_resistance_distance": 0.013187,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -49965,7 +49961,7 @@
     "nearest_support_distance": 0.099681,
     "nearest_resistance_distance": 0.016056,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -51016,7 +51012,7 @@
     "nearest_support_distance": 0.023804,
     "nearest_resistance_distance": 0.011783,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -51280,7 +51276,7 @@
     "nearest_support_distance": 0.008259,
     "nearest_resistance_distance": 0.015557,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -52009,7 +52005,7 @@
     "nearest_support_distance": null,
     "nearest_resistance_distance": 0.014179,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -53210,7 +53206,7 @@
     "nearest_support_distance": 0.095376,
     "nearest_resistance_distance": 0.019333,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -55385,7 +55381,7 @@
     "nearest_support_distance": 0.137095,
     "nearest_resistance_distance": 0.017835,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -56012,7 +56008,7 @@
     "nearest_support_distance": 0.032887,
     "nearest_resistance_distance": 0.012104,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -56212,7 +56208,7 @@
     "nearest_support_distance": null,
     "nearest_resistance_distance": 0.025906,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -56488,7 +56484,7 @@
     "nearest_support_distance": 0.036527,
     "nearest_resistance_distance": 0.01592,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -57539,7 +57535,7 @@
     "nearest_support_distance": 0.066003,
     "nearest_resistance_distance": 0.011655,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -57760,7 +57756,7 @@
     "nearest_support_distance": 0.0,
     "nearest_resistance_distance": 0.022461,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -59334,7 +59330,7 @@
     "nearest_support_distance": 0.0,
     "nearest_resistance_distance": 0.023683,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -60476,7 +60472,7 @@
     "nearest_support_distance": 0.005894,
     "nearest_resistance_distance": 0.020611,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -60789,7 +60785,7 @@
     "nearest_support_distance": 0.010799,
     "nearest_resistance_distance": 0.027027,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -62096,7 +62092,7 @@
     "nearest_support_distance": 0.068989,
     "nearest_resistance_distance": 0.013077,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -63463,7 +63459,7 @@
     "nearest_support_distance": 0.114396,
     "nearest_resistance_distance": 0.029422,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -63813,7 +63809,7 @@
     "nearest_support_distance": 0.015034,
     "nearest_resistance_distance": 0.010589,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -64130,7 +64126,7 @@
     "nearest_support_distance": 0.035078,
     "nearest_resistance_distance": 0.025296,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -66005,7 +66001,7 @@
     "nearest_support_distance": 0.054384,
     "nearest_resistance_distance": 0.026362,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -66235,7 +66231,7 @@
     "nearest_support_distance": 0.012449,
     "nearest_resistance_distance": 0.021654,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -66444,7 +66440,7 @@
     "nearest_support_distance": 0.010217,
     "nearest_resistance_distance": 0.019523,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -66690,7 +66686,7 @@
     "nearest_support_distance": 0.024293,
     "nearest_resistance_distance": 0.020093,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -69627,7 +69623,7 @@
     "nearest_support_distance": 0.019194,
     "nearest_resistance_distance": 0.012858,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -69869,7 +69865,7 @@
     "nearest_support_distance": 0.007152,
     "nearest_resistance_distance": 0.028684,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -70128,7 +70124,7 @@
     "nearest_support_distance": 0.027865,
     "nearest_resistance_distance": 0.021822,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -71260,7 +71256,7 @@
     "nearest_support_distance": 0.03091,
     "nearest_resistance_distance": 0.017798,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -71428,7 +71424,7 @@
     "nearest_support_distance": 0.035947,
     "nearest_resistance_distance": 0.017711,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -71608,7 +71604,7 @@
     "nearest_support_distance": 0.074374,
     "nearest_resistance_distance": 0.021792,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -72721,7 +72717,7 @@
     "nearest_support_distance": 0.088757,
     "nearest_resistance_distance": 0.02939,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -73700,7 +73696,7 @@
     "nearest_support_distance": 0.005905,
     "nearest_resistance_distance": 0.029252,
     "in_support_danger": true,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
@@ -73964,7 +73960,7 @@
     "nearest_support_distance": 0.015907,
     "nearest_resistance_distance": 0.02813,
     "in_support_danger": false,
-    "in_resistance_danger": false,
+    "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
     "is_new_danger": false
