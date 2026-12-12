@@ -80,7 +80,7 @@ SINA_URL = ("http://money.finance.sina.com.cn/quotes_service/api/json_v2.php/"
 TENCENT_URL = "http://qt.gtimg.cn/q={codes}"
 MIN_BARS = 250
 CHECKPOINT_EVERY = 50
-NEAR_PCT = 0.03
+NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): 3% -> 1%; frozen spec untouched, see NEAR_PCT_CHANGE_20261212.md
 
 
 # ---------------------------------------------------------------- helpers
@@ -800,6 +800,8 @@ def main(argv=None):
         "market": "A",
         "latest_close_date": latest_close_date,
         "hold_validation_version": HOLD_VALIDATION_VERSION,
+      "near_pct": NEAR_PCT,
+      
         "universe_count": len(ordered_records),
         "success": success,
         "failed": failed,
