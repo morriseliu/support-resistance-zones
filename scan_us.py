@@ -49,7 +49,8 @@ if str(SCRIPT_DIR) not in sys.path:
 from engine import analyze  # noqa: E402  (frozen engine, read-only)
 
 DEFAULT_BENCHMARK_DATE = "2026-11-20"
-NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): 3% -> 1%; frozen spec untouched, see NEAR_PCT_CHANGE_20261212.md
+NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): SUPPORT 3% -> 1%; frozen spec untouched, see NEAR_PCT_CHANGE_20261212.md
+NEAR_PCT_RESISTANCE = 0.03  # v1.1 correction 2026-12-12 evening (Liu: support only): resistance stays 3%
 NASDAQ_URL = (
     "https://api.nasdaq.com/api/screener/stocks"
     "?tableonly=true&limit=25&offset=0&download=true"
@@ -413,7 +414,7 @@ def process_one(entry, session, period2, kline_dir, kline_cache_dir):
         "nearest_support_distance": nearest_sup,
         "nearest_resistance_distance": nearest_res,
         "in_support_danger": any(d <= NEAR_PCT for d in sup_dists),
-        "in_resistance_danger": any(d <= NEAR_PCT for d in res_dists),
+        "in_resistance_danger": any(d <= NEAR_PCT_RESISTANCE for d in res_dists),
         "has_valid_zone": bool(
             supports or resistances or flipped_supports or flipped_resistances
         ),
@@ -653,7 +654,8 @@ def main(argv=None):
         .isoformat()
         .replace("+00:00", "Z"),
         "market": "US",
-      "near_pct": NEAR_PCT,
+        "near_pct": NEAR_PCT,
+        "near_pct_resistance": NEAR_PCT_RESISTANCE,
         "latest_close_date": latest_close_date,
         "universe_count": len(universe),
         "success": success,
