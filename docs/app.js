@@ -13,6 +13,48 @@ let curView = "danger";
 let selected = null;
 let lastRowKey = null;
 
+// 量能标签（2026-12-13 用户要求）：危险区汇总名单旁标注该股是否已在量能变体站
+// 的放量/缩量名单里，在哪边标哪边，都不在就不标，一眼看出既没放量也没缩量的。
+// 名单取量能变体站同一快照日的 a_scan/us_scan（in_expansion_list /
+// in_contraction_list 由那边发布时算好，美股只含完好支撑）。两站快照日对不上
+// 或取不到时一律不标，绝不拿别的日期的名单顶替。
+const VOL_BASE = "https://morriseliu.github.io/support-resistance-zones-volume/data/";
+let VOL_TAGS = { A: null, US: null };
+
+function volTagMap(rows) {
+  const m = new Map();
+  (rows || []).forEach((r) => {
+    if (r.in_expansion_list) m.set(r.symbol, '<span class="tag exp">放量</span>');
+    else if (r.in_contraction_list) m.set(r.symbol, '<span class="tag con">缩量</span>');
+  });
+  return m;
+}
+
+function volTag(r) {
+  const m = VOL_TAGS[r.market];
+  return m ? (m.get(r.symbol) || "") : "";
+}
+
+async function loadVolTags() {
+  VOL_TAGS = { A: null, US: null };
+  if (!MANIFEST) return;
+  let vm;
+  try { vm = await fetchJSON(bust(VOL_BASE + "manifest.json"), "量能名单"); }
+  catch (e) { return; }
+  const ver = encodeURIComponent(vm.generated_at || "");
+  const jobs = [];
+  if (vm.snapshot_date_a && vm.snapshot_date_a === MANIFEST.snapshot_date_a) {
+    jobs.push(fetchJSON(VOL_BASE + "a_scan.json?v=" + ver, "量能名单")
+      .then((rows) => { VOL_TAGS.A = volTagMap(rows); }).catch(() => {}));
+  }
+  if (vm.snapshot_date_us && vm.snapshot_date_us === MANIFEST.snapshot_date_us) {
+    jobs.push(fetchJSON(VOL_BASE + "us_scan.json?v=" + ver, "量能名单")
+      .then((rows) => { VOL_TAGS.US = volTagMap(rows); }).catch(() => {}));
+  }
+  await Promise.all(jobs);
+  renderDanger();
+}
+
 function findVisibleRow(key) {
   if (!key) return null;
   const tbody = curView === "danger" ? $("dangerRows") : $("rows");
@@ -248,7 +290,7 @@ function renderDanger() {
     const near = zones.filter((z) => z.distance <= nearPct).map(zoneText).join("");
     const d = curDanger === "support" ? r.nearest_support_distance : r.nearest_resistance_distance;
     const cur = r.currency === "CNY" ? "元" : "$";
-    return '<tr class="clickable" data-key="' + r.market + ":" + r.symbol + '"><td><b>' + r.symbol + "</b>" + (r.is_new_danger ? '<span class="tag new">新增</span>' : "") + "<br>" + (r.name || "") + "（" + (r.market === "A" ? "A 股" : "美股") + "）</td><td>" + (r.close === null ? "数据未取到" : r.close.toFixed(2) + " " + cur) + "</td><td>" + near + "</td><td>" + fmtPct(d) + "</td></tr>";
+    return '<tr class="clickable" data-key="' + r.market + ":" + r.symbol + '"><td><b>' + r.symbol + "</b>" + (r.is_new_danger ? '<span class="tag new">新增</span>' : "") + volTag(r) + "<br>" + (r.name || "") + "（" + (r.market === "A" ? "A 股" : "美股") + "）</td><td>" + (r.close === null ? "数据未取到" : r.close.toFixed(2) + " " + cur) + "</td><td>" + near + "</td><td>" + fmtPct(d) + "</td></tr>";
   }).join("") || '<tr><td colspan="4">暂无进入该危险区的票。</td></tr>';
   document.querySelectorAll("#dangerRows tr").forEach((tr) => {
     tr.addEventListener("click", () => showDetail(tr.getAttribute("data-key")));
@@ -402,6 +444,7 @@ async function loadAll() {
   try { DATA.A = await fetchJSON("data/a_scan.json?v=" + ver, "A 股数据"); }
   catch (e) { errs.push(e.message); }
   renderBanner(); renderView(); renderTable(); renderDanger();
+  loadVolTags();
   if (errs.length) throw new Error(errs.join("；"));
 }
 
