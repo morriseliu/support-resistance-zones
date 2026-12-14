@@ -1224,7 +1224,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -2876,7 +2876,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -3471,7 +3471,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 16.16,
     "today_pct": -0.023564954682779526
@@ -3765,7 +3765,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -4460,7 +4460,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -4823,7 +4823,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -6675,7 +6675,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -6917,7 +6917,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -9673,7 +9673,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -17411,7 +17411,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -19247,7 +19247,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -19857,7 +19857,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -19999,7 +19999,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -22994,7 +22994,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 14.96,
     "today_pct": -0.006640106241699861
@@ -23465,7 +23465,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 12.88,
     "today_pct": 0.030399999999999983
@@ -23842,7 +23842,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -24569,7 +24569,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 48.9,
     "today_pct": 0.005138746145940454
@@ -28992,7 +28992,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -30106,7 +30106,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -30383,7 +30383,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -32047,7 +32047,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -33033,7 +33033,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -36370,7 +36370,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -36793,7 +36793,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -37847,7 +37847,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -38547,7 +38547,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -39264,7 +39264,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -40161,7 +40161,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -41264,7 +41264,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -44324,7 +44324,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -47672,7 +47672,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -47918,7 +47918,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -48475,7 +48475,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -49565,7 +49565,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -50189,7 +50189,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -52932,7 +52932,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -56119,7 +56119,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -59091,7 +59091,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -63931,7 +63931,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -64959,7 +64959,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -67648,7 +67648,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -68138,7 +68138,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -68995,7 +68995,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -69264,7 +69264,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -70350,7 +70350,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 9.66,
     "today_pct": -0.015290519877675823
@@ -74524,7 +74524,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -74901,7 +74901,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -76434,7 +76434,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -77223,7 +77223,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -81339,7 +81339,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -84419,7 +84419,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -93143,7 +93143,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -102815,7 +102815,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -103031,7 +103031,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -104100,7 +104100,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -104530,7 +104530,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -105603,7 +105603,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -118816,7 +118816,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -122154,7 +122154,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 9.14,
     "today_pct": -0.01295896328293733
@@ -123346,7 +123346,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -124422,7 +124422,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 14.15,
     "today_pct": -0.02076124567474036
@@ -126305,7 +126305,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -126790,7 +126790,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -129867,7 +129867,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -130062,7 +130062,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -130539,7 +130539,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 11.24,
     "today_pct": 0.008071748878923701
@@ -131280,7 +131280,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -134497,7 +134497,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -136198,7 +136198,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 48.48,
     "today_pct": 0.0214917825537293
@@ -137734,7 +137734,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -138535,7 +138535,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 41.96,
     "today_pct": 0.013281815986476708
@@ -139596,7 +139596,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -140103,7 +140103,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -140584,7 +140584,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -141903,7 +141903,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -144177,7 +144177,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -146161,7 +146161,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 23.78,
     "today_pct": 0.008909630886720477
@@ -148902,7 +148902,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -149461,7 +149461,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -149900,7 +149900,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -150686,7 +150686,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -151820,7 +151820,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -152351,7 +152351,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -152936,7 +152936,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 60.5,
     "today_pct": 0.021097046413502074
@@ -155565,7 +155565,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -156971,7 +156971,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -157537,7 +157537,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -157775,7 +157775,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -158564,7 +158564,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -160482,7 +160482,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -162300,7 +162300,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -162546,7 +162546,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -164904,7 +164904,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -167378,7 +167378,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -167624,7 +167624,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -168257,7 +168257,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -169182,7 +169182,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -173393,7 +173393,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -174096,7 +174096,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -174366,7 +174366,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -177688,7 +177688,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -180224,7 +180224,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -182296,7 +182296,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -185289,7 +185289,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -186459,7 +186459,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -187784,7 +187784,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -191644,7 +191644,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -191869,7 +191869,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -195355,7 +195355,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -195654,7 +195654,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -197855,7 +197855,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -199645,7 +199645,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -202262,7 +202262,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -204032,7 +204032,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -204722,7 +204722,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -211384,7 +211384,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -216291,7 +216291,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -220415,7 +220415,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -221837,7 +221837,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -223962,7 +223962,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -227310,7 +227310,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -229455,7 +229455,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -230978,7 +230978,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -231151,7 +231151,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -233679,7 +233679,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -234816,7 +234816,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -234975,7 +234975,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -236063,7 +236063,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -239372,7 +239372,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -240313,7 +240313,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -242606,7 +242606,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -243616,7 +243616,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -245681,7 +245681,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -247691,7 +247691,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -247937,7 +247937,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -250119,7 +250119,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -253598,7 +253598,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -253790,7 +253790,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -254075,7 +254075,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -256027,7 +256027,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -257141,7 +257141,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -257485,7 +257485,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -259914,7 +259914,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -262206,7 +262206,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -262449,7 +262449,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -265921,7 +265921,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -268944,7 +268944,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -270201,7 +270201,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -274125,7 +274125,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -275696,7 +275696,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 9.08,
     "today_pct": 0.007769145394006749
@@ -275871,7 +275871,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -280499,7 +280499,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -292659,7 +292659,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 8.57,
     "today_pct": 0.014201183431952868
@@ -294005,7 +294005,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -295489,7 +295489,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -297031,7 +297031,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -297534,7 +297534,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -301513,7 +301513,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -302650,7 +302650,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -305781,7 +305781,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -309352,7 +309352,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -310190,7 +310190,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -312711,7 +312711,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -314669,7 +314669,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -316045,7 +316045,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 17.34,
     "today_pct": 0.008139534883720989
@@ -316456,7 +316456,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -321543,7 +321543,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -324321,7 +324321,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -326187,7 +326187,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -326660,7 +326660,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -328713,7 +328713,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -330693,7 +330693,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -333671,7 +333671,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -338029,7 +338029,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -338143,7 +338143,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -339902,7 +339902,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -342712,7 +342712,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -345693,7 +345693,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -347124,7 +347124,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -351377,7 +351377,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -352107,7 +352107,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -352672,7 +352672,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -353941,7 +353941,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -355614,7 +355614,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -357735,7 +357735,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -360081,7 +360081,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -362472,7 +362472,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -364027,7 +364027,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -366108,7 +366108,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -367723,7 +367723,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 19.07,
     "today_pct": -0.05594059405940588
@@ -370072,7 +370072,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -370595,7 +370595,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -372752,7 +372752,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -373184,7 +373184,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -375908,7 +375908,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -382592,7 +382592,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -383789,7 +383789,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -387911,7 +387911,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -389637,7 +389637,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -390790,7 +390790,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -391085,7 +391085,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 157.17,
     "today_pct": -0.00839116719242905
@@ -395199,7 +395199,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 12.31,
     "today_pct": -0.03450980392156855
@@ -395469,7 +395469,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -399679,7 +399679,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -400398,7 +400398,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 42.31,
     "today_pct": -0.0021226415094338646
@@ -401231,7 +401231,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -404622,7 +404622,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -409034,7 +409034,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -412253,7 +412253,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -412407,7 +412407,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -414944,7 +414944,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -416704,7 +416704,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -421183,7 +421183,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 126.69,
     "today_pct": 0.01693690801091674
@@ -421854,7 +421854,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -423677,7 +423677,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -424543,7 +424543,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -426379,7 +426379,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -435496,7 +435496,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -437198,7 +437198,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -437776,7 +437776,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -438965,7 +438965,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -439374,7 +439374,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -439814,7 +439814,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 60.2,
     "today_pct": 0.013980124642075209
@@ -442683,7 +442683,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -444593,7 +444593,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -444831,7 +444831,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -450300,7 +450300,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -456751,7 +456751,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -459920,7 +459920,7 @@
     "in_resistance_danger": false,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": "2026-12-14",
     "entry_close": 21.13,
     "today_pct": -0.0014177693761815435
@@ -464181,7 +464181,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -464335,7 +464335,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -464662,7 +464662,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
@@ -465835,7 +465835,7 @@
     "in_resistance_danger": true,
     "has_valid_zone": true,
     "error": null,
-    "is_new_danger": false,
+    "is_new_danger": true,
     "entry_date": null,
     "entry_close": null,
     "today_pct": null
