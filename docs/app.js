@@ -71,6 +71,28 @@ function fmtPct(x) {
   return (x * 100).toFixed(2) + "%";
 }
 
+// 入选价标注（2026-12-14 用户要求）：只标 A 股支撑名单，每只都标。入选价 =
+// 首次进入支撑危险区那天的收盘价（发布时算好存 entry_date/entry_close，离开
+// 名单再回来按回来那天重算，从 2026-12-14 起记，不回填之前）；今日涨跌
+// today_pct 也是发布时按 K 线最后两根算的。较入选价 = 当前收盘/入选价-1，
+// 这里现算。两个涨跌都写；没有入选记录就不标。只展示事实，不打分、不给信号。
+function fmtSignedPct(x) {
+  if (x === null || x === undefined) return "—";
+  return (x > 0 ? "+" : "") + (x * 100).toFixed(2) + "%";
+}
+function pctSpan(x) {
+  const cls = x === null || x === undefined ? "" : x > 0 ? "pctUp" : x < 0 ? "pctDown" : "";
+  return '<span class="' + cls + '">' + fmtSignedPct(x) + "</span>";
+}
+function entryLine(r) {
+  if (!r.entry_close || r.close === null || r.close === undefined) return "";
+  const cum = r.close / r.entry_close - 1;
+  const d = (r.entry_date || "").split("-");
+  const dTxt = d.length === 3 ? Number(d[1]) + "月" + Number(d[2]) + "日" : (r.entry_date || "");
+  return '<br><span class="entry">入选价 ' + r.entry_close.toFixed(2) + "（" + dTxt + "）· 今日 " + pctSpan(r.today_pct) + " · 较入选价 " + pctSpan(cum) + "</span>";
+}
+
+
 function zoneText(z) {
   if (!z) return "";
   const dates = z.touches.map((t) => t.date).join(" / ");
@@ -290,7 +312,7 @@ function renderDanger() {
     const near = zones.filter((z) => z.distance <= nearPct).map(zoneText).join("");
     const d = curDanger === "support" ? r.nearest_support_distance : r.nearest_resistance_distance;
     const cur = r.currency === "CNY" ? "元" : "$";
-    return '<tr class="clickable" data-key="' + r.market + ":" + r.symbol + '"><td><b>' + r.symbol + "</b>" + (r.is_new_danger ? '<span class="tag new">新增</span>' : "") + volTag(r) + "<br>" + (r.name || "") + "（" + (r.market === "A" ? "A 股" : "美股") + "）</td><td>" + (r.close === null ? "数据未取到" : r.close.toFixed(2) + " " + cur) + "</td><td>" + near + "</td><td>" + fmtPct(d) + "</td></tr>";
+    return '<tr class="clickable" data-key="' + r.market + ":" + r.symbol + '"><td><b>' + r.symbol + "</b>" + (r.is_new_danger ? '<span class="tag new">新增</span>' : "") + volTag(r) + "<br>" + (r.name || "") + "（" + (r.market === "A" ? "A 股" : "美股") + "）" + (curMarket === "A" && curDanger === "support" ? entryLine(r) : "") + "</td><td>" + (r.close === null ? "数据未取到" : r.close.toFixed(2) + " " + cur) + "</td><td>" + near + "</td><td>" + fmtPct(d) + "</td></tr>";
   }).join("") || '<tr><td colspan="4">暂无进入该危险区的票。</td></tr>';
   document.querySelectorAll("#dangerRows tr").forEach((tr) => {
     tr.addEventListener("click", () => showDetail(tr.getAttribute("data-key")));
