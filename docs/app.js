@@ -5,6 +5,7 @@ const REPO = "morriseliu/support-resistance-zones";
 const $ = (id) => document.getElementById(id);
 
 let DATA = { A: [], US: [] };
+let FULL = { A: null, US: null }; // 全量扫描，仅「全部支压位」点开时才下载
 let MANIFEST = null;
 let curMarket = "A";
 let curDanger = "support";
@@ -44,11 +45,11 @@ async function loadVolTags() {
   const ver = encodeURIComponent(vm.generated_at || "");
   const jobs = [];
   if (vm.snapshot_date_a && vm.snapshot_date_a === MANIFEST.snapshot_date_a) {
-    jobs.push(fetchJSON(VOL_BASE + "a_scan.json?v=" + ver, "量能名单")
+    jobs.push(fetchJSON(VOL_BASE + "a_danger.json?v=" + ver, "量能名单").catch(() => fetchJSON(VOL_BASE + "a_scan.json?v=" + ver, "量能名单"))
       .then((rows) => { VOL_TAGS.A = volTagMap(rows); }).catch(() => {}));
   }
   if (vm.snapshot_date_us && vm.snapshot_date_us === MANIFEST.snapshot_date_us) {
-    jobs.push(fetchJSON(VOL_BASE + "us_scan.json?v=" + ver, "量能名单")
+    jobs.push(fetchJSON(VOL_BASE + "us_danger.json?v=" + ver, "量能名单").catch(() => fetchJSON(VOL_BASE + "us_scan.json?v=" + ver, "量能名单"))
       .then((rows) => { VOL_TAGS.US = volTagMap(rows); }).catch(() => {}));
   }
   await Promise.all(jobs);
@@ -169,7 +170,13 @@ function hasCountableSupport(r) {
 function renderTable() {
   const q = ($("search").value || "").trim().toLowerCase();
   const f = $("zoneFilter").value;
-  let rows = DATA[curMarket].slice();
+  if (!FULL[curMarket]) {
+    $("countText").textContent = "正在加载全量数据……";
+    $("rows").innerHTML = "";
+    loadFull(curMarket);
+    return;
+  }
+  let rows = FULL[curMarket].slice();
   if (q) rows = rows.filter((r) => (r.symbol + " " + (r.name || "")).toLowerCase().includes(q));
   if (f === "valid") rows = rows.filter((r) => r.has_valid_zone);
   if (f === "none") rows = rows.filter((r) => !r.has_valid_zone);
@@ -413,7 +420,7 @@ function drawChart(canvas, kl, rec) {
 
 async function showDetail(key) {
   const [market, symbol] = key.split(":");
-  const rec = DATA[market].find((r) => r.symbol === symbol);
+  const rec = DATA[market].find((r) => r.symbol === symbol) || (FULL[market] || []).find((r) => r.symbol === symbol);
   if (!rec) return;
   selected = rec;
   lastRowKey = key;
@@ -468,18 +475,42 @@ async function fetchJSON(url, label) {
   throw new Error(label + "取不到（" + (lastErr ? lastErr.message : "未知错误") + "）");
 }
 
+async function loadFull(market) {
+  if (FULL[market] || !MANIFEST) return;
+  const ver = DATA_VER;
+  const file = market === "A" ? "data/a_scan.json" : "data/us_scan.json";
+  try {
+    const rows = await fetchJSON(file + "?v=" + ver, market === "A" ? "A 股数据" : "美股数据");
+    if (ver !== DATA_VER) return; // 快照已换，旧全量作废
+    FULL[market] = rows;
+    if (curView === "all" && curMarket === market) renderTable();
+  } catch (e) {
+    if (curView === "all" && curMarket === market) $("countText").textContent = "全量数据取不到（" + e.message + "），请点手动刷新重试。";
+  }
+}
+
 async function loadAll() {
   const m = await fetchJSON(bust("data/manifest.json"), "快照信息");
   MANIFEST = m;
+  renderBanner();
   // 快照换了就先清空旧数据：没取到的市场宁可显示为空，也不能把旧快照的数据顶着新日期显示。
   const ver = m.generated_at ? encodeURIComponent(m.generated_at) : encodeURIComponent((m.snapshot_date_us || "") + "_" + (m.snapshot_date_a || ""));
-  if (ver !== DATA_VER) { DATA = { A: [], US: [] }; DATA_VER = ver; }
+  if (ver !== DATA_VER) { DATA = { A: [], US: [] }; FULL = { A: null, US: null }; DATA_VER = ver; }
+  // 先只下危险区名单文件（约全量扫描的 1/4），两个市场并行取，名单先出来；
+  // 全量扫描等点开「全部支压位」再下。旧快照没有危险区文件时回退全量。
+  const loadMarket = async (dangerFile, scanFile, label) => {
+    try { return await fetchJSON("data/" + dangerFile + "?v=" + ver, label); }
+    catch (e) { return await fetchJSON("data/" + scanFile + "?v=" + ver, label); }
+  };
+  const [aRes, usRes] = await Promise.allSettled([
+    loadMarket("a_danger.json", "a_scan.json", "A 股数据"),
+    loadMarket("us_danger.json", "us_scan.json", "美股数据"),
+  ]);
   const errs = [];
-  try { DATA.US = await fetchJSON("data/us_scan.json?v=" + ver, "美股数据"); }
-  catch (e) { errs.push(e.message); }
-  try { DATA.A = await fetchJSON("data/a_scan.json?v=" + ver, "A 股数据"); }
-  catch (e) { errs.push(e.message); }
-  renderBanner(); renderView(); renderTable(); renderDanger();
+  if (aRes.status === "fulfilled") DATA.A = aRes.value; else errs.push(aRes.reason.message);
+  if (usRes.status === "fulfilled") DATA.US = usRes.value; else errs.push(usRes.reason.message);
+  renderBanner(); renderView(); renderDanger();
+  if (curView === "all") renderTable();
   loadVolTags();
   if (errs.length) throw new Error(errs.join("；"));
 }
