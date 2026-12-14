@@ -65,7 +65,7 @@ def load_rows(path):
         return []
 
 
-def annotate_new_danger(new_scan_path, prev_scan_path, out_path):
+def annotate_new_danger(new_scan_path, prev_scan_path, out_path, entry_kline_dir=None):
     """Write the new scan JSON with an "is_new_danger" flag per row.
 
     True only when the row is in danger today, was in neither danger list
@@ -87,10 +87,74 @@ def annotate_new_danger(new_scan_path, prev_scan_path, out_path):
         ) and r.get("symbol") not in prev_danger
         r["is_new_danger"] = is_new
         n_new += int(is_new)
+    if entry_kline_dir is not None:
+        annotate_entry(rows, prev_rows, new_date, entry_kline_dir)
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, indent=2)
     return n_new
 
+
+
+def kline_today_pct(kline_dir, symbol, benchmark_date):
+    """Today's close change vs the previous bar, from the scan kline file.
+
+    None when the file is missing, has fewer than two usable bars, or its
+    last bar is not the benchmark date: a stale move is never presented
+    as today's."""
+    if not kline_dir or not symbol:
+        return None
+    path = Path(kline_dir) / ("%s.json" % symbol)
+    try:
+        with open(path, encoding="utf-8") as f:
+            d = json.load(f)
+    except Exception:
+        return None
+    if isinstance(d, list):
+        bars = d
+    elif isinstance(d, dict) and isinstance(d.get("bars"), list):
+        bars = d["bars"]
+    elif isinstance(d, dict) and isinstance(d.get("date"), list):
+        bars = [{"date": dt, "close": c}
+                for dt, c in zip(d["date"], d.get("close") or [])]
+    else:
+        return None
+    bars = [b for b in bars if isinstance(b, dict) and b.get("close") is not None]
+    if len(bars) < 2 or str(bars[-1].get("date"))[:10] != benchmark_date:
+        return None
+    prev_close = float(bars[-2]["close"])
+    if not prev_close:
+        return None
+    return float(bars[-1]["close"]) / prev_close - 1.0
+
+
+def annotate_entry(rows, prev_rows, new_date, kline_dir):
+    """入选价跟踪 (2026-12-14, Liu): A-share support-danger rows only.
+
+    entry_date/entry_close anchor at the close of the first day the stock
+    appears in the support danger list, carried forward from the previous
+    published snapshot while it stays in the list. Leaving the list and
+    coming back re-anchors at the return day (the previous snapshot has
+    it outside the list, or without entry fields on first rollout).
+    Same-day republication keeps the existing anchor. today_pct is the
+    close change vs the previous trading day, from the scan kline file.
+    The site shows both: 今日涨跌 and 较入选价累计涨跌. Display only;
+    no score, no signal."""
+    prev_by_symbol = {r.get("symbol"): r for r in prev_rows}
+    for r in rows:
+        if r.get("in_support_danger") and r.get("close") is not None:
+            prev = prev_by_symbol.get(r.get("symbol")) or {}
+            if (prev.get("in_support_danger") and prev.get("entry_date")
+                    and prev.get("entry_close")):
+                r["entry_date"] = prev["entry_date"]
+                r["entry_close"] = prev["entry_close"]
+            else:
+                r["entry_date"] = new_date
+                r["entry_close"] = r.get("close")
+            r["today_pct"] = kline_today_pct(kline_dir, r.get("symbol"), new_date)
+        else:
+            r["entry_date"] = None
+            r["entry_close"] = None
+            r["today_pct"] = None
 
 def one(pattern):
     hits = sorted(glob.glob(pattern))
@@ -124,7 +188,8 @@ def main():
         am = json.load(f)
 
     n_new_us = annotate_new_danger(us_scan, data / "us_scan.json", data / "us_scan.json")
-    n_new_a = annotate_new_danger(a_scan, data / "a_scan.json", data / "a_scan.json")
+    n_new_a = annotate_new_danger(a_scan, data / "a_scan.json", data / "a_scan.json",
+                                  entry_kline_dir=scan / "kline" / "a")
     for src in glob.glob(str(scan / "us" / "us_scan_*.csv")):
         shutil.copyfile(src, data / "us_scan.csv")
     for src in glob.glob(str(scan / "a" / "a_scan_*.csv")):
