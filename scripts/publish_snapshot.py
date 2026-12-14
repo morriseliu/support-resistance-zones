@@ -98,7 +98,14 @@ def annotate_new_danger(new_scan_path, prev_scan_path, out_path, entry_kline_dir
     if entry_kline_dir is not None:
         annotate_entry(rows, prev_rows, new_date, entry_kline_dir)
     with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(rows, f, ensure_ascii=False, indent=2)
+        json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
+    # Danger-only sibling (a_danger.json / us_danger.json): the pages load
+    # this first so the danger lists render without downloading the full
+    # universe scan (~1/4 the bytes). Same rows/fields, danger rows only.
+    danger_rows = [r for r in rows if r.get("in_support_danger") or r.get("in_resistance_danger")]
+    danger_path = Path(out_path).with_name(Path(out_path).name.replace("_scan.json", "_danger.json"))
+    with open(danger_path, "w", encoding="utf-8") as f:
+        json.dump(danger_rows, f, ensure_ascii=False, separators=(",", ":"))
     return n_new
 
 
