@@ -80,11 +80,19 @@ def annotate_new_danger(new_scan_path, prev_scan_path, out_path, entry_kline_dir
     prev_date = prev_rows[0].get("benchmark_date") if prev_rows else None
     advanced = bool(prev_rows) and bool(new_date) and bool(prev_date) and new_date > prev_date
     prev_danger = danger_symbols(prev_rows) if advanced else set()
+    # Same-day republication (e.g. a display-field rollout re-running the
+    # same benchmark day) must not wipe the 新增 marks the first publish of
+    # the day computed: carry the previous flags forward for rows still in
+    # danger. It never creates new marks, only preserves them.
+    same_day = bool(prev_rows) and bool(new_date) and new_date == prev_date
+    prev_new = {r.get("symbol") for r in prev_rows if r.get("is_new_danger")} if same_day else set()
     n_new = 0
     for r in rows:
-        is_new = bool(advanced) and bool(
-            r.get("in_support_danger") or r.get("in_resistance_danger")
-        ) and r.get("symbol") not in prev_danger
+        in_danger = bool(r.get("in_support_danger") or r.get("in_resistance_danger"))
+        is_new = in_danger and (
+            (advanced and r.get("symbol") not in prev_danger)
+            or (same_day and r.get("symbol") in prev_new)
+        )
         r["is_new_danger"] = is_new
         n_new += int(is_new)
     if entry_kline_dir is not None:
