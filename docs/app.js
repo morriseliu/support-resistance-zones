@@ -58,7 +58,7 @@ async function loadVolTags() {
 function findVisibleRow(key) {
   if (!key) return null;
   const tbody = curView === "danger" ? $("dangerRows") : $("rows");
-  return tbody ? tbody.querySelector('tr[data-key="' + key + '"]') : null;
+  return tbody ? tbody.querySelector('[data-key="' + key + '"]') : null;
 }
 
 function bust(url) {
@@ -84,12 +84,16 @@ function pctSpan(x) {
   const cls = x === null || x === undefined ? "" : x > 0 ? "pctUp" : x < 0 ? "pctDown" : "";
   return '<span class="' + cls + '">' + fmtSignedPct(x) + "</span>";
 }
-function entryLine(r) {
+function entryMeta(r) {
   if (!r.entry_close || r.close === null || r.close === undefined) return "";
   const cum = r.close / r.entry_close - 1;
   const d = (r.entry_date || "").split("-");
   const dTxt = d.length === 3 ? Number(d[1]) + "月" + Number(d[2]) + "日" : (r.entry_date || "");
-  return '<br><span class="entry">入选价 ' + r.entry_close.toFixed(2) + "（" + dTxt + "）· 今日 " + pctSpan(r.today_pct) + " · 较入选价 " + pctSpan(cum) + "</span>";
+  return "入选价 <b>" + r.entry_close.toFixed(2) + "</b>（" + dTxt + "）· 较入选价 " + pctSpan(cum);
+}
+function todayLine(r) {
+  if (r.today_pct === null || r.today_pct === undefined) return "";
+  return '<div class="today">今日 ' + pctSpan(r.today_pct) + "</div>";
 }
 
 
@@ -102,7 +106,7 @@ function zoneText(z) {
   if (z.flipped && z.hold_status === "unverifiable") s += '<span class="tag">未验证</span>';
   if (z.crossed_edge) s += '<span class="tag">已穿区沿</span>';
   if (z.weekly_same_price) s += '<span class="tag wk">日周同价</span>';
-  return '<div class="zone">' + s + "</div>";
+  return '<div class="zone' + (z.flipped ? " flipZone" : "") + '">' + s + "</div>";
 }
 
 function tradingDaysBetween(fromDate, toDate) {
@@ -137,12 +141,10 @@ function renderBanner() {
     ? '<span class="ok">校验通过</span>'
     : '<span class="bad">校验：' + (val.status || "未知") + "</span>";
   el.innerHTML =
-    "快照日期：美股 " + (m.snapshot_date_us || "—") + " · A 股 " + (m.snapshot_date_a || "—") +
-    "<br>生成时间：" + (m.generated_at || "—") + "（UTC）" +
-    "<br>校验状态：" + valText + (val.checked_at ? " · 校验时间：" + val.checked_at : "") +
-    (val.details ? " · " + val.details : "") +
-    "<br>成功取数：美股 " + (m.us_success ?? "—") + "/" + (m.us_universe ?? "—") +
-    " · A 股 " + (m.a_success ?? "—") + "/" + (m.a_universe ?? "—") +
+    "快照：A 股 <b>" + (m.snapshot_date_a || "—") + "</b> · 美股 <b>" + (m.snapshot_date_us || "—") + "</b> · " + valText +
+    '<br><span class="dim">生成 ' + (m.generated_at || "—") + "（UTC）· 成功取数 A 股 " + (m.a_success ?? "—") + "/" + (m.a_universe ?? "—") +
+    " · 美股 " + (m.us_success ?? "—") + "/" + (m.us_universe ?? "—") +
+    (val.checked_at ? " · 校验 " + val.checked_at : "") + (val.details ? " · " + val.details : "") + "</span>" +
     (stale ? '<br><b class="bad">过期提示：快照已超过 2 个交易日未更新（最早快照日 ' + oldest + "，距今约 " + age + " 个交易日），请以最新快照发布为准，旧数据不得当作新数据使用。</b>" : "");
   $("actionsLink").href = "https://github.com/" + REPO + "/actions/workflows/refresh.yml";
 }
@@ -284,7 +286,7 @@ function renderDanger() {
   const nnr = all.filter((r) => r.in_resistance_danger && r.is_new_danger).length;
   const nFlip = all.filter((r) => r.in_support_danger && hasFlippedSupport(r)).length;
   const nIntact = ns - nFlip;
-  $("dangerSummary").innerHTML = "当前" + (curMarket === "A" ? "A 股" : "美股") + "：支撑危险区 <b>" + ns + "</b> 只（新增 <b>" + nns + "</b> 只，其中完好支撑 <b>" + nIntact + "</b> 只 · 翻转支撑 <b>" + nFlip + "</b> 只） · 压力危险区 <b>" + nr + "</b> 只（新增 <b>" + nnr + "</b> 只）";
+  $("dangerSummary").innerHTML = "<b>" + (curMarket === "A" ? "A 股" : "美股") + "</b> · 支撑危险区 <b>" + ns + "</b> 只（新增 " + nns + " · 完好 " + nIntact + " · 翻转 " + nFlip + "）· 压力危险区 <b>" + nr + "</b> 只（新增 " + nnr + "）";
   // 分类子选项只在支撑危险区视图下显示；压力视图下隐藏。
   $("supKindTabs").style.display = curDanger === "support" ? "flex" : "none";
   document.querySelectorAll("#supKindTabs button").forEach((b) => {
@@ -312,10 +314,21 @@ function renderDanger() {
     const near = zones.filter((z) => z.distance <= nearPct).map(zoneText).join("");
     const d = curDanger === "support" ? r.nearest_support_distance : r.nearest_resistance_distance;
     const cur = r.currency === "CNY" ? "元" : "$";
-    return '<tr class="clickable" data-key="' + r.market + ":" + r.symbol + '"><td><b>' + r.symbol + "</b>" + (r.is_new_danger ? '<span class="tag new">新增</span>' : "") + volTag(r) + "<br>" + (r.name || "") + "（" + (r.market === "A" ? "A 股" : "美股") + "）" + (curMarket === "A" && curDanger === "support" ? entryLine(r) : "") + "</td><td>" + (r.close === null ? "数据未取到" : r.close.toFixed(2) + " " + cur) + "</td><td>" + near + "</td><td>" + fmtPct(d) + "</td></tr>";
-  }).join("") || '<tr><td colspan="4">暂无进入该危险区的票。</td></tr>';
-  document.querySelectorAll("#dangerRows tr").forEach((tr) => {
-    tr.addEventListener("click", () => showDetail(tr.getAttribute("data-key")));
+    const showEntry = curMarket === "A" && curDanger === "support";
+    const meta = [];
+    if (showEntry && entryMeta(r)) meta.push(entryMeta(r));
+    meta.push((curDanger === "support" ? "距支撑区 " : "距压力区 ") + "<b>" + fmtPct(d) + "</b>");
+    return '<div class="card" data-key="' + r.market + ":" + r.symbol + '">'
+      + '<div class="cardTop"><div><span class="sym">' + r.symbol + '</span><span class="name">' + (r.name || "") + "</span>"
+      + (r.is_new_danger ? '<span class="tag new">新增</span>' : "") + volTag(r) + "</div>"
+      + '<div class="price"><b>' + (r.close === null ? "数据未取到" : r.close.toFixed(2) + " " + cur) + "</b>"
+      + (showEntry ? todayLine(r) : "") + "</div></div>"
+      + '<div class="meta">' + meta.join(" · ") + "</div>"
+      + (near ? '<div class="zones">' + near + "</div>" : "")
+      + "</div>";
+  }).join("") || '<div class="empty">暂无进入该危险区的票。</div>';
+  document.querySelectorAll("#dangerRows .card").forEach((el) => {
+    el.addEventListener("click", () => showDetail(el.getAttribute("data-key")));
   });
 }
 
@@ -406,7 +419,8 @@ async function showDetail(key) {
   lastRowKey = key;
   $("detail").style.display = "block";
   $("detailTitle").textContent = rec.symbol + " " + (rec.name || "") + "（" + (market === "A" ? "A 股" : "美股") + "）";
-  $("detailMeta").textContent = "收盘价 " + (rec.close === null ? "数据未取到" : rec.close.toFixed(2)) + " · 快照日 " + (MANIFEST ? (market === "A" ? MANIFEST.snapshot_date_a : MANIFEST.snapshot_date_us) : "—");
+  $("detailMeta").innerHTML = "收盘价 " + (rec.close === null ? "数据未取到" : rec.close.toFixed(2)) + " · 快照日 " + (MANIFEST ? (market === "A" ? MANIFEST.snapshot_date_a : MANIFEST.snapshot_date_us) : "—")
+    + (market === "A" && entryMeta(rec) ? " · " + entryMeta(rec) + " · 今日 " + pctSpan(rec.today_pct) : "");
   // 图在列表上方：先立刻把图滚到视野顶部，K 线画好后再滚一次（不平滑滚动，避免被拉到页面底部）。
   $("detail").scrollIntoView({ behavior: "auto", block: "start" });
   // 取 K 线失败时显示真实原因（HTTP 状态 / 网络错误），并重试一次；再失败就明说，不留空白图。
