@@ -65,23 +65,12 @@ def _dedup_touches(touches):
 
 
 
-def _span_ok(touches, direction):
-    """Support zones need first-to-last touch span >= SUPPORT_MIN_SPAN_DAYS
-    calendar days (Liu 2026-12-15: sub-month platforms do not count).
-    Resistance zones are exempt."""
-    if direction != "S":
-        return True
-    dates = [t["date"] for t in touches]
-    return (max(dates) - min(dates)).days >= SUPPORT_MIN_SPAN_DAYS
-
 
 def _validate_piece(df, touches, direction):
     """Validate one candidate segment (touches already >=2, deduped).
     Returns [zone] or []."""
     touches = _dedup_touches(touches)
     if len(touches) < 2:
-        return []
-    if not _span_ok(touches, direction):
         return []
     lo = min(t["price"] for t in touches)
     hi = max(t["price"] for t in touches)
@@ -162,8 +151,6 @@ def _segments_for_direction(df, pts, direction):
         for part in parts:
             touches = _dedup_touches(part)
             if len(touches) < 2:
-                continue
-            if not _span_ok(touches, direction):
                 continue
             lo = min(t["price"] for t in touches)
             hi = max(t["price"] for t in touches)
@@ -290,6 +277,14 @@ def select_zones(zones, close):
     def _void_inside(z):
         return z["breaks_after"] > 0 and z["position"] == "inside"
     supports = [z for z in supports if not _void_inside(z)]
+    # Liu 2026-12-15: support-side zones (intact and flipped) need a
+    # >=30-calendar-day first-to-last touch span; resistance side exempt.
+    def _zone_span_ok(z):
+        from datetime import date as _date
+        ds = [_date.fromisoformat(t["date"]) for t in z["touches"]]
+        return (max(ds) - min(ds)).days >= SUPPORT_MIN_SPAN_DAYS
+    supports = [z for z in supports if _zone_span_ok(z)]
+    flip_supports = [z for z in flip_supports if _zone_span_ok(z)]
     resistances = [z for z in resistances if not _void_inside(z)]
     for lst in (supports, resistances, flip_supports, flip_resistances):
         lst.sort(key=lambda z: z["distance"])
