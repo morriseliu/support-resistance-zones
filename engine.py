@@ -30,6 +30,7 @@ LOOKBACK = 500
 NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): SUPPORT 3% -> 1%; see NEAR_PCT_CHANGE_20261212.md (constants unused by flag logic)
 NEAR_PCT_RESISTANCE = 0.03  # v1.1 correction 2026-12-12 evening (Liu: support only): resistance stays 3%
 FLIP_PCT = 0.005
+SUPPORT_MIN_SPAN_DAYS = 30  # v1.2 2026-12-15 (Liu): support zone first-to-last touch must span >=30 calendar days; resistance unchanged
 
 
 def add_atr(df):
@@ -64,11 +65,23 @@ def _dedup_touches(touches):
 
 
 
+def _span_ok(touches, direction):
+    """Support zones need first-to-last touch span >= SUPPORT_MIN_SPAN_DAYS
+    calendar days (Liu 2026-12-15: sub-month platforms do not count).
+    Resistance zones are exempt."""
+    if direction != "S":
+        return True
+    dates = [t["date"] for t in touches]
+    return (max(dates) - min(dates)).days >= SUPPORT_MIN_SPAN_DAYS
+
+
 def _validate_piece(df, touches, direction):
     """Validate one candidate segment (touches already >=2, deduped).
     Returns [zone] or []."""
     touches = _dedup_touches(touches)
     if len(touches) < 2:
+        return []
+    if not _span_ok(touches, direction):
         return []
     lo = min(t["price"] for t in touches)
     hi = max(t["price"] for t in touches)
@@ -149,6 +162,8 @@ def _segments_for_direction(df, pts, direction):
         for part in parts:
             touches = _dedup_touches(part)
             if len(touches) < 2:
+                continue
+            if not _span_ok(touches, direction):
                 continue
             lo = min(t["price"] for t in touches)
             hi = max(t["price"] for t in touches)
