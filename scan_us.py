@@ -600,7 +600,12 @@ def main(argv=None):
                 record = _failed_record(entry, f"未预期错误: {exc}", None)
                 last_date = None
             results[entry["symbol"]] = record
-            if last_date:
+            # Only successful records count toward latest_close_date: when
+            # Yahoo lags for most tickers, a few early tickers with a newer
+            # bar fail the benchmark-date check and must not poison the
+            # manifest (2026-12-16: META Dec-15 close null, gate blocked
+            # the fresh A-share snapshot too).
+            if last_date and record["error"] is None:
                 last_dates[entry["symbol"]] = last_date
             completed_count += 1
             if completed_count % 20 == 0 or completed_count == len(remaining):
