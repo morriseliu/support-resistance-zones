@@ -97,6 +97,7 @@ def annotate_new_danger(new_scan_path, prev_scan_path, out_path, entry_kline_dir
         n_new += int(is_new)
     if entry_kline_dir is not None:
         annotate_entry(rows, prev_rows, new_date, entry_kline_dir)
+        update_removed_intact(rows, prev_rows, new_date, prev_date, Path(out_path).parent)
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
     # Danger-only sibling (a_danger.json / us_danger.json): the pages load
@@ -108,6 +109,60 @@ def annotate_new_danger(new_scan_path, prev_scan_path, out_path, entry_kline_dir
         json.dump(danger_rows, f, ensure_ascii=False, separators=(",", ":"))
     return n_new
 
+
+
+def _is_intact_support(r):
+    """完好支撑: in support danger with no hold-valid flipped zone in range."""
+    if not r.get("in_support_danger"):
+        return False
+    for z in r.get("flipped_supports") or []:
+        if z.get("hold_status") == "valid" and (r.get("close") or 0) >= z.get("lo", 0) and (z.get("distance") or 9) <= 0.01:
+            return False
+    return True
+
+
+def update_removed_intact(rows, prev_rows, new_date, prev_date, out_dir):
+    """今日移走 (2026-12-17, Liu): A-share stocks that were in the intact
+    support list in the previous snapshot and are not in it today, with
+    the reason. Appended to data/removed.json keyed by snapshot date so
+    the 历史回顾 view can show any day. Same-day republication keeps the
+    entry the first publish of the day computed. Display only."""
+    path = Path(out_dir) / "removed.json"
+    try:
+        hist = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(hist, dict):
+            hist = {}
+    except Exception:
+        hist = {}
+    if prev_rows and new_date and prev_date and new_date > prev_date and new_date not in hist:
+        cur_intact = {r.get("symbol") for r in rows if _is_intact_support(r)}
+        by_symbol = {r.get("symbol"): r for r in rows}
+        removed = []
+        for p in prev_rows:
+            if not _is_intact_support(p) or p.get("symbol") in cur_intact:
+                continue
+            r = by_symbol.get(p.get("symbol")) or {}
+            close, prev_close = r.get("close"), p.get("close")
+            zones = [z for z in (p.get("supports") or []) if z.get("distance") is not None and z["distance"] <= 0.01]
+            zone_lo = min((z["lo"] for z in zones), default=None)
+            if r.get("in_support_danger"):
+                reason = "转入翻转支撑"
+            elif close is not None and zone_lo is not None and close < zone_lo:
+                reason = "跌穿支撑区"
+            elif r.get("nearest_support_distance") is None:
+                reason = "支撑区作废"
+            else:
+                reason = "涨离支撑区"
+            removed.append({
+                "symbol": p.get("symbol"), "name": p.get("name"),
+                "prev_close": prev_close, "close": close,
+                "pct": (close / prev_close - 1.0) if close and prev_close else None,
+                "reason": reason,
+                "distance": r.get("nearest_support_distance"),
+            })
+        hist[new_date] = {"prev_date": prev_date, "removed": removed}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(hist, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def kline_today_pct(kline_dir, symbol, benchmark_date):
