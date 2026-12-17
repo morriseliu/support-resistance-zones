@@ -98,6 +98,9 @@ def annotate_new_danger(new_scan_path, prev_scan_path, out_path, entry_kline_dir
     if entry_kline_dir is not None:
         annotate_entry(rows, prev_rows, new_date, entry_kline_dir)
         update_removed_intact(rows, prev_rows, new_date, prev_date, Path(out_path).parent)
+    else:
+        update_removed_intact(rows, prev_rows, new_date, prev_date, Path(out_path).parent,
+                              filename="removed_us.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
     # Danger-only sibling (a_danger.json / us_danger.json): the pages load
@@ -121,13 +124,13 @@ def _is_intact_support(r):
     return True
 
 
-def update_removed_intact(rows, prev_rows, new_date, prev_date, out_dir):
+def update_removed_intact(rows, prev_rows, new_date, prev_date, out_dir, filename="removed.json"):
     """今日移走 (2026-12-17, Liu): A-share stocks that were in the intact
     support list in the previous snapshot and are not in it today, with
     the reason. Appended to data/removed.json keyed by snapshot date so
     the 历史回顾 view can show any day. Same-day republication keeps the
     entry the first publish of the day computed. Display only."""
-    path = Path(out_dir) / "removed.json"
+    path = Path(out_dir) / filename
     try:
         hist = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(hist, dict):
