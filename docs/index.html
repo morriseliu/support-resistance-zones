@@ -114,6 +114,7 @@ input,select{padding:8px 10px;font-size:14px;border:1px solid var(--border);bord
 <div class="tabs view" id="viewTabs">
 <button data-view="danger" class="on">危险区</button>
 <button data-view="all">全部支压位</button>
+<button data-view="removed">今日移走</button>
 <button data-view="history">历史回顾</button>
 </div>
 
@@ -156,6 +157,16 @@ input,select{padding:8px 10px;font-size:14px;border:1px solid var(--border);bord
 </div>
 </section>
 
+<section id="removedSection" style="display:none">
+<p class="summary" id="removedMeta">正在加载……</p>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>代码 / 名称</th><th>昨收 → 今收</th><th>涨跌</th><th>移走原因</th></tr></thead>
+<tbody id="removedRows"></tbody>
+</table>
+</div>
+</section>
+
 <section id="historySection" style="display:none">
 <p class="small">历史回顾：每天早上开盘前截取的纸面测试备选名单，只作回顾，不是买卖建议。点日历上有名单的日子，查看当天的两张名单（完好臂 / 翻转臂），按离支撑距离从小到大排序。仅 A 股；600027、601001 分类未定，两张名单都不含这两只。</p>
 <div class="calNav">
@@ -178,11 +189,18 @@ input,select{padding:8px 10px;font-size:14px;border:1px solid var(--border);bord
 <tbody id="historyFlippedRows"></tbody>
 </table>
 </div>
+<h2 id="historyRemovedTitle"></h2>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>代码 / 名称</th><th>昨收 → 今收</th><th>涨跌</th><th>移走原因</th></tr></thead>
+<tbody id="historyRemovedRows"></tbody>
+</table>
+</div>
 <p class="small" id="historyNote"></p>
 </section>
 </main>
 <footer>数据来源：美股 Yahoo 日 K 与 Nasdaq 市值筛选；A 股腾讯快照与新浪日 K。基准日与校验状态见页顶快照信息。规则全文见仓库冻结规格文件。</footer>
 </div>
-<script src="app.js?v=15"></script>
+<script src="app.js?v=16"></script>
 </body>
 </html>

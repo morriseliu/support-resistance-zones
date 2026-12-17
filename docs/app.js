@@ -203,6 +203,8 @@ function renderView() {
   $("dangerSection").style.display = curView === "danger" ? "block" : "none";
   $("allSection").style.display = curView === "all" ? "block" : "none";
   $("historySection").style.display = curView === "history" ? "block" : "none";
+  $("removedSection").style.display = curView === "removed" ? "block" : "none";
+  if (curView === "removed") renderRemoved();
 }
 
 /* 历史回顾：每天早上开盘前截取的两臂名单（2026-12-01 起，仅 A 股）。
@@ -283,6 +285,7 @@ function renderHistoryLists() {
   $("historyIntactRows").innerHTML = historyRows(entry.intact);
   $("historyFlippedRows").innerHTML = historyRows(entry.flipped);
   $("historyNote").textContent = HISTORY.excluded_note || "";
+  renderHistoryRemoved(entry.snapshot_date_a);
 }
 
 function renderDanger() {
@@ -571,3 +574,42 @@ document.querySelectorAll("#supKindTabs button").forEach((b) => {
 $("search").addEventListener("input", renderTable);
 $("zoneFilter").addEventListener("change", renderTable);
 loadAll().catch((e) => { renderBanner(); if (e && e.message) $("refreshNote").textContent = "初次取数失败：" + e.message + "，请点手动刷新重试。"; });
+
+/* 今日移走 / 历史移走 (2026-12-17): data/removed.json 由发布脚本按快照日
+   累积，记录完好支撑名单里被移走的股票和原因。*/
+let REMOVED = null;
+async function loadRemoved() {
+  if (!REMOVED) REMOVED = await fetchJSON(bust("data/removed.json"), "移走名单");
+  return REMOVED;
+}
+function removedRows(items) {
+  if (!items.length) return '<tr><td colspan="4">这天没有移走的。</td></tr>';
+  return items.map((r) => '<tr><td><b>' + r.symbol + "</b><br>" + (r.name || "") + "</td><td>" +
+    (r.prev_close == null ? "—" : r.prev_close.toFixed(2)) + " → " + (r.close == null ? "—" : r.close.toFixed(2)) +
+    "</td><td>" + (r.pct == null ? "—" : pctSpan(r.pct)) + "</td><td>" + r.reason +
+    (r.reason === "涨离支撑区" && r.distance != null ? "（距离 " + fmtPct(r.distance) + "）" : "") + "</td></tr>").join("");
+}
+async function renderRemoved() {
+  try {
+    const hist = await loadRemoved();
+    const keys = Object.keys(hist).sort();
+    const key = keys[keys.length - 1];
+    if (!key) { $("removedMeta").textContent = "还没有移走记录。"; return; }
+    const e = hist[key];
+    $("removedMeta").innerHTML = "<b>" + key + "</b> 从完好支撑名单移走 <b>" + e.removed.length + "</b> 只（跟 " + e.prev_date + " 名单比）";
+    $("removedRows").innerHTML = removedRows(e.removed);
+  } catch (err) {
+    $("removedMeta").textContent = "移走名单取不到：" + err.message;
+  }
+}
+async function renderHistoryRemoved(snapshotDate) {
+  const title = $("historyRemovedTitle"), body = $("historyRemovedRows");
+  if (!title || !body) return;
+  try {
+    const hist = await loadRemoved();
+    const e = snapshotDate ? hist[snapshotDate] : null;
+    if (!e) { title.textContent = "这天移走（无记录）"; body.innerHTML = ""; return; }
+    title.textContent = "这天从完好支撑移走（" + e.removed.length + " 只）";
+    body.innerHTML = removedRows(e.removed);
+  } catch (err) { title.textContent = ""; body.innerHTML = ""; }
+}
