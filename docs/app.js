@@ -577,8 +577,9 @@ loadAll().catch((e) => { renderBanner(); if (e && e.message) $("refreshNote").te
 
 /* 今日移走 / 历史移走 (2026-12-17): data/removed.json 由发布脚本按快照日
    累积，记录完好支撑名单里被移走的股票和原因。*/
-let REMOVED = null;
-async function loadRemoved() {
+let REMOVED = null, REMOVED_US = null;
+async function loadRemoved(us) {
+  if (us) { if (!REMOVED_US) REMOVED_US = await fetchJSON(bust("data/removed_us.json"), "美股移走名单"); return REMOVED_US; }
   if (!REMOVED) REMOVED = await fetchJSON(bust("data/removed.json"), "移走名单");
   return REMOVED;
 }
@@ -596,17 +597,26 @@ async function renderRemoved() {
     const key = keys[keys.length - 1];
     if (!key) { $("removedMeta").textContent = "还没有移走记录。"; return; }
     const e = hist[key];
-    $("removedMeta").innerHTML = "<b>" + key + "</b> 从完好支撑名单移走 <b>" + e.removed.length + "</b> 只（跟 " + e.prev_date + " 名单比）";
+    $("removedMeta").innerHTML = "A股 <b>" + key + "</b> 从完好支撑名单移走 <b>" + e.removed.length + "</b> 只（跟 " + e.prev_date + " 名单比）";
     $("removedRows").innerHTML = removedRows(e.removed);
+    try {
+      const histUs = await loadRemoved(true);
+      const keysUs = Object.keys(histUs).sort();
+      const keyUs = keysUs[keysUs.length - 1];
+      if (keyUs) {
+        $("removedUsMeta").innerHTML = "美股 <b>" + keyUs + "</b> 从完好支撑名单移走 <b>" + histUs[keyUs].removed.length + "</b> 只（跟 " + histUs[keyUs].prev_date + " 名单比）";
+        $("removedUsRows").innerHTML = removedRows(histUs[keyUs].removed);
+      } else { $("removedUsMeta").textContent = "美股移走记录从今晚刷新起开始记。"; }
+    } catch (err) { $("removedUsMeta").textContent = "美股移走记录从今晚刷新起开始记。"; }
   } catch (err) {
     $("removedMeta").textContent = "移走名单取不到：" + err.message;
   }
 }
-async function renderHistoryRemoved(snapshotDate) {
+async function renderHistoryRemoved(snapshotDate, us) {
   const title = $("historyRemovedTitle"), body = $("historyRemovedRows");
   if (!title || !body) return;
   try {
-    const hist = await loadRemoved();
+    const hist = await loadRemoved(us);
     const e = snapshotDate ? hist[snapshotDate] : null;
     if (!e) { title.textContent = "这天移走（无记录）"; body.innerHTML = ""; return; }
     title.textContent = "这天从完好支撑移走（" + e.removed.length + " 只）";
