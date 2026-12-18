@@ -124,7 +124,7 @@ def _fetch_tradingview_universe(session):
     same shape as the Nasdaq screener so filtering/ranking is unchanged."""
     payload = {
         "filter": [
-            {"left": "type", "operation": "equal", "right": "stock"},
+            {"left": "type", "operation": "in_range", "right": ["stock", "dr"]},
             {"left": "subtype", "operation": "in_range", "right": ["common", ""]},
             {"left": "exchange", "operation": "in_range",
              "right": ["NASDAQ", "NYSE", "AMEX"]},
