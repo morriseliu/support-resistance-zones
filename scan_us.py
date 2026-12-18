@@ -94,32 +94,6 @@ def _filter_reasons(row):
     return reasons
 
 
-PREV_UNIVERSE_URL = (
-    "https://morriseliu.github.io/support-resistance-zones/data/us_scan.json"
-)
-
-
-def _fetch_prev_universe(session):
-    """Fallback universe (2026-12-18, Liu: 不要单接一个接口): when the
-    Nasdaq screener is unreachable, reuse the previous published US scan's
-    300 symbols in their previous rank order. One stale day of universe
-    membership beats a dead refresh; prices/zones still come fresh from
-    Yahoo. Rows are marked so market-cap filtering/sorting is skipped."""
-    resp = session.get(PREV_UNIVERSE_URL, headers={"User-Agent": UA}, timeout=TIMEOUT)
-    resp.raise_for_status()
-    rows = []
-    for i, r in enumerate(resp.json()):
-        if r.get("symbol"):
-            rows.append({"symbol": r["symbol"], "name": r.get("name") or "",
-                         "marketCap": None, "_prev_universe": True, "_rank": i})
-    if len(rows) < 100:
-        raise RuntimeError("previous universe too small: %d" % len(rows))
-    print("Nasdaq screener unreachable; using previous published universe "
-          "(%d symbols)" % len(rows))
-    return rows, len(rows)
-
-SP500_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-
 
 def _fetch_sp500_universe(session):
     """Third fallback (2026-12-18, Liu: 接口再做一个备用的): S&P 500
@@ -141,10 +115,45 @@ def _fetch_sp500_universe(session):
     print("Using S&P 500 fallback universe (%d symbols)" % len(rows))
     return rows, len(rows)
 
+TV_SCAN_URL = "https://scanner.tradingview.com/america/scan"
+
+
+def _fetch_tradingview_universe(session):
+    """Second live entrance (2026-12-18, Liu: 双接口、多入口): TradingView
+    scanner, US common stocks sorted by market cap. Returns rows in the
+    same shape as the Nasdaq screener so filtering/ranking is unchanged."""
+    payload = {
+        "filter": [
+            {"left": "type", "operation": "equal", "right": "stock"},
+            {"left": "subtype", "operation": "in_range", "right": ["common", ""]},
+            {"left": "exchange", "operation": "in_range",
+             "right": ["NASDAQ", "NYSE", "AMEX"]},
+        ],
+        "options": {"lang": "en"},
+        "markets": ["america"],
+        "symbols": {"query": {"types": []}, "tickers": []},
+        "columns": ["name", "description", "market_cap_basic"],
+        "sort": {"sortBy": "market_cap_basic", "sortOrder": "desc"},
+        "range": [0, 600],
+    }
+    resp = session.post(TV_SCAN_URL, json=payload,
+                        headers={"User-Agent": UA}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    rows = []
+    for item in resp.json().get("data") or []:
+        d = item.get("d") or []
+        if len(d) >= 3 and d[0]:
+            rows.append({"symbol": d[0], "name": d[1] or "", "marketCap": d[2]})
+    if len(rows) < 300:
+        raise RuntimeError("TradingView universe too small: %d" % len(rows))
+    print("Using TradingView scanner universe (%d rows)" % len(rows))
+    return rows, len(rows)
+
 
 def fetch_universe(session):
-    """Fetch the Nasdaq screener, retrying transient timeouts; fall back
-    to the previous published universe if Nasdaq stays unreachable.
+    """Fetch the US universe from multiple live entrances: Nasdaq
+    screener (retrying transient timeouts), then TradingView scanner,
+    then S&P 500 constituents.
     download=true returns the full list in one call (verified: 7,301
     rows, no totalRecords field); if a future response carries a total
     and fewer rows, paginate to fetch the rest."""
@@ -157,9 +166,9 @@ def fetch_universe(session):
             print("Nasdaq screener attempt %d failed: %s" % (attempt + 1, e))
             time.sleep(5 * (attempt + 1))
     try:
-        return _fetch_prev_universe(session)
+        return _fetch_tradingview_universe(session)
     except Exception as e:
-        print("Previous-universe fallback failed: %s" % e)
+        print("TradingView fallback failed: %s" % e)
     try:
         return _fetch_sp500_universe(session)
     except Exception:
