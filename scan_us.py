@@ -341,10 +341,26 @@ def fetch_kline(session, symbol, period2):
 
 
 def fetch_meta_last_date(session):
-    """--auto-date: META's Yahoo daily-bar last date = latest US trading day."""
+    """--auto-date: latest US trading day from Yahoo daily bars.
+
+    Multi-entrance (2026-12-18): Yahoo sometimes lags one ticker's last
+    close (e.g. META 2026-12-17 null while others have it), which pinned
+    the benchmark a day early and failed most records. Check several
+    liquid tickers and take the latest date at least two of them share."""
     period2 = int((datetime.now(timezone.utc) + timedelta(days=2)).timestamp())
-    _df, last_date, _close = fetch_kline(session, "META", period2)
-    return last_date
+    dates = []
+    for sym in ("META", "AAPL", "MSFT", "NVDA"):
+        try:
+            _df, last_date, _close = fetch_kline(session, sym, period2)
+            dates.append(last_date)
+        except Exception as e:
+            print("auto-date check %s failed: %s" % (sym, e))
+    if not dates:
+        raise RuntimeError("auto-date: no ticker returned a last bar date")
+    for d in sorted(set(dates), reverse=True):
+        if dates.count(d) >= 2:
+            return d
+    return max(dates)
 
 
 def _clean(obj):
