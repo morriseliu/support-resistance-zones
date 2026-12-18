@@ -89,15 +89,84 @@ def _filter_reasons(row):
     if re.search(r"\brights?\b", name, re.I):
         reasons.append("Right")
     mc = _parse_market_cap(row.get("marketCap"))
-    if mc is None or mc == 0:
+    if (mc is None or mc == 0) and not row.get("_prev_universe"):
         reasons.append("marketCap缺失或为0")
     return reasons
 
 
+PREV_UNIVERSE_URL = (
+    "https://morriseliu.github.io/support-resistance-zones/data/us_scan.json"
+)
+
+
+def _fetch_prev_universe(session):
+    """Fallback universe (2026-12-18, Liu: 不要单接一个接口): when the
+    Nasdaq screener is unreachable, reuse the previous published US scan's
+    300 symbols in their previous rank order. One stale day of universe
+    membership beats a dead refresh; prices/zones still come fresh from
+    Yahoo. Rows are marked so market-cap filtering/sorting is skipped."""
+    resp = session.get(PREV_UNIVERSE_URL, headers={"User-Agent": UA}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    rows = []
+    for i, r in enumerate(resp.json()):
+        if r.get("symbol"):
+            rows.append({"symbol": r["symbol"], "name": r.get("name") or "",
+                         "marketCap": None, "_prev_universe": True, "_rank": i})
+    if len(rows) < 100:
+        raise RuntimeError("previous universe too small: %d" % len(rows))
+    print("Nasdaq screener unreachable; using previous published universe "
+          "(%d symbols)" % len(rows))
+    return rows, len(rows)
+
+SP500_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+
+
+def _fetch_sp500_universe(session):
+    """Third fallback (2026-12-18, Liu: 接口再做一个备用的): S&P 500
+    constituents from Wikipedia, in page order, first 300. Only used if
+    both the Nasdaq screener and the previous published universe are
+    unreachable; membership differs from top-300-by-market-cap, so this
+    is a last resort to keep the refresh alive, clearly logged."""
+    resp = session.get(SP500_URL, headers={"User-Agent": UA}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    symbols = []
+    for sym in re.findall(r"quote/X(?:NYS|NAS):([A-Z][A-Z0-9.\-]*)", resp.text):
+        if sym not in symbols:
+            symbols.append(sym)
+    if len(symbols) < 300:
+        raise RuntimeError("S&P 500 parse too small: %d" % len(symbols))
+    rows = [{"symbol": s, "name": "", "marketCap": None,
+             "_prev_universe": True, "_rank": i}
+            for i, s in enumerate(symbols[:300])]
+    print("Using S&P 500 fallback universe (%d symbols)" % len(rows))
+    return rows, len(rows)
+
+
 def fetch_universe(session):
-    """Fetch the Nasdaq screener. download=true returns the full list in
-    one call (verified: 7,301 rows, no totalRecords field); if a future
-    response carries a total and fewer rows, paginate to fetch the rest."""
+    """Fetch the Nasdaq screener, retrying transient timeouts; fall back
+    to the previous published universe if Nasdaq stays unreachable.
+    download=true returns the full list in one call (verified: 7,301
+    rows, no totalRecords field); if a future response carries a total
+    and fewer rows, paginate to fetch the rest."""
+    last_err = None
+    for attempt in range(3):
+        try:
+            return _fetch_universe_nasdaq(session)
+        except Exception as e:  # timeout / HTTP error: retry, then fall back
+            last_err = e
+            print("Nasdaq screener attempt %d failed: %s" % (attempt + 1, e))
+            time.sleep(5 * (attempt + 1))
+    try:
+        return _fetch_prev_universe(session)
+    except Exception as e:
+        print("Previous-universe fallback failed: %s" % e)
+    try:
+        return _fetch_sp500_universe(session)
+    except Exception:
+        raise last_err
+
+
+def _fetch_universe_nasdaq(session):
     resp = session.get(
         NASDAQ_URL,
         headers={"Accept": "application/json", "User-Agent": UA},
@@ -159,9 +228,13 @@ def build_universe(rows, fetched_at):
                     "name": name,
                     "marketCap": mc,
                     "market_cap_usd": mc,
+                    "_rank": row.get("_rank"),
                 }
             )
-    kept.sort(key=lambda r: r["market_cap_usd"], reverse=True)
+    if kept and kept[0].get("_rank") is not None:
+        kept.sort(key=lambda r: r["_rank"])
+    else:
+        kept.sort(key=lambda r: r["market_cap_usd"], reverse=True)
     universe = kept[:300]
     for entry in universe:
         entry["fetched_at"] = fetched_at
