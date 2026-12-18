@@ -223,6 +223,7 @@ async function loadHistory() {
   $("calHint").textContent = "正在加载历史名单……";
   try {
     HISTORY = await fetchJSON(bust("data/paper_lists.json"), "历史名单");
+    try { await loadRemoved(); } catch (e) { /* 移走记录取不到不挡名单 */ }
   } catch (e) {
     $("calHint").textContent = "历史名单取不到：" + e.message + "，请稍后重试。";
     throw e;
@@ -247,7 +248,7 @@ function renderCalendar() {
   const dim = new Date(histYear, histMonth + 1, 0).getDate();
   for (let d = 1; d <= dim; d++) {
     const ds = histDateStr(histYear, histMonth, d);
-    const has = !!dates[ds];
+    const has = !!dates[ds] || !!(REMOVED && REMOVED[ds]);
     const cls = "calDay" + (has ? " has" : " dim") + (ds === histDate ? " sel" : "");
     html += has
       ? '<button type="button" class="' + cls + '" data-date="' + ds + '">' + d + "</button>"
@@ -276,6 +277,7 @@ function renderHistoryLists() {
     $("historyIntactRows").innerHTML = "";
     $("historyFlippedRows").innerHTML = "";
     $("historyNote").textContent = "";
+    renderHistoryRemoved(histDate);
     return;
   }
   const parts = histDate.split("-").map(Number);
@@ -285,7 +287,7 @@ function renderHistoryLists() {
   $("historyIntactRows").innerHTML = historyRows(entry.intact);
   $("historyFlippedRows").innerHTML = historyRows(entry.flipped);
   $("historyNote").textContent = HISTORY.excluded_note || "";
-  renderHistoryRemoved(entry.snapshot_date_a);
+  renderHistoryRemoved(REMOVED && REMOVED[histDate] ? histDate : entry.snapshot_date_a);
 }
 
 function renderDanger() {
