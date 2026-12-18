@@ -179,7 +179,24 @@ def main():
                 failures.append("%s manifest %s %s != recomputed %s"
                                 % (name, key, m[key], val))
 
-    status = "PASS" if not failures else "FAIL"
+    # Per-market gate (2026-12-18, Liu): A-shares must never be blocked by
+    # a US data lag (and vice versa). Each market passes/fails on its own
+    # failures; PARTIAL publishes the passing market, keeps the other
+    # market's previous snapshot, and records the failures.
+    market_failures = {"US": [], "A": []}
+    for f in failures:
+        if f.startswith("US ") or "spot-check META" in f or "spot-check TSM" in f \
+                or "spot-check TSLA" in f or "spot-check AVGO" in f:
+            market_failures["US"].append(f)
+        elif f.startswith("A ") or "spot-check 600519" in f:
+            market_failures["A"].append(f)
+        else:
+            market_failures["US"].append(f)
+            market_failures["A"].append(f)
+    market_status = {k: ("PASS" if not v else "FAIL")
+                     for k, v in market_failures.items()}
+    passed = [k for k, v in market_status.items() if v == "PASS"]
+    status = "PASS" if len(passed) == 2 else ("PARTIAL" if passed else "FAIL")
     result = {
         "status": status,
         "checked_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
@@ -189,6 +206,8 @@ def main():
         "success_rate_a": round(rates["A"], 4),
         "spot_check": spot,
         "failures": failures,
+        "market_status": market_status,
+        "market_failures": market_failures,
         "notes": notes,
         "details": ("; ".join(notes) if notes else "")
                    + ("; FAILURES: " + "; ".join(failures) if failures else ""),
@@ -197,7 +216,7 @@ def main():
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     print(json.dumps(result, ensure_ascii=False, indent=2))
-    return 0 if status == "PASS" else 1
+    return 0 if status in ("PASS", "PARTIAL") else 1
 
 
 if __name__ == "__main__":

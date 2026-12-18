@@ -250,8 +250,15 @@ def main():
 
     with open(args.validation, encoding="utf-8") as f:
         val = json.load(f)
-    if val.get("status") != "PASS":
+    if val.get("status") not in ("PASS", "PARTIAL"):
         raise SystemExit("refusing to publish: validation status is %s" % val.get("status"))
+    market_status = val.get("market_status") or {"US": "PASS", "A": "PASS"}
+    prev_manifest = {}
+    try:
+        with open(data / "manifest.json", encoding="utf-8") as f:
+            prev_manifest = json.load(f)
+    except Exception:
+        prev_manifest = {}
 
     us_scan = one(str(scan / "us" / "us_scan_*.json"))
     a_scan = one(str(scan / "a" / "a_scan_*.json"))
@@ -260,28 +267,36 @@ def main():
     with open(scan / "a" / "a_manifest.json", encoding="utf-8") as f:
         am = json.load(f)
 
-    n_new_us = annotate_new_danger(us_scan, data / "us_scan.json", data / "us_scan.json")
-    n_new_a = annotate_new_danger(a_scan, data / "a_scan.json", data / "a_scan.json",
-                                  entry_kline_dir=scan / "kline" / "a")
-    for src in glob.glob(str(scan / "us" / "us_scan_*.csv")):
-        shutil.copyfile(src, data / "us_scan.csv")
-    for src in glob.glob(str(scan / "a" / "a_scan_*.csv")):
-        shutil.copyfile(src, data / "a_scan.csv")
-    for src in glob.glob(str(scan / "kline" / "us" / "*.json")):
-        normalize_kline(src, data / "kline" / "us" / Path(src).name)
-    for src in glob.glob(str(scan / "kline" / "a" / "*.json")):
-        normalize_kline(src, data / "kline" / "a" / Path(src).name)
+    # Per-market publish (2026-12-18, Liu): a market that failed its gate
+    # keeps its previous published files untouched; the passing market
+    # publishes fresh. Manifest dates/rates for the held market carry
+    # over from the previous manifest, never presented as fresh.
+    n_new_us = n_new_a = 0
+    if market_status.get("US") == "PASS":
+        n_new_us = annotate_new_danger(us_scan, data / "us_scan.json", data / "us_scan.json")
+        for src in glob.glob(str(scan / "us" / "us_scan_*.csv")):
+            shutil.copyfile(src, data / "us_scan.csv")
+        for src in glob.glob(str(scan / "kline" / "us" / "*.json")):
+            normalize_kline(src, data / "kline" / "us" / Path(src).name)
+    if market_status.get("A") == "PASS":
+        n_new_a = annotate_new_danger(a_scan, data / "a_scan.json", data / "a_scan.json",
+                                      entry_kline_dir=scan / "kline" / "a")
+        for src in glob.glob(str(scan / "a" / "a_scan_*.csv")):
+            shutil.copyfile(src, data / "a_scan.csv")
+        for src in glob.glob(str(scan / "kline" / "a" / "*.json")):
+            normalize_kline(src, data / "kline" / "a" / Path(src).name)
 
     manifest = {
-        "snapshot_date_us": um["snapshot_date"],
-        "snapshot_date_a": am["snapshot_date"],
+        "snapshot_date_us": um["snapshot_date"] if market_status.get("US") == "PASS" else prev_manifest.get("snapshot_date_us"),
+        "snapshot_date_a": am["snapshot_date"] if market_status.get("A") == "PASS" else prev_manifest.get("snapshot_date_a"),
         "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
-        "us_universe": um.get("universe_count"),
-        "a_universe": am.get("universe_count"),
-        "us_success": um.get("success"),
-        "a_success": am.get("success"),
-        "us_success_rate": val.get("success_rate_us"),
-        "a_success_rate": val.get("success_rate_a"),
+        "us_universe": um.get("universe_count") if market_status.get("US") == "PASS" else prev_manifest.get("us_universe"),
+        "a_universe": am.get("universe_count") if market_status.get("A") == "PASS" else prev_manifest.get("a_universe"),
+        "us_success": um.get("success") if market_status.get("US") == "PASS" else prev_manifest.get("us_success"),
+        "a_success": am.get("success") if market_status.get("A") == "PASS" else prev_manifest.get("a_success"),
+        "us_success_rate": val.get("success_rate_us") if market_status.get("US") == "PASS" else prev_manifest.get("us_success_rate"),
+        "a_success_rate": val.get("success_rate_a") if market_status.get("A") == "PASS" else prev_manifest.get("a_success_rate"),
+        "market_status": market_status,
         "hold_validation_version": am.get("hold_validation_version"),
         "near_pct": am.get("near_pct"),
     "near_pct_resistance": am.get("near_pct_resistance"),
@@ -294,7 +309,7 @@ def main():
     }
     with open(data / "manifest.json", "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
-    print("published snapshot US %s / A %s (new danger: US %d, A %d)" % (um["snapshot_date"], am["snapshot_date"], n_new_us, n_new_a))
+    print("published snapshot US %s / A %s status %s market %s (new danger: US %d, A %d)" % (manifest["snapshot_date_us"], manifest["snapshot_date_a"], val["status"], market_status, n_new_us, n_new_a))
 
 
 if __name__ == "__main__":
