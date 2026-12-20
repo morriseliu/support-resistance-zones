@@ -365,6 +365,39 @@ def write_cache_files(code, name, bars, benchmark_date, kline_dir, cache_dir):
         json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+
+QFQ_URL = "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+
+
+def fetch_kline_qfq(symbol, count=640):
+    """Tencent qfq daily bars for the new-drawing intact support.
+    Returns bar dicts ascending; raises on failure (caller falls back)."""
+    r = requests.get(QFQ_URL, params={"param": "%s,day,,,%d,qfq" % (symbol, count)},
+                     timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+    r.raise_for_status()
+    node = r.json()["data"][symbol]
+    rows = node.get("qfqday") or node.get("day")
+    if not rows:
+        raise ValueError("empty qfq response")
+    bars = []
+    for row in rows:
+        bars.append({"date": str(row[0]), "open": float(row[1]),
+                     "close": float(row[2]), "high": float(row[3]),
+                     "low": float(row[4]), "volume": float(row[5])})
+    bars.sort(key=lambda b: b["date"])
+    return bars
+
+
+def volume_ratio_of(bars):
+    """Today volume / prior-20d mean volume; None if <21 bars."""
+    if len(bars) < 21:
+        return None
+    prior = [float(b["volume"]) for b in bars[-21:-1]]
+    mean = sum(prior) / len(prior)
+    if mean <= 0:
+        return None
+    return round(float(bars[-1]["volume"]) / mean, 4)
+
 def analyze_bars(bars):
     df = pd.DataFrame(bars)
     df["date"] = pd.to_datetime(df["date"])
@@ -504,6 +537,8 @@ def build_record(entry, result, benchmark_date):
         "nearest_support_distance": None,
         "nearest_resistance_distance": None,
         "in_support_danger": False,
+        "volume_ratio": None,
+        "mild_volume": False,
         "in_resistance_danger": False,
         "has_valid_zone": False,
         "error": None,
@@ -531,6 +566,9 @@ def build_record(entry, result, benchmark_date):
             for z in countable_support_zones(supports, flip_sup)),
         "in_resistance_danger": any(z["distance"] <= NEAR_PCT_RESISTANCE for z in resistances + flip_res),
         "has_valid_zone": bool(supports or resistances or flip_sup or flip_res),
+        "volume_ratio": out.get("volume_ratio"),
+        "mild_volume": bool(out.get("volume_ratio") is not None
+                            and 1.2 <= out["volume_ratio"] < 1.5),
         "error": None,
     })
     return base
@@ -591,6 +629,22 @@ def process_one(entry, benchmark_date, kline_dir, cache_dir, datalen, use_cache=
     # excludes unvalidated flipped zones from danger counting.
     for z in out.get("flipped_supports") or []:
         z.update(validate_flipped_zone(z, trunc, benchmark_date))
+    # New drawing (Liu 2026-12-20): A-share intact support only, on qfq
+    # bars. Flipped/resistance keep the frozen drawing. On qfq fetch
+    # failure keep the old intact supports for this stock (never break
+    # the A-share publish) and flag it.
+    out["volume_ratio"] = volume_ratio_of(trunc)
+    try:
+        qfq = [b for b in fetch_kline_qfq(symbol) if b["date"] <= benchmark_date]
+        if not qfq or qfq[-1]["date"] != benchmark_date:
+            raise ValueError("qfq last date != benchmark")
+        df = pd.DataFrame(qfq)
+        df["date"] = pd.to_datetime(df["date"])
+        out["supports"] = engine.new_intact_supports(df)
+        out["support_drawing"] = "new20261220"
+    except Exception as exc:  # noqa: BLE001
+        out["support_drawing"] = "old_fallback_qfq_fail"
+        out["support_drawing_error"] = str(exc)[:200]
     return build_record(entry, ("ok", out), benchmark_date), last_date
 
 

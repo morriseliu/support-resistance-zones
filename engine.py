@@ -333,3 +333,131 @@ def analyze(df):
             "flipped_supports": fs, "flipped_resistances": fr,
             "all_zones": zones, "weekly_zones": wzones,
             "benchmark_date": str(pd.to_datetime(d["date"].iloc[-1]).date())}
+
+
+# ---------------------------------------------------------------------------
+# New drawing (Liu 2026-12-20): A-share INTACT support only. Five rules:
+# qfq prices (caller supplies), zone width <=3% of price, touch lows level
+# within 1% (declining lows rejected), genuine retest (low enters zone,
+# close back above hi, approached from above), bounce >=3% after touch.
+# Flipped / US / resistance keep the frozen drawing above. The live
+# >=30-calendar-day touch-span rule for support is kept.
+NEW_WIDTH_PCT = 0.03
+NEW_LEVEL_TOL = 0.01
+NEW_BOUNCE_PCT = 0.03
+
+
+def _new_validate(df, touches, i):
+    kept = []
+    for t in touches:
+        if not kept or t[0] - kept[-1][0] >= 5:
+            kept.append(t)
+    touches = kept
+    close = df["close"].values
+    low = df["low"].values
+    for _ in range(5):
+        if len(touches) < 2:
+            return None
+        lo = min(t[1] for t in touches); hi = max(t[1] for t in touches)
+        if (hi - lo) / ((hi + lo) / 2) > NEW_WIDTH_PCT:
+            return None
+        a, b = touches[0][0], touches[-1][0]
+        if b > a + 1 and close[a + 1:b].min() < lo:
+            return None
+        valid = []
+        for j, (idx, price) in enumerate(touches):
+            if valid and price < valid[-1][1] * (1 - NEW_LEVEL_TOL):
+                continue
+            if not (low[idx] <= hi and close[idx] > hi):
+                continue
+            if close[max(0, idx - 5):idx].max() <= hi:
+                continue
+            end = touches[j + 1][0] if j + 1 < len(touches) else i + 1
+            seg = close[idx + 1:end]
+            br = [k for k in range(len(seg)) if seg[k] < lo]
+            if br:
+                seg = seg[:br[0]]
+            if len(seg) == 0 or seg.max() < hi * (1 + NEW_BOUNCE_PCT):
+                continue
+            valid.append((idx, price))
+        if len(valid) == len(touches):
+            touches = valid
+            break
+        touches = valid
+    if len(touches) < 2:
+        return None
+    lo = min(t[1] for t in touches); hi = max(t[1] for t in touches)
+    if (hi - lo) / ((hi + lo) / 2) > NEW_WIDTH_PCT:
+        return None
+    dates = [df["date"].iloc[t[0]] for t in touches]
+    if (max(dates) - min(dates)).days < SUPPORT_MIN_SPAN_DAYS:
+        return None
+    last = touches[-1][0]
+    broken = bool(last < i and (close[last + 1:i + 1] < lo).any())
+    if broken:
+        return None
+    return {"dir": "S", "lo": round(float(lo), 4), "hi": round(float(hi), 4),
+            "width": round(float(hi - lo), 4), "atr_max": None,
+            "touches": [{"date": str(d.date()), "price": round(float(t[1]), 4)}
+                        for t, d in zip(touches, dates)],
+            "n_touches": len(touches),
+            "first_touch": str(min(dates).date()),
+            "last_touch": str(max(dates).date()),
+            "breaks_between": 0, "worst_between": None,
+            "breaks_after": 0, "worst_after": None,
+            "drawing": "new20261220", "weekly_same_price": False}
+
+
+def new_intact_supports(df):
+    """Nearest <=3 intact support zones under the new drawing.
+    df: qfq daily bars (date/open/high/low/close/volume), ascending."""
+    d = df.sort_values("date").reset_index(drop=True).tail(LOOKBACK).reset_index(drop=True)
+    i = len(d) - 1
+    close = float(d["close"].iloc[i])
+    low = d["low"].values
+    idxs = [j for j in range(SWING, len(d) - SWING)
+            if low[j] == min(low[j - SWING:j + SWING + 1])]
+    if not idxs:
+        return []
+    pts = sorted(((float(low[j]), int(j)) for j in idxs), key=lambda x: x[0])
+    groups = []; cur = [pts[0]]
+    for p in pts[1:]:
+        if (p[0] - cur[0][0]) / cur[0][0] <= NEW_WIDTH_PCT:
+            cur.append(p)
+        else:
+            groups.append(cur); cur = [p]
+    groups.append(cur)
+    zones = []
+    closes = d["close"].values
+    for g in groups:
+        chrono = sorted(g, key=lambda x: x[1])
+        parts = [[chrono[0]]]
+        for t in chrono[1:]:
+            plo = min(min(x[0] for x in parts[-1]), t[0])
+            a, b = parts[-1][-1][1], t[1]
+            if b > a + 1 and closes[a + 1:b].min() < plo:
+                parts.append([t])
+            else:
+                parts[-1].append(t)
+        for part in parts:
+            z = _new_validate(d, [(x[1], x[0]) for x in part], i)
+            if z:
+                zones.append(z)
+    uniq = []
+    for z in zones:
+        if not any(abs(z["lo"] - u["lo"]) < 1e-9 and abs(z["hi"] - u["hi"]) < 1e-9
+                   for u in uniq):
+            uniq.append(z)
+    out = []
+    for z in uniq:
+        dist, pos = distance_to_zone(close, z)
+        if pos == "crossed_below":
+            continue
+        z = dict(z)
+        z["distance"] = round(dist, 6)
+        z["position"] = pos
+        z["flipped"] = False
+        z["crossed_edge"] = False
+        out.append(z)
+    out.sort(key=lambda z: z["distance"])
+    return out[:3]
