@@ -807,7 +807,8 @@ def main(argv=None):
                   "market_cap_yi", "currency", "supports", "resistances",
                   "flipped_supports", "flipped_resistances",
                   "nearest_support_distance", "nearest_resistance_distance",
-                  "in_support_danger", "in_resistance_danger", "has_valid_zone", "error"]
+                  "in_support_danger", "volume_ratio", "mild_volume",
+                  "in_resistance_danger", "has_valid_zone", "error"]
     scan_csv = out_dir / ("a_scan_%s.csv" % tag)
     with scan_csv.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fieldnames)
