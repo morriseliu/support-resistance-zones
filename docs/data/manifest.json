@@ -1,7 +1,7 @@
 {
   "snapshot_date_us": "2026-12-18",
   "snapshot_date_a": "2026-12-18",
-  "generated_at": "2026-12-19T02:55:54.987857Z",
+  "generated_at": "2026-12-20T05:55:09.348881Z",
   "us_universe": 300,
   "a_universe": 1891,
   "us_success": 297,
@@ -17,7 +17,7 @@
   "near_pct_resistance": 0.03,
   "validation": {
     "status": "PASS",
-    "checked_at": "2026-12-19T02:55:51.214178Z",
+    "checked_at": "2026-12-20T05:55:04.452932Z",
     "details": "success rates: US 0.990, A 0.980",
     "failures": []
   }
