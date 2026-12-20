@@ -33,7 +33,9 @@ function volTagMap(rows) {
 
 function volTag(r) {
   const m = VOL_TAGS[r.market];
-  return m ? (m.get(r.symbol) || "") : "";
+  let t = m ? (m.get(r.symbol) || "") : "";
+  if (r.market === "A" && r.mild_volume) t += '<span class="tag exp">温和放量</span>';
+  return t;
 }
 
 async function loadVolTags() {
