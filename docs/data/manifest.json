@@ -1,29 +1,24 @@
 {
   "snapshot_date_us": "2026-12-18",
   "snapshot_date_a": "2026-12-18",
-  "generated_at": "2026-12-21T01:21:03.152760Z",
+  "generated_at": "2026-12-21T01:39:14.979280Z",
   "us_universe": 300,
-  "a_universe": 1891,
+  "a_universe": 1892,
   "us_success": 297,
-  "a_success": 1853,
+  "a_success": 1854,
   "us_success_rate": 0.99,
   "a_success_rate": 0.9799,
   "market_status": {
     "US": "PASS",
-    "A": "FAIL"
+    "A": "PASS"
   },
   "hold_validation_version": 1,
   "near_pct": 0.01,
   "near_pct_resistance": 0.03,
   "validation": {
-    "status": "PARTIAL",
-    "checked_at": "2026-12-21T01:21:02.444676Z",
-    "details": "success rates: US 0.990, A 0.000; FAILURES: A snapshot_date 2026-12-18 != latest_close_date None; A success rate 0.000 below 0.85; A success rate 0.000 is >5pp below previous 0.980; spot-check 600519 missing/failed in scan",
-    "failures": [
-      "A snapshot_date 2026-12-18 != latest_close_date None",
-      "A success rate 0.000 below 0.85",
-      "A success rate 0.000 is >5pp below previous 0.980",
-      "spot-check 600519 missing/failed in scan"
-    ]
+    "status": "PASS",
+    "checked_at": "2026-12-21T01:39:10.209165Z",
+    "details": "success rates: US 0.990, A 0.980",
+    "failures": []
   }
 }
