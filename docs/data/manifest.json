@@ -1,7 +1,7 @@
 {
   "snapshot_date_us": "2026-12-21",
   "snapshot_date_a": "2026-12-22",
-  "generated_at": "2026-12-22T09:34:10.314828Z",
+  "generated_at": "2026-12-22T17:28:01.972537Z",
   "us_universe": 300,
   "a_universe": 1889,
   "us_success": 297,
@@ -9,16 +9,21 @@
   "us_success_rate": 0.99,
   "a_success_rate": 0.9799,
   "market_status": {
-    "US": "PASS",
+    "US": "FAIL",
     "A": "PASS"
   },
   "hold_validation_version": 1,
   "near_pct": 0.01,
   "near_pct_resistance": 0.03,
   "validation": {
-    "status": "PASS",
-    "checked_at": "2026-12-22T09:34:05.685380Z",
-    "details": "success rates: US 0.990, A 0.980",
-    "failures": []
+    "status": "PARTIAL",
+    "checked_at": "2026-12-22T17:27:57.967235Z",
+    "details": "success rates: US 0.990, A 0.980; FAILURES: spot-check META source close 731.260009765625 != scan 731.719970703125; spot-check TSM source close 341.7300109863281 != scan 341.8900146484375; spot-check TSLA source close 388.489990234375 != scan 388.7380065917969; spot-check AVGO source close 383.260009765625 != scan 383.7749938964844",
+    "failures": [
+      "spot-check META source close 731.260009765625 != scan 731.719970703125",
+      "spot-check TSM source close 341.7300109863281 != scan 341.8900146484375",
+      "spot-check TSLA source close 388.489990234375 != scan 388.7380065917969",
+      "spot-check AVGO source close 383.260009765625 != scan 383.7749938964844"
+    ]
   }
 }
