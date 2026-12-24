@@ -1,11 +1,11 @@
 {
   "snapshot_date_us": "2026-12-23",
-  "snapshot_date_a": "2026-12-23",
-  "generated_at": "2026-12-23T17:05:08.402899Z",
+  "snapshot_date_a": "2026-12-24",
+  "generated_at": "2026-12-24T09:21:18.141195Z",
   "us_universe": 300,
-  "a_universe": 1883,
+  "a_universe": 1882,
   "us_success": 297,
-  "a_success": 1845,
+  "a_success": 1844,
   "us_success_rate": 0.99,
   "a_success_rate": 0.9798,
   "market_status": {
@@ -17,8 +17,8 @@
   "near_pct_resistance": 0.03,
   "validation": {
     "status": "PASS",
-    "checked_at": "2026-12-23T17:05:04.609788Z",
-    "details": "success rates: US 0.990, A 0.980; US spot-check skipped: US market open, rechecked after US close; live spot-checks skipped (--skip-live-check)",
+    "checked_at": "2026-12-24T09:21:15.071989Z",
+    "details": "success rates: US 0.990, A 0.980",
     "failures": []
   }
 }
