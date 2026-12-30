@@ -1,13 +1,13 @@
 {
   "snapshot_date_us": "2026-12-29",
-  "snapshot_date_a": "2026-12-29",
-  "generated_at": "2026-12-30T02:53:29.230217Z",
+  "snapshot_date_a": "2026-12-30",
+  "generated_at": "2026-12-30T09:59:58.244171Z",
   "us_universe": 300,
-  "a_universe": 1846,
-  "us_success": 296,
-  "a_success": 1808,
-  "us_success_rate": 0.9867,
-  "a_success_rate": 0.9794,
+  "a_universe": 1852,
+  "us_success": 297,
+  "a_success": 1814,
+  "us_success_rate": 0.99,
+  "a_success_rate": 0.9795,
   "market_status": {
     "US": "PASS",
     "A": "PASS"
@@ -17,8 +17,8 @@
   "near_pct_resistance": 0.03,
   "validation": {
     "status": "PASS",
-    "checked_at": "2026-12-30T02:53:25.533932Z",
-    "details": "success rates: US 0.987, A 0.979",
+    "checked_at": "2026-12-30T09:59:55.215144Z",
+    "details": "success rates: US 0.990, A 0.979",
     "failures": []
   }
 }
