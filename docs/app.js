@@ -161,12 +161,12 @@ function allZones(r) {
 // 只数相加等于支撑危险区总数。完好区按新规则计：跌破区下沿的完好区不算。
 // 翻转区按托住验证规则计（2026-11-30 用户采纳）：未托住/未验证的翻转区不算。
 // 危险距离口径 2026-12-12 起支撑侧由 3% 改为 1%（两仓库同改，见 NEAR_PCT_CHANGE_20261212.md）。
-// 2026-12-12 晚更正（刘：只改支撑）：压力侧恢复 3%，支撑侧保持 1%。
+// 2026-12-12 晚更正（刘：只改支撑）：压力侧恢复 3%，支撑侧 2027-01-01 改为 2%。
 function hasFlippedSupport(r) {
-  return (r.flipped_supports || []).some((z) => z.distance <= 0.01 && z.hold_status !== "invalid" && z.hold_status !== "unverifiable");
+  return (r.flipped_supports || []).some((z) => z.distance <= 0.02 && z.hold_status !== "invalid" && z.hold_status !== "unverifiable");
 }
 function hasCountableSupport(r) {
-  return (r.supports || []).some((z) => z.distance <= 0.01 && !(z.dir === "S" && z.position === "crossed_below"));
+  return (r.supports || []).some((z) => z.distance <= 0.02 && !(z.dir === "S" && z.position === "crossed_below"));
 }
 
 function renderTable() {
@@ -202,7 +202,8 @@ function renderTable() {
 }
 
 function renderView() {
-  $("dangerSection").style.display = curView === "danger" ? "block" : "none";
+  $("dangerSection").style.display = (curView === "danger" || curView === "new") ? "block" : "none";
+  if (curView === "new") renderDanger();
   $("allSection").style.display = curView === "all" ? "block" : "none";
   $("historySection").style.display = curView === "history" ? "block" : "none";
   $("removedSection").style.display = curView === "removed" ? "block" : "none";
@@ -311,11 +312,16 @@ function renderDanger() {
   const key = curDanger === "support" ? "in_support_danger" : "in_resistance_danger";
   // 只显示当前市场，不混两个市场。
   let rows = DATA[curMarket].filter((r) => r[key]);
+  if (curView === "new") rows = rows.filter((r) => r.is_new_danger);
   if (curDanger === "support") {
     if (curSupKind === "intact") rows = rows.filter((r) => !hasFlippedSupport(r));
     if (curSupKind === "flipped") rows = rows.filter((r) => hasFlippedSupport(r));
   }
   rows.sort((a, b) => {
+    const cum = (r) => (r.entry_close && r.close != null) ? r.close / r.entry_close - 1 : null;
+    const ca = cum(a), cb = cum(b);
+    if (ca !== null && cb !== null) return cb - ca; // 较纳入日跌得少在前(-1%在前,-6%在后)
+    if (ca !== null) return -1; if (cb !== null) return 1;
     const da = curDanger === "support" ? a.nearest_support_distance : a.nearest_resistance_distance;
     const db = curDanger === "support" ? b.nearest_support_distance : b.nearest_resistance_distance;
     return (da ?? 9) - (db ?? 9);
@@ -324,7 +330,7 @@ function renderDanger() {
     const zones = curDanger === "support"
       ? (r.supports || []).concat(r.flipped_supports || [])
       : (r.resistances || []).concat(r.flipped_resistances || []);
-    const nearPct = curDanger === "support" ? 0.01 : 0.03;
+    const nearPct = curDanger === "support" ? 0.02 : 0.03;
     const near = zones.filter((z) => z.distance <= nearPct).map(zoneText).join("");
     const d = curDanger === "support" ? r.nearest_support_distance : r.nearest_resistance_distance;
     const cur = r.currency === "CNY" ? "元" : "$";

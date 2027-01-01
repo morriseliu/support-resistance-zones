@@ -80,7 +80,7 @@ SINA_URL = ("http://money.finance.sina.com.cn/quotes_service/api/json_v2.php/"
 TENCENT_URL = "http://qt.gtimg.cn/q={codes}"
 MIN_BARS = 250
 CHECKPOINT_EVERY = 50
-NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): SUPPORT 3% -> 1%; frozen spec untouched, see NEAR_PCT_CHANGE_20261212.md
+NEAR_PCT = 0.02  # 2027-01-01 (Liu): SUPPORT 1% -> 2%
 NEAR_PCT_RESISTANCE = 0.03  # v1.1 correction 2026-12-12 evening (Liu: support only): resistance stays 3%
 
 

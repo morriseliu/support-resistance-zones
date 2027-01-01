@@ -49,7 +49,7 @@ if str(SCRIPT_DIR) not in sys.path:
 from engine import analyze  # noqa: E402  (frozen engine, read-only)
 
 DEFAULT_BENCHMARK_DATE = "2026-11-20"
-NEAR_PCT = 0.01  # v1.1 2026-12-12 (Liu): SUPPORT 3% -> 1%; frozen spec untouched, see NEAR_PCT_CHANGE_20261212.md
+NEAR_PCT = 0.02  # 2027-01-01 (Liu): SUPPORT 1% -> 2%
 NEAR_PCT_RESISTANCE = 0.03  # v1.1 correction 2026-12-12 evening (Liu: support only): resistance stays 3%
 NASDAQ_URL = (
     "https://api.nasdaq.com/api/screener/stocks"

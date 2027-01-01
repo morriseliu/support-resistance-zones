@@ -113,6 +113,7 @@ input,select{padding:8px 10px;font-size:14px;border:1px solid var(--border);bord
 <!-- 第二层：本市场内的两个列表 -->
 <div class="tabs view" id="viewTabs">
 <button data-view="danger" class="on">危险区</button>
+<button data-view="new">今日新增</button>
 <button data-view="all">全部支压位</button>
 <button data-view="removed">今日移走</button>
 <button data-view="history">历史回顾</button>
@@ -132,7 +133,7 @@ input,select{padding:8px 10px;font-size:14px;border:1px solid var(--border);bord
 <div id="dangerRows"><div class="empty">正在加载名单……</div></div>
 <details class="note">
 <summary>说明：进入条件、分类与入选价</summary>
-<p>进入条件：收盘价在区内（距离 0），或离支撑区沿 ≤1%、离压力区沿 ≤3%。一只票可同时进两个细区。危险区是价格贴近区沿的位置提示，不是买卖信号。只显示当前市场（上方选中的 A 股 / 美股）。</p>
+<p>进入条件：收盘价在区内（距离 0），或离支撑区沿 ≤2%、离压力区沿 ≤3%。一只票可同时进两个细区。危险区是价格贴近区沿的位置提示，不是买卖信号。只显示当前市场（上方选中的 A 股 / 美股）。</p>
 <p>支撑危险区分两类：完好支撑指危险区里没有翻转区；翻转支撑指危险区里含有翻转区（同时有完好区的也归在翻转支撑里）。两类只数相加等于支撑危险区总数。</p>
 <p>入选价（仅 A 股支撑名单）：首次进入支撑危险区那天的收盘价，从 2026 年 12 月 14 日起记；离开名单再回来，按回来那天重新算。每只票同时显示今日涨跌（跟前一交易日比）和较入选价涨跌。</p>
 </details>
