@@ -1,7 +1,7 @@
 {
   "snapshot_date_us": "2026-12-31",
   "snapshot_date_a": "2026-12-31",
-  "generated_at": "2027-01-01T10:17:41.104842Z",
+  "generated_at": "2027-01-01T17:57:08.428160Z",
   "us_universe": 300,
   "a_universe": 1860,
   "us_success": 297,
@@ -13,12 +13,12 @@
     "A": "PASS"
   },
   "hold_validation_version": 1,
-  "near_pct": 0.01,
+  "near_pct": 0.02,
   "near_pct_resistance": 0.03,
   "validation": {
     "status": "PASS",
-    "checked_at": "2027-01-01T10:17:36.297749Z",
-    "details": "success rates: US 0.990, A 0.980",
+    "checked_at": "2027-01-01T17:57:05.362764Z",
+    "details": "success rates: US 0.990, A 0.980; US spot-check skipped: US market open, rechecked after US close; live spot-checks skipped (--skip-live-check)",
     "failures": []
   }
 }
